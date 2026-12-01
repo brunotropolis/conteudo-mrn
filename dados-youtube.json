@@ -1,281 +1,296 @@
 {
-  "gerado_em": "2026-11-30T16:00:26.446Z",
+  "gerado_em": "2026-12-01T16:00:25.792Z",
   "conta": {
     "username": "manualdorecemnascido",
     "display_name": "Manual do Recém-Nascido",
-    "seguidores": 816000,
-    "views_totais": 141485062,
-    "videos_total": 1192,
+    "seguidores": 817000,
+    "views_totais": 141591393,
+    "videos_total": 1194,
     "link": "https://youtube.com/@manualdorecemnascido"
   },
   "periodo_semanas": 8,
   "resumo": {
-    "n_videos": 70,
-    "views_total": 1683269,
-    "likes_total": 38680,
-    "comments_total": 439,
-    "eng_total": 39119,
-    "eng_medio": 559,
-    "shorts": 70,
+    "n_videos": 72,
+    "views_total": 1788559,
+    "likes_total": 40280,
+    "comments_total": 447,
+    "eng_total": 40727,
+    "eng_medio": 566,
+    "shorts": 72,
     "longos": 0,
-    "inscritos_liquido": 3770,
+    "inscritos_liquido": 3757,
     "ret_media_seg": 43
   },
   "por_dia": [
     {
-      "data": "2026-11-30",
+      "data": "2026-12-01",
       "posts": 1,
-      "views": 138,
-      "engajamento": 12
+      "views": 1302,
+      "engajamento": 86
+    },
+    {
+      "data": "2026-11-30",
+      "posts": 2,
+      "views": 40196,
+      "engajamento": 863
     },
     {
       "data": "2026-11-29",
       "posts": 2,
-      "views": 7130,
-      "engajamento": 359
+      "views": 11330,
+      "engajamento": 568
     },
     {
       "data": "2026-11-28",
       "posts": 2,
-      "views": 50192,
-      "engajamento": 732
+      "views": 83765,
+      "engajamento": 859
     },
     {
       "data": "2026-11-27",
       "posts": 2,
-      "views": 14398,
-      "engajamento": 580
+      "views": 17099,
+      "engajamento": 694
     },
     {
       "data": "2026-11-26",
       "posts": 2,
-      "views": 12257,
-      "engajamento": 696
+      "views": 12719,
+      "engajamento": 706
     },
     {
       "data": "2026-11-25",
       "posts": 2,
-      "views": 143380,
-      "engajamento": 1684
+      "views": 158847,
+      "engajamento": 1775
     },
     {
       "data": "2026-11-24",
       "posts": 2,
-      "views": 13185,
-      "engajamento": 699
+      "views": 13374,
+      "engajamento": 704
     },
     {
       "data": "2026-11-23",
       "posts": 2,
-      "views": 36836,
-      "engajamento": 1103
+      "views": 38464,
+      "engajamento": 1142
     },
     {
       "data": "2026-11-22",
       "posts": 2,
-      "views": 21845,
-      "engajamento": 1336
+      "views": 22476,
+      "engajamento": 1350
     },
     {
       "data": "2026-11-21",
       "posts": 2,
-      "views": 20361,
-      "engajamento": 697
+      "views": 21697,
+      "engajamento": 712
     },
     {
       "data": "2026-11-20",
       "posts": 2,
-      "views": 35568,
-      "engajamento": 1161
+      "views": 38396,
+      "engajamento": 1191
     },
     {
       "data": "2026-11-19",
       "posts": 2,
-      "views": 15141,
-      "engajamento": 902
+      "views": 15198,
+      "engajamento": 903
     },
     {
       "data": "2026-11-18",
       "posts": 2,
-      "views": 16220,
-      "engajamento": 712
+      "views": 16292,
+      "engajamento": 713
     },
     {
       "data": "2026-11-17",
       "posts": 2,
-      "views": 15086,
-      "engajamento": 785
+      "views": 15134,
+      "engajamento": 786
     },
     {
       "data": "2026-11-16",
       "posts": 2,
-      "views": 31310,
+      "views": 31380,
       "engajamento": 1272
     },
     {
       "data": "2026-11-15",
       "posts": 2,
-      "views": 19795,
-      "engajamento": 766
+      "views": 19835,
+      "engajamento": 768
     },
     {
       "data": "2026-11-14",
       "posts": 2,
-      "views": 84546,
-      "engajamento": 1363
+      "views": 84619,
+      "engajamento": 1367
     },
     {
       "data": "2026-11-13",
       "posts": 2,
-      "views": 22196,
+      "views": 22222,
       "engajamento": 994
     },
     {
       "data": "2026-11-12",
       "posts": 2,
-      "views": 22148,
+      "views": 22174,
       "engajamento": 911
     },
     {
       "data": "2026-11-11",
       "posts": 2,
-      "views": 22245,
+      "views": 22274,
       "engajamento": 772
     },
     {
       "data": "2026-11-10",
       "posts": 2,
-      "views": 16094,
-      "engajamento": 697
+      "views": 16111,
+      "engajamento": 698
     },
     {
       "data": "2026-11-09",
       "posts": 2,
-      "views": 17522,
-      "engajamento": 821
+      "views": 17541,
+      "engajamento": 822
     },
     {
       "data": "2026-11-08",
       "posts": 2,
-      "views": 40309,
-      "engajamento": 1722
+      "views": 40338,
+      "engajamento": 1723
     },
     {
       "data": "2026-11-07",
       "posts": 1,
-      "views": 6569,
+      "views": 6610,
       "engajamento": 176
     },
     {
       "data": "2026-11-06",
       "posts": 2,
-      "views": 28662,
-      "engajamento": 926
+      "views": 28699,
+      "engajamento": 927
     },
     {
       "data": "2026-11-05",
       "posts": 2,
-      "views": 14275,
+      "views": 14303,
       "engajamento": 588
     },
     {
       "data": "2026-11-04",
       "posts": 1,
-      "views": 41306,
-      "engajamento": 707
+      "views": 41437,
+      "engajamento": 711
     },
     {
       "data": "2026-11-03",
       "posts": 2,
-      "views": 27771,
+      "views": 27785,
       "engajamento": 1184
     },
     {
       "data": "2026-11-02",
       "posts": 2,
-      "views": 497354,
+      "views": 497393,
       "engajamento": 5684
     },
     {
       "data": "2026-11-01",
       "posts": 2,
-      "views": 23475,
+      "views": 23522,
       "engajamento": 788
     },
     {
       "data": "2026-10-29",
       "posts": 1,
-      "views": 11166,
+      "views": 11176,
       "engajamento": 353
     },
     {
       "data": "2026-10-26",
       "posts": 1,
-      "views": 13549,
-      "engajamento": 637
+      "views": 13554,
+      "engajamento": 636
     },
     {
       "data": "2026-10-23",
       "posts": 1,
-      "views": 12990,
+      "views": 12994,
       "engajamento": 452
     },
     {
       "data": "2026-10-22",
       "posts": 1,
-      "views": 12635,
+      "views": 12640,
       "engajamento": 545
     },
     {
       "data": "2026-10-19",
       "posts": 1,
-      "views": 9145,
+      "views": 9150,
       "engajamento": 348
     },
     {
       "data": "2026-10-16",
       "posts": 1,
-      "views": 89173,
-      "engajamento": 1680
+      "views": 89181,
+      "engajamento": 1681
     },
     {
       "data": "2026-10-15",
       "posts": 2,
-      "views": 85730,
+      "views": 85745,
       "engajamento": 1386
     },
     {
       "data": "2026-10-14",
       "posts": 1,
-      "views": 6473,
+      "views": 6474,
       "engajamento": 151
     },
     {
       "data": "2026-10-13",
       "posts": 1,
-      "views": 4806,
+      "views": 4814,
       "engajamento": 242
     },
     {
       "data": "2026-10-12",
       "posts": 1,
-      "views": 101649,
+      "views": 101656,
       "engajamento": 1784
     },
     {
       "data": "2026-10-09",
       "posts": 1,
-      "views": 12157,
+      "views": 12160,
       "engajamento": 508
     },
     {
       "data": "2026-10-08",
       "posts": 1,
-      "views": 6482,
+      "views": 6483,
       "engajamento": 204
     }
   ],
   "crescimento": [
+    {
+      "data": "2026-11-28",
+      "views": 92413,
+      "ganhos": 117,
+      "perdidos": 58,
+      "liquido": 59,
+      "min_assistidos": 25466,
+      "ret_media_seg": 35
+    },
     {
       "data": "2026-11-27",
       "views": 71612,
@@ -287,11 +302,11 @@
     },
     {
       "data": "2026-11-26",
-      "views": 85905,
+      "views": 85165,
       "ganhos": 141,
       "perdidos": 65,
       "liquido": 76,
-      "min_assistidos": 27266,
+      "min_assistidos": 27262,
       "ret_media_seg": 40
     },
     {
@@ -752,15 +767,6 @@
       "liquido": 61,
       "min_assistidos": 26064,
       "ret_media_seg": 44
-    },
-    {
-      "data": "2026-10-05",
-      "views": 82044,
-      "ganhos": 100,
-      "perdidos": 28,
-      "liquido": 72,
-      "min_assistidos": 28766,
-      "ret_media_seg": 46
     }
   ],
   "videos": [
@@ -770,7 +776,7 @@
       "thumb": "https://i.ytimg.com/vi/2DJVru_hxKk/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=2DJVru_hxKk",
       "publicado_em": "2026-11-02T11:02:09Z",
-      "views": 465892,
+      "views": 465924,
       "curtidas": 4679,
       "comentarios": 141,
       "engajamento": 4820,
@@ -783,10 +789,10 @@
       "thumb": "https://i.ytimg.com/vi/TqzPX8PZxg8/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=TqzPX8PZxg8",
       "publicado_em": "2026-11-25T11:02:01Z",
-      "views": 136088,
-      "curtidas": 1124,
+      "views": 151401,
+      "curtidas": 1210,
       "comentarios": 4,
-      "engajamento": 1128,
+      "engajamento": 1214,
       "formato": "short",
       "duracao_seg": 15
     },
@@ -796,7 +802,7 @@
       "thumb": "https://i.ytimg.com/vi/GK4Xf2Ss0C8/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=GK4Xf2Ss0C8",
       "publicado_em": "2026-10-12T11:01:24Z",
-      "views": 101649,
+      "views": 101656,
       "curtidas": 1779,
       "comentarios": 5,
       "engajamento": 1784,
@@ -809,10 +815,10 @@
       "thumb": "https://i.ytimg.com/vi/BceubSC4bhk/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=BceubSC4bhk",
       "publicado_em": "2026-10-16T11:01:21Z",
-      "views": 89173,
-      "curtidas": 1668,
+      "views": 89181,
+      "curtidas": 1669,
       "comentarios": 12,
-      "engajamento": 1680,
+      "engajamento": 1681,
       "formato": "short",
       "duracao_seg": 49
     },
@@ -822,25 +828,12 @@
       "thumb": "https://i.ytimg.com/vi/lfZjE4ERYGc/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=lfZjE4ERYGc",
       "publicado_em": "2026-11-14T11:02:48Z",
-      "views": 79778,
-      "curtidas": 1286,
+      "views": 79824,
+      "curtidas": 1288,
       "comentarios": 8,
-      "engajamento": 1294,
+      "engajamento": 1296,
       "formato": "short",
       "duracao_seg": 46
-    },
-    {
-      "id": "0jpwPtx9kdY",
-      "titulo": "DOR PARA AMAMENTAR",
-      "thumb": "https://i.ytimg.com/vi/0jpwPtx9kdY/mqdefault.jpg",
-      "link": "https://youtube.com/watch?v=0jpwPtx9kdY",
-      "publicado_em": "2026-10-15T11:00:43Z",
-      "views": 73200,
-      "curtidas": 1010,
-      "comentarios": 13,
-      "engajamento": 1023,
-      "formato": "short",
-      "duracao_seg": 42
     },
     {
       "id": "lX1g_reJHuY",
@@ -848,12 +841,25 @@
       "thumb": "https://i.ytimg.com/vi/lX1g_reJHuY/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=lX1g_reJHuY",
       "publicado_em": "2026-11-28T11:01:01Z",
-      "views": 45821,
-      "curtidas": 457,
+      "views": 78153,
+      "curtidas": 496,
       "comentarios": 4,
-      "engajamento": 461,
+      "engajamento": 500,
       "formato": "short",
       "duracao_seg": 13
+    },
+    {
+      "id": "0jpwPtx9kdY",
+      "titulo": "DOR PARA AMAMENTAR",
+      "thumb": "https://i.ytimg.com/vi/0jpwPtx9kdY/mqdefault.jpg",
+      "link": "https://youtube.com/watch?v=0jpwPtx9kdY",
+      "publicado_em": "2026-10-15T11:00:43Z",
+      "views": 73203,
+      "curtidas": 1010,
+      "comentarios": 13,
+      "engajamento": 1023,
+      "formato": "short",
+      "duracao_seg": 42
     },
     {
       "id": "g3s2MLGfoUk",
@@ -861,12 +867,38 @@
       "thumb": "https://i.ytimg.com/vi/g3s2MLGfoUk/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=g3s2MLGfoUk",
       "publicado_em": "2026-11-04T11:01:25Z",
-      "views": 41306,
-      "curtidas": 680,
+      "views": 41437,
+      "curtidas": 684,
       "comentarios": 27,
-      "engajamento": 707,
+      "engajamento": 711,
       "formato": "short",
       "duracao_seg": 64
+    },
+    {
+      "id": "XdncVVLatNQ",
+      "titulo": "Você sabe por onde começar o banho do bebê?",
+      "thumb": "https://i.ytimg.com/vi/XdncVVLatNQ/mqdefault.jpg",
+      "link": "https://youtube.com/watch?v=XdncVVLatNQ",
+      "publicado_em": "2026-11-30T17:01:25Z",
+      "views": 39623,
+      "curtidas": 835,
+      "comentarios": 4,
+      "engajamento": 839,
+      "formato": "short",
+      "duracao_seg": 24
+    },
+    {
+      "id": "dxMHqxf9fPM",
+      "titulo": "Quando a fralda vaza nas costas",
+      "thumb": "https://i.ytimg.com/vi/dxMHqxf9fPM/mqdefault.jpg",
+      "link": "https://youtube.com/watch?v=dxMHqxf9fPM",
+      "publicado_em": "2026-11-20T17:01:16Z",
+      "views": 32272,
+      "curtidas": 854,
+      "comentarios": 12,
+      "engajamento": 866,
+      "formato": "short",
+      "duracao_seg": 69
     },
     {
       "id": "ppzEVGDyqnU",
@@ -874,7 +906,7 @@
       "thumb": "https://i.ytimg.com/vi/ppzEVGDyqnU/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=ppzEVGDyqnU",
       "publicado_em": "2026-11-02T17:01:15Z",
-      "views": 31462,
+      "views": 31469,
       "curtidas": 855,
       "comentarios": 9,
       "engajamento": 864,
@@ -887,7 +919,7 @@
       "thumb": "https://i.ytimg.com/vi/S5pJ9-aWXfc/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=S5pJ9-aWXfc",
       "publicado_em": "2026-11-08T17:01:49Z",
-      "views": 30512,
+      "views": 30529,
       "curtidas": 1441,
       "comentarios": 10,
       "engajamento": 1451,
@@ -895,28 +927,15 @@
       "duracao_seg": 91
     },
     {
-      "id": "dxMHqxf9fPM",
-      "titulo": "Quando a fralda vaza nas costas",
-      "thumb": "https://i.ytimg.com/vi/dxMHqxf9fPM/mqdefault.jpg",
-      "link": "https://youtube.com/watch?v=dxMHqxf9fPM",
-      "publicado_em": "2026-11-20T17:01:16Z",
-      "views": 29471,
-      "curtidas": 825,
-      "comentarios": 11,
-      "engajamento": 836,
-      "formato": "short",
-      "duracao_seg": 69
-    },
-    {
       "id": "__otwJO3KI8",
       "titulo": "Como usar o cueiro?",
       "thumb": "https://i.ytimg.com/vi/__otwJO3KI8/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=__otwJO3KI8",
       "publicado_em": "2026-11-23T17:01:21Z",
-      "views": 28930,
-      "curtidas": 765,
+      "views": 30499,
+      "curtidas": 804,
       "comentarios": 1,
-      "engajamento": 766,
+      "engajamento": 805,
       "formato": "short",
       "duracao_seg": 38
     },
@@ -926,7 +945,7 @@
       "thumb": "https://i.ytimg.com/vi/3EEMfIy7fgY/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=3EEMfIy7fgY",
       "publicado_em": "2026-11-16T11:01:01Z",
-      "views": 20008,
+      "views": 20044,
       "curtidas": 723,
       "comentarios": 8,
       "engajamento": 731,
@@ -939,7 +958,7 @@
       "thumb": "https://i.ytimg.com/vi/8siPhupSyew/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=8siPhupSyew",
       "publicado_em": "2026-11-03T11:01:23Z",
-      "views": 18592,
+      "views": 18597,
       "curtidas": 733,
       "comentarios": 7,
       "engajamento": 740,
@@ -952,7 +971,7 @@
       "thumb": "https://i.ytimg.com/vi/kqHsX_XhEhQ/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=kqHsX_XhEhQ",
       "publicado_em": "2026-11-11T17:01:28Z",
-      "views": 17342,
+      "views": 17361,
       "curtidas": 535,
       "comentarios": 3,
       "engajamento": 538,
@@ -965,10 +984,10 @@
       "thumb": "https://i.ytimg.com/vi/l4agYRJ2Weg/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=l4agYRJ2Weg",
       "publicado_em": "2026-11-15T17:01:06Z",
-      "views": 15077,
-      "curtidas": 594,
+      "views": 15100,
+      "curtidas": 595,
       "comentarios": 5,
-      "engajamento": 599,
+      "engajamento": 600,
       "formato": "short",
       "duracao_seg": 53
     },
@@ -978,7 +997,7 @@
       "thumb": "https://i.ytimg.com/vi/TstbtWm6u1g/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=TstbtWm6u1g",
       "publicado_em": "2026-11-06T11:00:54Z",
-      "views": 14851,
+      "views": 14866,
       "curtidas": 508,
       "comentarios": 8,
       "engajamento": 516,
@@ -991,10 +1010,10 @@
       "thumb": "https://i.ytimg.com/vi/5VjZjMiMM7k/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=5VjZjMiMM7k",
       "publicado_em": "2026-11-21T11:01:23Z",
-      "views": 14575,
-      "curtidas": 559,
+      "views": 14742,
+      "curtidas": 562,
       "comentarios": 4,
-      "engajamento": 563,
+      "engajamento": 566,
       "formato": "short",
       "duracao_seg": 70
     },
@@ -1004,7 +1023,7 @@
       "thumb": "https://i.ytimg.com/vi/LSJZYKI8DNQ/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=LSJZYKI8DNQ",
       "publicado_em": "2026-11-13T11:01:10Z",
-      "views": 14078,
+      "views": 14091,
       "curtidas": 551,
       "comentarios": 3,
       "engajamento": 554,
@@ -1017,10 +1036,10 @@
       "thumb": "https://i.ytimg.com/vi/krTyKYvvwMs/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=krTyKYvvwMs",
       "publicado_em": "2026-11-06T17:01:04Z",
-      "views": 13811,
-      "curtidas": 406,
+      "views": 13833,
+      "curtidas": 407,
       "comentarios": 4,
-      "engajamento": 410,
+      "engajamento": 411,
       "formato": "short",
       "duracao_seg": 36
     },
@@ -1030,7 +1049,7 @@
       "thumb": "https://i.ytimg.com/vi/ADTKAAnW7-I/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=ADTKAAnW7-I",
       "publicado_em": "2026-11-01T17:01:09Z",
-      "views": 13777,
+      "views": 13783,
       "curtidas": 540,
       "comentarios": 5,
       "engajamento": 545,
@@ -1043,10 +1062,10 @@
       "thumb": "https://i.ytimg.com/vi/npUhIA73yW8/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=npUhIA73yW8",
       "publicado_em": "2026-10-26T11:01:21Z",
-      "views": 13549,
-      "curtidas": 634,
+      "views": 13554,
+      "curtidas": 633,
       "comentarios": 3,
-      "engajamento": 637,
+      "engajamento": 636,
       "formato": "short",
       "duracao_seg": 54
     },
@@ -1056,7 +1075,7 @@
       "thumb": "https://i.ytimg.com/vi/6k3LoNkJyfQ/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=6k3LoNkJyfQ",
       "publicado_em": "2026-11-12T17:01:25Z",
-      "views": 13531,
+      "views": 13540,
       "curtidas": 458,
       "comentarios": 1,
       "engajamento": 459,
@@ -1069,7 +1088,7 @@
       "thumb": "https://i.ytimg.com/vi/FqhNlyAUjw0/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=FqhNlyAUjw0",
       "publicado_em": "2026-10-23T11:01:03Z",
-      "views": 12990,
+      "views": 12994,
       "curtidas": 451,
       "comentarios": 1,
       "engajamento": 452,
@@ -1082,7 +1101,7 @@
       "thumb": "https://i.ytimg.com/vi/v-5Zs7o7QPs/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=v-5Zs7o7QPs",
       "publicado_em": "2026-10-22T11:01:46Z",
-      "views": 12635,
+      "views": 12640,
       "curtidas": 542,
       "comentarios": 3,
       "engajamento": 545,
@@ -1095,7 +1114,7 @@
       "thumb": "https://i.ytimg.com/vi/iX2pTU-4Y-k/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=iX2pTU-4Y-k",
       "publicado_em": "2026-10-15T11:02:20Z",
-      "views": 12530,
+      "views": 12542,
       "curtidas": 361,
       "comentarios": 2,
       "engajamento": 363,
@@ -1108,7 +1127,7 @@
       "thumb": "https://i.ytimg.com/vi/HmPrukpvQB4/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=HmPrukpvQB4",
       "publicado_em": "2026-10-09T11:01:24Z",
-      "views": 12157,
+      "views": 12160,
       "curtidas": 504,
       "comentarios": 4,
       "engajamento": 508,
@@ -1116,12 +1135,25 @@
       "duracao_seg": 57
     },
     {
+      "id": "5byUCaj_gK4",
+      "titulo": "Como a mãe pode amamentar o bebê deitada?",
+      "thumb": "https://i.ytimg.com/vi/5byUCaj_gK4/mqdefault.jpg",
+      "link": "https://youtube.com/watch?v=5byUCaj_gK4",
+      "publicado_em": "2026-11-22T17:01:34Z",
+      "views": 12157,
+      "curtidas": 727,
+      "comentarios": 4,
+      "engajamento": 731,
+      "formato": "short",
+      "duracao_seg": 78
+    },
+    {
       "id": "bK-tHaqynf0",
       "titulo": "Você já se perguntou se a mamada do seu bebê está efetiva?",
       "thumb": "https://i.ytimg.com/vi/bK-tHaqynf0/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=bK-tHaqynf0",
       "publicado_em": "2026-11-05T11:01:20Z",
-      "views": 11841,
+      "views": 11852,
       "curtidas": 488,
       "comentarios": 6,
       "engajamento": 494,
@@ -1129,17 +1161,17 @@
       "duracao_seg": 69
     },
     {
-      "id": "5byUCaj_gK4",
-      "titulo": "Como a mãe pode amamentar o bebê deitada?",
-      "thumb": "https://i.ytimg.com/vi/5byUCaj_gK4/mqdefault.jpg",
-      "link": "https://youtube.com/watch?v=5byUCaj_gK4",
-      "publicado_em": "2026-11-22T17:01:34Z",
-      "views": 11613,
-      "curtidas": 716,
-      "comentarios": 4,
-      "engajamento": 720,
+      "id": "1BXAvKr2u5g",
+      "titulo": "Você sabia que o bebê não pode usar travesseiro?",
+      "thumb": "https://i.ytimg.com/vi/1BXAvKr2u5g/mqdefault.jpg",
+      "link": "https://youtube.com/watch?v=1BXAvKr2u5g",
+      "publicado_em": "2026-11-27T11:01:49Z",
+      "views": 11346,
+      "curtidas": 430,
+      "comentarios": 3,
+      "engajamento": 433,
       "formato": "short",
-      "duracao_seg": 78
+      "duracao_seg": 36
     },
     {
       "id": "MwDAkTG_jNc",
@@ -1147,7 +1179,7 @@
       "thumb": "https://i.ytimg.com/vi/MwDAkTG_jNc/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=MwDAkTG_jNc",
       "publicado_em": "2026-11-16T17:01:22Z",
-      "views": 11302,
+      "views": 11336,
       "curtidas": 533,
       "comentarios": 8,
       "engajamento": 541,
@@ -1160,7 +1192,7 @@
       "thumb": "https://i.ytimg.com/vi/QfpKoLf8qDo/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=QfpKoLf8qDo",
       "publicado_em": "2026-10-29T11:01:04Z",
-      "views": 11166,
+      "views": 11176,
       "curtidas": 351,
       "comentarios": 2,
       "engajamento": 353,
@@ -1168,28 +1200,15 @@
       "duracao_seg": 48
     },
     {
-      "id": "1BXAvKr2u5g",
-      "titulo": "Você sabia que o bebê não pode usar travesseiro?",
-      "thumb": "https://i.ytimg.com/vi/1BXAvKr2u5g/mqdefault.jpg",
-      "link": "https://youtube.com/watch?v=1BXAvKr2u5g",
-      "publicado_em": "2026-11-27T11:01:49Z",
-      "views": 10249,
-      "curtidas": 399,
-      "comentarios": 3,
-      "engajamento": 402,
-      "formato": "short",
-      "duracao_seg": 36
-    },
-    {
       "id": "0sKpPdszhlI",
       "titulo": "Realmente é preciso usar meia no recém-nascido?",
       "thumb": "https://i.ytimg.com/vi/0sKpPdszhlI/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=0sKpPdszhlI",
       "publicado_em": "2026-11-22T11:01:29Z",
-      "views": 10232,
-      "curtidas": 613,
+      "views": 10319,
+      "curtidas": 616,
       "comentarios": 3,
-      "engajamento": 616,
+      "engajamento": 619,
       "formato": "short",
       "duracao_seg": 60
     },
@@ -1199,7 +1218,7 @@
       "thumb": "https://i.ytimg.com/vi/D0rRyEXmfbg/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=D0rRyEXmfbg",
       "publicado_em": "2026-11-09T17:01:35Z",
-      "views": 9847,
+      "views": 9856,
       "curtidas": 469,
       "comentarios": 5,
       "engajamento": 474,
@@ -1212,10 +1231,10 @@
       "thumb": "https://i.ytimg.com/vi/xkwhkJ7gV8s/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=xkwhkJ7gV8s",
       "publicado_em": "2026-11-08T11:02:25Z",
-      "views": 9797,
-      "curtidas": 271,
+      "views": 9809,
+      "curtidas": 272,
       "comentarios": 0,
-      "engajamento": 271,
+      "engajamento": 272,
       "formato": "short",
       "duracao_seg": 43
     },
@@ -1225,7 +1244,7 @@
       "thumb": "https://i.ytimg.com/vi/3poLCqitc5c/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=3poLCqitc5c",
       "publicado_em": "2026-11-01T11:01:24Z",
-      "views": 9698,
+      "views": 9739,
       "curtidas": 237,
       "comentarios": 6,
       "engajamento": 243,
@@ -1233,17 +1252,17 @@
       "duracao_seg": 34
     },
     {
-      "id": "i11N6ggs7Iw",
-      "titulo": "Seu bebê briga com o peito?",
-      "thumb": "https://i.ytimg.com/vi/i11N6ggs7Iw/mqdefault.jpg",
-      "link": "https://youtube.com/watch?v=i11N6ggs7Iw",
-      "publicado_em": "2026-11-10T11:01:44Z",
-      "views": 9510,
-      "curtidas": 365,
-      "comentarios": 4,
-      "engajamento": 369,
+      "id": "vkqj90O3sHM",
+      "titulo": "O bebê não pode mamar de barriga para cima",
+      "thumb": "https://i.ytimg.com/vi/vkqj90O3sHM/mqdefault.jpg",
+      "link": "https://youtube.com/watch?v=vkqj90O3sHM",
+      "publicado_em": "2026-11-29T17:01:19Z",
+      "views": 9549,
+      "curtidas": 501,
+      "comentarios": 5,
+      "engajamento": 506,
       "formato": "short",
-      "duracao_seg": 46
+      "duracao_seg": 45
     },
     {
       "id": "G0T-MI0TYAA",
@@ -1251,12 +1270,25 @@
       "thumb": "https://i.ytimg.com/vi/G0T-MI0TYAA/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=G0T-MI0TYAA",
       "publicado_em": "2026-11-24T11:01:18Z",
-      "views": 9439,
-      "curtidas": 644,
+      "views": 9539,
+      "curtidas": 648,
       "comentarios": 3,
-      "engajamento": 647,
+      "engajamento": 651,
       "formato": "short",
       "duracao_seg": 68
+    },
+    {
+      "id": "i11N6ggs7Iw",
+      "titulo": "Seu bebê briga com o peito?",
+      "thumb": "https://i.ytimg.com/vi/i11N6ggs7Iw/mqdefault.jpg",
+      "link": "https://youtube.com/watch?v=i11N6ggs7Iw",
+      "publicado_em": "2026-11-10T11:01:44Z",
+      "views": 9519,
+      "curtidas": 366,
+      "comentarios": 4,
+      "engajamento": 370,
+      "formato": "short",
+      "duracao_seg": 46
     },
     {
       "id": "GOjY5jhiGAY",
@@ -1264,10 +1296,10 @@
       "thumb": "https://i.ytimg.com/vi/GOjY5jhiGAY/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=GOjY5jhiGAY",
       "publicado_em": "2026-11-19T11:01:36Z",
-      "views": 9396,
-      "curtidas": 574,
+      "views": 9424,
+      "curtidas": 575,
       "comentarios": 9,
-      "engajamento": 583,
+      "engajamento": 584,
       "formato": "short",
       "duracao_seg": 55
     },
@@ -1277,7 +1309,7 @@
       "thumb": "https://i.ytimg.com/vi/ABEfWuIOuec/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=ABEfWuIOuec",
       "publicado_em": "2026-11-03T17:02:44Z",
-      "views": 9179,
+      "views": 9188,
       "curtidas": 440,
       "comentarios": 4,
       "engajamento": 444,
@@ -1290,7 +1322,7 @@
       "thumb": "https://i.ytimg.com/vi/g7GvPOKUWoU/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=g7GvPOKUWoU",
       "publicado_em": "2026-10-19T11:01:13Z",
-      "views": 9145,
+      "views": 9150,
       "curtidas": 346,
       "comentarios": 2,
       "engajamento": 348,
@@ -1303,7 +1335,7 @@
       "thumb": "https://i.ytimg.com/vi/_YP_V1J3wGI/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=_YP_V1J3wGI",
       "publicado_em": "2026-11-12T11:01:03Z",
-      "views": 8617,
+      "views": 8634,
       "curtidas": 450,
       "comentarios": 2,
       "engajamento": 452,
@@ -1316,7 +1348,7 @@
       "thumb": "https://i.ytimg.com/vi/EBV7uP_l354/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=EBV7uP_l354",
       "publicado_em": "2026-11-18T17:01:22Z",
-      "views": 8124,
+      "views": 8151,
       "curtidas": 269,
       "comentarios": 2,
       "engajamento": 271,
@@ -1324,12 +1356,25 @@
       "duracao_seg": 44
     },
     {
+      "id": "zpIBcGLPNZc",
+      "titulo": "Babá eletrônica",
+      "thumb": "https://i.ytimg.com/vi/zpIBcGLPNZc/mqdefault.jpg",
+      "link": "https://youtube.com/watch?v=zpIBcGLPNZc",
+      "publicado_em": "2026-11-18T11:03:12Z",
+      "views": 8141,
+      "curtidas": 438,
+      "comentarios": 4,
+      "engajamento": 442,
+      "formato": "short",
+      "duracao_seg": 52
+    },
+    {
       "id": "2kPEXsnUpu0",
       "titulo": "Você sabe como limpar a orelha do bebê?",
       "thumb": "https://i.ytimg.com/vi/2kPEXsnUpu0/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=2kPEXsnUpu0",
       "publicado_em": "2026-11-13T17:01:13Z",
-      "views": 8118,
+      "views": 8131,
       "curtidas": 437,
       "comentarios": 3,
       "engajamento": 440,
@@ -1337,25 +1382,12 @@
       "duracao_seg": 51
     },
     {
-      "id": "zpIBcGLPNZc",
-      "titulo": "Babá eletrônica",
-      "thumb": "https://i.ytimg.com/vi/zpIBcGLPNZc/mqdefault.jpg",
-      "link": "https://youtube.com/watch?v=zpIBcGLPNZc",
-      "publicado_em": "2026-11-18T11:03:12Z",
-      "views": 8096,
-      "curtidas": 437,
-      "comentarios": 4,
-      "engajamento": 441,
-      "formato": "short",
-      "duracao_seg": 52
-    },
-    {
       "id": "d4k6x7eiyzo",
       "titulo": "Seu bebê só dorme no colo?Chora assim que encosta no berço?",
       "thumb": "https://i.ytimg.com/vi/d4k6x7eiyzo/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=d4k6x7eiyzo",
       "publicado_em": "2026-11-23T11:01:21Z",
-      "views": 7906,
+      "views": 7965,
       "curtidas": 335,
       "comentarios": 2,
       "engajamento": 337,
@@ -1368,10 +1400,10 @@
       "thumb": "https://i.ytimg.com/vi/7LOV6NyHWnk/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=7LOV6NyHWnk",
       "publicado_em": "2026-11-17T17:01:14Z",
-      "views": 7714,
-      "curtidas": 443,
+      "views": 7736,
+      "curtidas": 444,
       "comentarios": 4,
-      "engajamento": 447,
+      "engajamento": 448,
       "formato": "short",
       "duracao_seg": 56
     },
@@ -1381,25 +1413,12 @@
       "thumb": "https://i.ytimg.com/vi/L3jwt3socko/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=L3jwt3socko",
       "publicado_em": "2026-11-09T11:01:43Z",
-      "views": 7675,
-      "curtidas": 343,
+      "views": 7685,
+      "curtidas": 344,
       "comentarios": 4,
-      "engajamento": 347,
+      "engajamento": 348,
       "formato": "short",
       "duracao_seg": 33
-    },
-    {
-      "id": "-8MvEn0sdKY",
-      "titulo": "Pare de colocar o seu recém-nascido para dormir de lado à noite no berço",
-      "thumb": "https://i.ytimg.com/vi/-8MvEn0sdKY/mqdefault.jpg",
-      "link": "https://youtube.com/watch?v=-8MvEn0sdKY",
-      "publicado_em": "2026-11-17T11:01:25Z",
-      "views": 7372,
-      "curtidas": 335,
-      "comentarios": 3,
-      "engajamento": 338,
-      "formato": "short",
-      "duracao_seg": 50
     },
     {
       "id": "Dm1I5tSXgRc",
@@ -1407,25 +1426,38 @@
       "thumb": "https://i.ytimg.com/vi/Dm1I5tSXgRc/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=Dm1I5tSXgRc",
       "publicado_em": "2026-11-25T17:01:41Z",
-      "views": 7292,
-      "curtidas": 553,
+      "views": 7446,
+      "curtidas": 558,
       "comentarios": 3,
-      "engajamento": 556,
+      "engajamento": 561,
       "formato": "short",
       "duracao_seg": 55
     },
     {
-      "id": "GGuWca9Le2A",
-      "titulo": "É preciso chupeta para o bebê desenvolver autonomia de sono?",
-      "thumb": "https://i.ytimg.com/vi/GGuWca9Le2A/mqdefault.jpg",
-      "link": "https://youtube.com/watch?v=GGuWca9Le2A",
-      "publicado_em": "2026-11-10T17:01:35Z",
-      "views": 6584,
-      "curtidas": 328,
-      "comentarios": 0,
-      "engajamento": 328,
+      "id": "-8MvEn0sdKY",
+      "titulo": "Pare de colocar o seu recém-nascido para dormir de lado à noite no berço",
+      "thumb": "https://i.ytimg.com/vi/-8MvEn0sdKY/mqdefault.jpg",
+      "link": "https://youtube.com/watch?v=-8MvEn0sdKY",
+      "publicado_em": "2026-11-17T11:01:25Z",
+      "views": 7398,
+      "curtidas": 335,
+      "comentarios": 3,
+      "engajamento": 338,
       "formato": "short",
-      "duracao_seg": 66
+      "duracao_seg": 50
+    },
+    {
+      "id": "-2sGSPGPU8E",
+      "titulo": "Você sabia que o bebê não pode dormir assim? Menina em cima do travesseiro",
+      "thumb": "https://i.ytimg.com/vi/-2sGSPGPU8E/mqdefault.jpg",
+      "link": "https://youtube.com/watch?v=-2sGSPGPU8E",
+      "publicado_em": "2026-11-21T17:02:05Z",
+      "views": 6955,
+      "curtidas": 140,
+      "comentarios": 6,
+      "engajamento": 146,
+      "formato": "short",
+      "duracao_seg": 28
     },
     {
       "id": "lHTRKuhXnPc",
@@ -1433,7 +1465,7 @@
       "thumb": "https://i.ytimg.com/vi/lHTRKuhXnPc/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=lHTRKuhXnPc",
       "publicado_em": "2026-11-07T11:01:52Z",
-      "views": 6569,
+      "views": 6610,
       "curtidas": 172,
       "comentarios": 4,
       "engajamento": 176,
@@ -1441,12 +1473,38 @@
       "duracao_seg": 53
     },
     {
+      "id": "GGuWca9Le2A",
+      "titulo": "É preciso chupeta para o bebê desenvolver autonomia de sono?",
+      "thumb": "https://i.ytimg.com/vi/GGuWca9Le2A/mqdefault.jpg",
+      "link": "https://youtube.com/watch?v=GGuWca9Le2A",
+      "publicado_em": "2026-11-10T17:01:35Z",
+      "views": 6592,
+      "curtidas": 328,
+      "comentarios": 0,
+      "engajamento": 328,
+      "formato": "short",
+      "duracao_seg": 66
+    },
+    {
+      "id": "hrJvFRwZGv4",
+      "titulo": "Você sabia que tem que trocar o absorvente de seio a cada mamada?",
+      "thumb": "https://i.ytimg.com/vi/hrJvFRwZGv4/mqdefault.jpg",
+      "link": "https://youtube.com/watch?v=hrJvFRwZGv4",
+      "publicado_em": "2026-11-26T11:01:36Z",
+      "views": 6572,
+      "curtidas": 409,
+      "comentarios": 6,
+      "engajamento": 415,
+      "formato": "short",
+      "duracao_seg": 73
+    },
+    {
       "id": "xEjgUp2JsmM",
       "titulo": "Quem é a especialista da casa sobre o seu filho?",
       "thumb": "https://i.ytimg.com/vi/xEjgUp2JsmM/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=xEjgUp2JsmM",
       "publicado_em": "2026-10-08T12:38:48Z",
-      "views": 6482,
+      "views": 6483,
       "curtidas": 202,
       "comentarios": 2,
       "engajamento": 204,
@@ -1459,7 +1517,7 @@
       "thumb": "https://i.ytimg.com/vi/dbsytiKtCD0/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=dbsytiKtCD0",
       "publicado_em": "2026-10-14T10:53:00Z",
-      "views": 6473,
+      "views": 6474,
       "curtidas": 150,
       "comentarios": 1,
       "engajamento": 151,
@@ -1467,17 +1525,17 @@
       "duracao_seg": 91
     },
     {
-      "id": "hrJvFRwZGv4",
-      "titulo": "Você sabia que tem que trocar o absorvente de seio a cada mamada?",
-      "thumb": "https://i.ytimg.com/vi/hrJvFRwZGv4/mqdefault.jpg",
-      "link": "https://youtube.com/watch?v=hrJvFRwZGv4",
-      "publicado_em": "2026-11-26T11:01:36Z",
-      "views": 6401,
-      "curtidas": 407,
-      "comentarios": 6,
-      "engajamento": 413,
+      "id": "ozIAmauzlD8",
+      "titulo": "Seu bebê regurgita muito?",
+      "thumb": "https://i.ytimg.com/vi/ozIAmauzlD8/mqdefault.jpg",
+      "link": "https://youtube.com/watch?v=ozIAmauzlD8",
+      "publicado_em": "2026-11-26T17:01:46Z",
+      "views": 6147,
+      "curtidas": 288,
+      "comentarios": 3,
+      "engajamento": 291,
       "formato": "short",
-      "duracao_seg": 73
+      "duracao_seg": 38
     },
     {
       "id": "TU42_ufmhSU",
@@ -1485,7 +1543,7 @@
       "thumb": "https://i.ytimg.com/vi/TU42_ufmhSU/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=TU42_ufmhSU",
       "publicado_em": "2026-11-20T11:01:09Z",
-      "views": 6097,
+      "views": 6124,
       "curtidas": 324,
       "comentarios": 1,
       "engajamento": 325,
@@ -1493,38 +1551,12 @@
       "duracao_seg": 50
     },
     {
-      "id": "ozIAmauzlD8",
-      "titulo": "Seu bebê regurgita muito?",
-      "thumb": "https://i.ytimg.com/vi/ozIAmauzlD8/mqdefault.jpg",
-      "link": "https://youtube.com/watch?v=ozIAmauzlD8",
-      "publicado_em": "2026-11-26T17:01:46Z",
-      "views": 5856,
-      "curtidas": 280,
-      "comentarios": 3,
-      "engajamento": 283,
-      "formato": "short",
-      "duracao_seg": 38
-    },
-    {
-      "id": "-2sGSPGPU8E",
-      "titulo": "Você sabia que o bebê não pode dormir assim? Menina em cima do travesseiro",
-      "thumb": "https://i.ytimg.com/vi/-2sGSPGPU8E/mqdefault.jpg",
-      "link": "https://youtube.com/watch?v=-2sGSPGPU8E",
-      "publicado_em": "2026-11-21T17:02:05Z",
-      "views": 5786,
-      "curtidas": 129,
-      "comentarios": 5,
-      "engajamento": 134,
-      "formato": "short",
-      "duracao_seg": 28
-    },
-    {
       "id": "xS10suh95j8",
       "titulo": "Você sabe o que fazer se o seu seio empedrar?",
       "thumb": "https://i.ytimg.com/vi/xS10suh95j8/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=xS10suh95j8",
       "publicado_em": "2026-11-19T17:01:28Z",
-      "views": 5745,
+      "views": 5774,
       "curtidas": 315,
       "comentarios": 4,
       "engajamento": 319,
@@ -1532,17 +1564,30 @@
       "duracao_seg": 57
     },
     {
-      "id": "vkqj90O3sHM",
-      "titulo": "O bebê não pode mamar de barriga para cima",
-      "thumb": "https://i.ytimg.com/vi/vkqj90O3sHM/mqdefault.jpg",
-      "link": "https://youtube.com/watch?v=vkqj90O3sHM",
-      "publicado_em": "2026-11-29T17:01:19Z",
-      "views": 5595,
-      "curtidas": 302,
-      "comentarios": 4,
-      "engajamento": 306,
+      "id": "FR_SemRPORk",
+      "titulo": "Você sabia que o bebê não pode dormir assim?",
+      "thumb": "https://i.ytimg.com/vi/FR_SemRPORk/mqdefault.jpg",
+      "link": "https://youtube.com/watch?v=FR_SemRPORk",
+      "publicado_em": "2026-11-27T17:01:33Z",
+      "views": 5753,
+      "curtidas": 259,
+      "comentarios": 2,
+      "engajamento": 261,
       "formato": "short",
-      "duracao_seg": 45
+      "duracao_seg": 43
+    },
+    {
+      "id": "HzmrGw_kZSU",
+      "titulo": "Autonomia de sono é a capacidade do bebê adormecer sozinho",
+      "thumb": "https://i.ytimg.com/vi/HzmrGw_kZSU/mqdefault.jpg",
+      "link": "https://youtube.com/watch?v=HzmrGw_kZSU",
+      "publicado_em": "2026-11-28T17:01:50Z",
+      "views": 5612,
+      "curtidas": 357,
+      "comentarios": 2,
+      "engajamento": 359,
+      "formato": "short",
+      "duracao_seg": 47
     },
     {
       "id": "1NUY-c_43Ro",
@@ -1550,7 +1595,7 @@
       "thumb": "https://i.ytimg.com/vi/1NUY-c_43Ro/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=1NUY-c_43Ro",
       "publicado_em": "2026-11-11T11:01:50Z",
-      "views": 4903,
+      "views": 4913,
       "curtidas": 233,
       "comentarios": 1,
       "engajamento": 234,
@@ -1563,7 +1608,7 @@
       "thumb": "https://i.ytimg.com/vi/t9cT8mxrfcU/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=t9cT8mxrfcU",
       "publicado_em": "2026-10-13T11:00:59Z",
-      "views": 4806,
+      "views": 4814,
       "curtidas": 238,
       "comentarios": 4,
       "engajamento": 242,
@@ -1576,10 +1621,10 @@
       "thumb": "https://i.ytimg.com/vi/CgpgyXNi1F0/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=CgpgyXNi1F0",
       "publicado_em": "2026-11-14T17:02:06Z",
-      "views": 4768,
-      "curtidas": 67,
+      "views": 4795,
+      "curtidas": 69,
       "comentarios": 2,
-      "engajamento": 69,
+      "engajamento": 71,
       "formato": "short",
       "duracao_seg": 22
     },
@@ -1589,38 +1634,12 @@
       "thumb": "https://i.ytimg.com/vi/wow1mPE-jE4/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=wow1mPE-jE4",
       "publicado_em": "2026-11-15T11:01:21Z",
-      "views": 4718,
-      "curtidas": 166,
+      "views": 4735,
+      "curtidas": 167,
       "comentarios": 1,
-      "engajamento": 167,
+      "engajamento": 168,
       "formato": "short",
       "duracao_seg": 45
-    },
-    {
-      "id": "HzmrGw_kZSU",
-      "titulo": "Autonomia de sono é a capacidade do bebê adormecer sozinho",
-      "thumb": "https://i.ytimg.com/vi/HzmrGw_kZSU/mqdefault.jpg",
-      "link": "https://youtube.com/watch?v=HzmrGw_kZSU",
-      "publicado_em": "2026-11-28T17:01:50Z",
-      "views": 4371,
-      "curtidas": 269,
-      "comentarios": 2,
-      "engajamento": 271,
-      "formato": "short",
-      "duracao_seg": 47
-    },
-    {
-      "id": "FR_SemRPORk",
-      "titulo": "Você sabia que o bebê não pode dormir assim?",
-      "thumb": "https://i.ytimg.com/vi/FR_SemRPORk/mqdefault.jpg",
-      "link": "https://youtube.com/watch?v=FR_SemRPORk",
-      "publicado_em": "2026-11-27T17:01:33Z",
-      "views": 4149,
-      "curtidas": 176,
-      "comentarios": 2,
-      "engajamento": 178,
-      "formato": "short",
-      "duracao_seg": 43
     },
     {
       "id": "gRsdIvIclu8",
@@ -1628,10 +1647,10 @@
       "thumb": "https://i.ytimg.com/vi/gRsdIvIclu8/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=gRsdIvIclu8",
       "publicado_em": "2026-11-24T17:02:15Z",
-      "views": 3746,
-      "curtidas": 51,
+      "views": 3835,
+      "curtidas": 52,
       "comentarios": 1,
-      "engajamento": 52,
+      "engajamento": 53,
       "formato": "short",
       "duracao_seg": 57
     },
@@ -1641,7 +1660,7 @@
       "thumb": "https://i.ytimg.com/vi/IO1rWifpmj4/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=IO1rWifpmj4",
       "publicado_em": "2026-11-05T17:00:48Z",
-      "views": 2434,
+      "views": 2451,
       "curtidas": 92,
       "comentarios": 2,
       "engajamento": 94,
@@ -1654,12 +1673,25 @@
       "thumb": "https://i.ytimg.com/vi/ztw9DOyxHjk/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=ztw9DOyxHjk",
       "publicado_em": "2026-11-29T11:01:58Z",
-      "views": 1535,
-      "curtidas": 51,
+      "views": 1781,
+      "curtidas": 60,
       "comentarios": 2,
-      "engajamento": 53,
+      "engajamento": 62,
       "formato": "short",
       "duracao_seg": 41
+    },
+    {
+      "id": "Ff21lJ-ZpYg",
+      "titulo": "É preciso chupeta para o bebê desenvolver autonomia de sono?",
+      "thumb": "https://i.ytimg.com/vi/Ff21lJ-ZpYg/mqdefault.jpg",
+      "link": "https://youtube.com/watch?v=Ff21lJ-ZpYg",
+      "publicado_em": "2026-12-01T11:01:49Z",
+      "views": 1302,
+      "curtidas": 85,
+      "comentarios": 1,
+      "engajamento": 86,
+      "formato": "short",
+      "duracao_seg": 69
     },
     {
       "id": "mN9zTURbqm4",
@@ -1667,10 +1699,10 @@
       "thumb": "https://i.ytimg.com/vi/mN9zTURbqm4/mqdefault.jpg",
       "link": "https://youtube.com/watch?v=mN9zTURbqm4",
       "publicado_em": "2026-11-30T11:01:19Z",
-      "views": 138,
-      "curtidas": 12,
+      "views": 573,
+      "curtidas": 24,
       "comentarios": 0,
-      "engajamento": 12,
+      "engajamento": 24,
       "formato": "short",
       "duracao_seg": 36
     }
