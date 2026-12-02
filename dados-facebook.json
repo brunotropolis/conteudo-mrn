@@ -1,22 +1,26 @@
 {
-  "gerado_em": "2026-12-01T16:00:59.733Z",
+  "gerado_em": "2026-12-02T16:01:08.427Z",
   "conta": {
     "username": "manualdorecemnascido",
     "display_name": "Manual do Recém-Nascido",
-    "seguidores": 368644,
+    "seguidores": 368722,
     "link": "https://www.facebook.com/1753378231566500"
   },
   "periodo_semanas": 8,
   "resumo": {
-    "n_posts": 119,
-    "eng_total": 4344,
-    "eng_medio": 37,
-    "likes_total": 4082,
-    "comments_total": 74,
-    "shares_total": 188,
-    "seguidores_ganhos": 6329
+    "n_posts": 125,
+    "eng_total": 4441,
+    "eng_medio": 36,
+    "likes_total": 4173,
+    "comments_total": 78,
+    "shares_total": 190,
+    "seguidores_ganhos": 6366
   },
   "crescimento": [
+    {
+      "data": "2026-12-01",
+      "ganhos": 123
+    },
     {
       "data": "2026-11-30",
       "ganhos": 153
@@ -228,39 +232,35 @@
     {
       "data": "2026-10-09",
       "ganhos": 100
-    },
-    {
-      "data": "2026-10-08",
-      "ganhos": 86
     }
   ],
   "posts": [
     {
       "id": "1753378231566500_1635235625057969",
       "titulo": "Posição para o bebê arrotar 😍",
-      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/843522304_1023316804102434_5904106575597058454_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=O23aVw0GphgQ7kNvwFVht5H&_nc_oc=Adomv_OswTnxJSee8LRc9kIZL8XTJtPv8Tc18Y64wbOk31JHoDRT2C2zWEVPx3pjjDU&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=STN_2GK4iwtVmVwxoOCF6Q&_nc_tpa=Q5bMBQIwDfHosA63amaWzMsUrlCzD0DX_b4_4mpz_tRxhjdD-gdCb39ASIBL-2n5a5-ynJ5RF6egOc8V&oh=00_AQWizyy4Ht8oo1s6o6AejzhNM0HUoI9VqJT7SZfBH3W3qQ&oe=6B14AE73",
+      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/843522304_1023316804102434_5904106575597058454_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=rdf4eTGicF8Q7kNvwEp9sqt&_nc_oc=Adq8niJEyMnInIfL9qwCz2iQS4NCrbhZglU3EwmlGcTemS7v66aEuPgpmMicN5kq3Dc&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=lExwvgNtYd9HooMin-Bnyw&_nc_tpa=Q5bMBQI0lKkWwVrQwwAqK9O27ZWrzivhDDfBlEtNjFjMd_z2JDaxhlE638r4p-rAsFKM9MsOiaqlKVJj&oh=00_AQXUUqaAUhMBZTmrZRca_bkgAxQUazps55hk1pQlDU4ZQg&oe=6B15FFF3",
       "link": "https://www.facebook.com/reel/1023290980771683/",
       "publicado_em": "2026-10-13T11:01:34+0000",
-      "curtidas": 3508,
-      "comentarios": 33,
-      "compartilhamentos": 149,
-      "engajamento": 3690
+      "curtidas": 3578,
+      "comentarios": 34,
+      "compartilhamentos": 151,
+      "engajamento": 3763
     },
     {
       "id": "1753378231566500_1675210967727101",
       "titulo": "Comente aqui SONO25 e receba gratuitamente o e-book: O que ninguém te contou sobre o sono do bebê no berço ❤\n\n#sonodobebe #rotinadobebe #rec",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t51.82787-10/874965887_18483062908112114_2066547365696107590_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=Rz1sFgCQnhwQ7kNvwGs9qgK&_nc_oc=Ado_xFUeq_K3RkSmHsE7gSOcOmNLTB0S9FTu6mNWSpUa4EpKYYgv4LJpXx5r6iOj_Y8&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=gw1Tk7X55GQlOblKbK9Q3w&_nc_tpa=Q5bMBQItdhX0wjpdbHDZcs_BY9Z6Hosfh1qRmv3u6ypnqI6kyQOs2hJQG9b6eCSYsTlqZY9ah7hKv29H&oh=00_AQWTlh0DMzn0eGVrWmfR1dMyV197oKIO8pDPnnQoCeZ30A&oe=6B14BED0",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t51.82787-10/874965887_18483062908112114_2066547365696107590_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=Rz1sFgCQnhwQ7kNvwGs9qgK&_nc_oc=Ado_xFUeq_K3RkSmHsE7gSOcOmNLTB0S9FTu6mNWSpUa4EpKYYgv4LJpXx5r6iOj_Y8&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=OstOKtLX09eu6iMwTIatag&_nc_tpa=Q5bMBQLxl52JIJSwFBDLdgOC8lPq1hHnvttiozfD70g2T3l3m6xDTGSMwt69cosaXeP8pPggkEYVY6RN&oh=00_AQVpeQII_R9nmOZ0Ami0QzFCEMPxWmpHJejKrEo-bogurg&oe=6B161050",
       "link": "https://www.facebook.com/reel/2602045710617223/",
       "publicado_em": "2026-11-30T17:00:27+0000",
-      "curtidas": 139,
-      "comentarios": 8,
+      "curtidas": 142,
+      "comentarios": 10,
       "compartilhamentos": 9,
-      "engajamento": 156
+      "engajamento": 161
     },
     {
       "id": "1753378231566500_1637202481527950",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/851191446_1105055118976611_1126307468281790837_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=LYEisSmEm7cQ7kNvwHnIPbI&_nc_oc=Adqdo1RJDPtSRm3kFzZUZ75B79zSJhBqItX0ak-CgcSkH25J20vB7tm6X5F8bsQ900Q&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=STN_2GK4iwtVmVwxoOCF6Q&_nc_tpa=Q5bMBQIUuO48jGgNwCGSCJFAaUZFEfQ0BUhxz6CoSOgXJAORraAERtE-JY5-UpCj90mAnOjtMtODBu6f&oh=00_AQUCMA6tDtG08tOjxnOZKnxeY2qBBsikQ9dndDxyhGoWIg&oe=6B14BD7E",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/851191446_1105055118976611_1126307468281790837_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=Jy_J78AA2egQ7kNvwGcmOls&_nc_oc=AdrQ-TETGJCbAfbnxxCJeyitmsb4EomiFCUjY1Z9PbIhLi_69VuHdgxg0BddcQ7pXvk&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=lExwvgNtYd9HooMin-Bnyw&_nc_tpa=Q5bMBQKHyrbg2f3V-GOhJ22MzuwirUzZe8h9ibpJ7GQaKxDB5fQ0h8jmr1oGxnjCVoJPDrnVWl7DHlzg&oh=00_AQWhZdlv25hAT2rMZLC-hdWe0k4K3z4GU6OAHZZAfE1KQA&oe=6B160EFE",
       "link": "https://www.facebook.com/reel/1105027352312721/",
       "publicado_em": "2026-10-15T11:01:24+0000",
       "curtidas": 114,
@@ -271,7 +271,7 @@
     {
       "id": "1753378231566500_1675207957727402",
       "titulo": "Comente aqui SONO25 e receba gratuitamente o e-book: O que ninguém te contou sobre o sono do bebê no berço ❤\n\n#sonodobebe #rotinadobebe #rec",
-      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t51.82787-10/902954524_18485966791112114_1420541782014619010_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=XP0_Ip3Qrm0Q7kNvwEcSb8p&_nc_oc=AdrC3DNrKZBQJR8XdIkDvvA0abO1GQbDYaRVlRYoPaiTXkkcaMZ-CVp7ltcbzIEfOGg&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=9VqnbtXLb3Mn5eZdqpV68g&_nc_tpa=Q5bMBQIqaUKroQbzZ6VmNbjvPJ5O6ldnX0AC7PiAthWUX0Ki0MfDscbLaxBIUs31ZzUoP_yAnsYbIlSU&oh=00_AQW-65QiIt6dWUznitjM81NrydER-5pLJH-sJWjx2yrslA&oe=6B14BB72",
+      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t51.82787-10/902954524_18485966791112114_1420541782014619010_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=XP0_Ip3Qrm0Q7kNvwEcSb8p&_nc_oc=AdrC3DNrKZBQJR8XdIkDvvA0abO1GQbDYaRVlRYoPaiTXkkcaMZ-CVp7ltcbzIEfOGg&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=vERC9wtD_15dOYHiXWYY7g&_nc_tpa=Q5bMBQKnVC-jEv0y9-rQFGE0z88b7FNVDg-c-WCRJ-54rbkwahBYIbx6_qE25t_oklueK_lEKX-bw6WG&oh=00_AQU-TqjEGPLV176Ere-z2P-6ZmpC4lS2JvK_W2oy1c423A&oe=6B160CF2",
       "link": "https://www.facebook.com/reel/2062510381133350/",
       "publicado_em": "2026-11-23T20:00:05+0000",
       "curtidas": 64,
@@ -282,7 +282,7 @@
     {
       "id": "1753378231566500_1634234315158100",
       "titulo": "Comente aqui SONO25 e receba gratuitamente o e-book: Meu bebê não dorme no berço ❤",
-      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/845530916_2345042269233375_1441447502521303271_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=0_rnRPgsY9YQ7kNvwFAPv_9&_nc_oc=Adoxi-DisBI-gMlB9OyOjWHiRvklTE7EXEztvy4jyGnVIJDxTfoRGUEv-9LARtJ0Tm8&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=STN_2GK4iwtVmVwxoOCF6Q&_nc_tpa=Q5bMBQKrpBRLd4ckVBnaPJXJRUIYreQ4pKaWcRuUX70WP8r9CYOF-Zf9ocOVaADZDlxY8LvI9Qm3PJzv&oh=00_AQUJjmIkW-sSaBaOyouxPc6gmvd-qQvdS9y8KH1PHgpGoQ&oe=6B14B8CA",
+      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/845530916_2345042269233375_1441447502521303271_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=0_rnRPgsY9YQ7kNvwFAPv_9&_nc_oc=Adoxi-DisBI-gMlB9OyOjWHiRvklTE7EXEztvy4jyGnVIJDxTfoRGUEv-9LARtJ0Tm8&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=LQE4N7zWLd0601ETrfjEqQ&_nc_tpa=Q5bMBQIUq1w9HLwPHgQRC7ytEccZu0d21rLJKnrM92D-ezjzxYzTSbW89THkHAASqTiJepM4EtF4MN3t&oh=00_AQXuHZCUhc3icGT3n_a2VgNkbV3Wo-PK4ks-fkOIx9ERSQ&oe=6B160A4A",
       "link": "https://www.facebook.com/reel/2345010399236562/",
       "publicado_em": "2026-10-12T11:01:24+0000",
       "curtidas": 41,
@@ -293,18 +293,18 @@
     {
       "id": "1753378231566500_1675210431060488",
       "titulo": "QUER O LINK? Comente \"QUERO\" ❤️\n\nAspirador nasal\nLimpeza nariz do bebê\nHigiene do bebê\nAspirador nasal elétrico\nLimpeza de secreção bebê\nCui",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t51.82787-10/887022354_18483428005112114_3497140773524474741_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=mymYtJMGgjsQ7kNvwHsuy4H&_nc_oc=AdpGfcGKnZ79fD7nn3boZ8KDgk-BHWttLygN1JOobLJGRp0wf6oJcZ0dXNl4jHh1fpc&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=jmFyPcfWuX90FSVyNNDMzw&_nc_tpa=Q5bMBQKm4qDF2cJWOfvbq78StkOiebX9vZdskSCEQpgfLS2sA65T_S5tdYVs21cd5ZS_VshscC-8KJQT&oh=00_AQWg_Ih_rDTqezu4AMdPDCiLTAdTcvSZ68CNXzVL2_Sh8g&oe=6B14C9BE",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t51.82787-10/887022354_18483428005112114_3497140773524474741_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=mymYtJMGgjsQ7kNvwHsuy4H&_nc_oc=AdpGfcGKnZ79fD7nn3boZ8KDgk-BHWttLygN1JOobLJGRp0wf6oJcZ0dXNl4jHh1fpc&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=OstOKtLX09eu6iMwTIatag&_nc_tpa=Q5bMBQL9xN_gN5E_K23iioB8wr08CLvl9GUxa2bRTnKDVpN8Az0u-BS_XhZEkP_gdLw_BefBqqnQYLi6&oh=00_AQV0AM_hpsPiGY15qPE66x06IRkgPbu7ZwuR6eNyzywtCw&oe=6B161B3E",
       "link": "https://www.facebook.com/reel/2656416131520577/",
       "publicado_em": "2026-11-29T17:00:02+0000",
-      "curtidas": 19,
+      "curtidas": 22,
       "comentarios": 8,
       "compartilhamentos": 3,
-      "engajamento": 30
+      "engajamento": 33
     },
     {
       "id": "1753378231566500_1630496442198554",
       "titulo": "Quem é a especialista da casa sobre o seu filho? Você. 💛\n\nDesde que ele nasceu você aprendeu a ler o que ele precisa antes mesmo dele saber",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/841664478_1495902735707568_8175358901547393480_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=6JAzWQb93UAQ7kNvwEzOfK3&_nc_oc=AdqMGtEqQO9-I4eTAHg1iNkxGI9M9HLBeZ1L-QvlWUUpfOL4nkUTCaXM8jvuOisEKzk&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=STN_2GK4iwtVmVwxoOCF6Q&_nc_tpa=Q5bMBQLcFGjo07MWVt9wJoDHLQ323L3KTV1gGCvvikpSE5RCoa1b38XSiKmfNtksprWII0Nhw4uvCgNx&oh=00_AQWe-XFpKD58fQySJUt0yL07p-iZP_bP04lcgBqi9nL7oQ&oe=6B14B02C",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/841664478_1495902735707568_8175358901547393480_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=6JAzWQb93UAQ7kNvwEzOfK3&_nc_oc=AdqMGtEqQO9-I4eTAHg1iNkxGI9M9HLBeZ1L-QvlWUUpfOL4nkUTCaXM8jvuOisEKzk&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=LQE4N7zWLd0601ETrfjEqQ&_nc_tpa=Q5bMBQI4o_922QBxIUPkg1tLT7BMorKoenW0AfQ0r9LKHmAD-LRu5IVoTRtpn52RIH2Vv77HjN5EpURE&oh=00_AQXhXRLpZftmwbNO_m6N2nvZo3Y7rFyTI4JSYGa2s7VN2g&oe=6B1601AC",
       "link": "https://www.facebook.com/reel/1495902595707582/",
       "publicado_em": "2026-10-08T12:48:33+0000",
       "curtidas": 22,
@@ -315,7 +315,7 @@
     {
       "id": "1753378231566500_1675207237727474",
       "titulo": "👉 Comente LIVE para ter acesso à aula gratuita sobre autonomia de sono 👈\n\n#sonodobebe #rotinadobebe #recemnascido #maedeprimeiraviagem #ma",
-      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t51.82787-10/919208743_18486698404112114_3396046357151920007_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=cxMYMdxQL7wQ7kNvwH2zpms&_nc_oc=AdrI3lueG8QdsA-TXyPUZEvW3IIwQ3Lr9dMPKQ5WHJ8mtYXQ3WGKn12Juu820StczdQ&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=1jJegiUGtxy5Vf5GG4Xogw&_nc_tpa=Q5bMBQLNUQ1_EgI2s8J1kJExCjCw9W9J8pyeMssOAyxiXn-RqeP7exDZc2JNViMywMi4FprzU48dcc1-&oh=00_AQUQh9yhorONokHNb6aD4RLsEObbihUVSpuFfCWNE38iEw&oe=6B14A7C8",
+      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t51.82787-10/919208743_18486698404112114_3396046357151920007_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=cxMYMdxQL7wQ7kNvwH2zpms&_nc_oc=AdrI3lueG8QdsA-TXyPUZEvW3IIwQ3Lr9dMPKQ5WHJ8mtYXQ3WGKn12Juu820StczdQ&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=bRqKznFZp33gpM1bz17D7A&_nc_tpa=Q5bMBQLYtBSa82x-3eivJGEazMTgA7oYZ7hBJc_4Y8Ife9yV9XJDvT0cSPy8qzSSuPhYgaq7Hw9Bw2v1&oh=00_AQUUiYX8GyagtBMu6irSyeihbJQs1sGdje3WoQ_DQXAnog&oe=6B15F948",
       "link": "https://www.facebook.com/reel/1837726977460110/",
       "publicado_em": "2026-11-21T20:00:26+0000",
       "curtidas": 17,
@@ -326,7 +326,7 @@
     {
       "id": "1753378231566500_1675208384394026",
       "titulo": "QUER O LINK? Comente \"QUERO\" ❤️\n\nNinho redutor\nSono do bebê\nNinho redutor para amarrar\nBerço do bebê\nNinho confortável e seguro\nNinho ajustá",
-      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t51.82787-10/904864225_18485540449112114_8331628815332945646_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=4hNniV5SLV0Q7kNvwE-AjmD&_nc_oc=AdpyN-ndyyft4wPBkfFchnJ8Ar0sR0GLR9WlmIJ0YRN5wNkJnVchbAfYULu7PDIGkHY&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=zGKbeiZoK3uNkzSHXSA36Q&_nc_tpa=Q5bMBQKk-m1ghjqCkGoChO5QEz4_TnLK4rnsEK5QxoUYT3WSp8CocOydenZvqsAs8lPwl2OOi_U4NNG8&oh=00_AQVMGG_vc8qREdcgmp5cFeXaUp7uSWfdqAa7ufqooOuD5A&oe=6B14C07C",
+      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t51.82787-10/904864225_18485540449112114_8331628815332945646_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=03rWaqm2RJQQ7kNvwGrdTk9&_nc_oc=AdrQC5qbOJlx4vJzOu2vWyRoQTPSCvcZHzYEUZrhZxnz9xQ-46M8QX5svuHx5fUJu3Q&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=2nJaYZrzNdT2HPaupcWE4Q&_nc_tpa=Q5bMBQLmj4eeTp3dD-WhblyNgGqEBYdQX26HjlwJEiIEYgCIMxvvXWFVddAX-hMK8byq2I6j4dKYr2Xu&oh=00_AQXDAfrBx6GvjoLnuAxlO1J2jd_Ygc1K9vJ-gEFxuwzYXQ&oe=6B1611FC",
       "link": "https://www.facebook.com/reel/1152582990587653/",
       "publicado_em": "2026-11-24T20:00:18+0000",
       "curtidas": 12,
@@ -337,7 +337,7 @@
     {
       "id": "1753378231566500_1675207777727420",
       "titulo": "Comente: CONSULTA para receber mais informações 🥰\n\n#sonodobebe #rotinadobebe #recemnascido #maedeprimeiraviagem #maternidade #newborn #berç",
-      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t51.82787-10/903005639_18486200062112114_7595874960476951973_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=Xh0OwU1u6HEQ7kNvwEGyrIj&_nc_oc=AdrXjWEe2aw1V32vZWp-6R8kdsRm1uAVOMQbZYRjTVgsAGhqizUIZyKAHQEGa88bnAM&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=9VqnbtXLb3Mn5eZdqpV68g&_nc_tpa=Q5bMBQK_EG8WeHDratwWBnZ3dePxbSETIRNvUJQ8RkqTxIInUZkkUkU9PfuFsGpFmzzIJTlVfzfaf50a&oh=00_AQUmLB_w2QazpG3wmskbrrRjVJ1drVj6oOK13uDrFkSXpQ&oe=6B14C6D0",
+      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t51.82787-10/903005639_18486200062112114_7595874960476951973_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=sjrkEGIu_6gQ7kNvwFutEVJ&_nc_oc=AdqAgpntX1Z4wyOVJYtzqSN8cq_4HQRUM6UqLOvjeqfSrO73RAb5wPJ793QTmOvZ6W4&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=vERC9wtD_15dOYHiXWYY7g&_nc_tpa=Q5bMBQLUfiNzNUb8os0oo-etvDWiHP6-VzuEOBUiIf3l6v8sLDxmnAtV-3TOV5sszyOPBfFJPsMkah8r&oh=00_AQVAv_QMQsfBGw57VYoCyCj4HSCtsUehYh5hHgVF9LvNqA&oe=6B161850",
       "link": "https://www.facebook.com/reel/1454513643529327/",
       "publicado_em": "2026-11-23T05:00:04+0000",
       "curtidas": 9,
@@ -348,7 +348,7 @@
     {
       "id": "1753378231566500_1675207431060788",
       "titulo": "Comente #AMA para receber o E-book Gratuito: Por que meu bebê parece não saciar no seio?\n\n#recemnascido #newborn #gestacao #maedeprimeiravia",
-      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t51.82787-10/903005723_18486535870112114_1975211499340001153_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=J-FarhF-XuEQ7kNvwEpIbLh&_nc_oc=AdpZeDlDMb6q-aX9bgyRQzJ_2E73duZE0EUHlxRYtxDaalP3REvTJGRUeQbWAKd_B8U&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=1jJegiUGtxy5Vf5GG4Xogw&_nc_tpa=Q5bMBQItjcakx4niWDBy7g8CznsIKEZi_NW7bZrW8tr_RQD2thSqZkZRBMJhLyfC0b_XiV8cWN-Bsn2F&oh=00_AQVtXZH1FS8cmrsbl-wShheCaCq7MWWQegTS7KdAqaq28A&oe=6B14DCAA",
+      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t51.82787-10/903005723_18486535870112114_1975211499340001153_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=t0hmsvmC8qcQ7kNvwHFbdgS&_nc_oc=Adq92iK0ULJrzmmGq4d0CMcg9Byx3keySY0e0dFnh92qNfgGJfSMVODezT8nZ9pSY6E&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=bRqKznFZp33gpM1bz17D7A&_nc_tpa=Q5bMBQJCxOBtzjVn3SfieUsTcTJ8RAYG9FVXNoOd1Sr_SocQ9gKLY7-61bsZaJ1X_Iwv9NQv4njXIHcQ&oh=00_AQU0gwRinQoT0A_5L_ng-I5DR19rk_lRuc6HP5z-9hpHEQ&oe=6B162E2A",
       "link": "https://www.facebook.com/reel/1125081130335910/",
       "publicado_em": "2026-11-22T05:00:13+0000",
       "curtidas": 10,
@@ -359,7 +359,7 @@
     {
       "id": "1753378231566500_1675207107727487",
       "titulo": "Comente ENXOVAL e receba gratuitamente o e-book Enxoval Descomplicado ❤\n\n#recemnascido #newborn #bebe #maternidade #maedeprimeiraviagem #ges",
-      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t51.71878-10/912402617_1156670283608491_8601888065260106705_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=mSDG8A6lDn4Q7kNvwGBr7Qv&_nc_oc=AdoFc9nRVfNcSVSXC1qwg-bTcVDbfOBd2yx71EEGSfpBHrRRPmX3DXqjQiKgxjHRY8U&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=1jJegiUGtxy5Vf5GG4Xogw&_nc_tpa=Q5bMBQJL_JJe0cY4HuLeJHuBiW_WFHyFW7i0_MgXSQzxZuS-2F6Tx01Oj7KJ9v9gzxzGKRzDq4C9WyKe&oh=00_AQU-bpAjCtLPkxRQhKyLdI8iRXv7OSnIr8bWq5jSPGpV3w&oe=6B14B850",
+      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t51.71878-10/912402617_1156670283608491_8601888065260106705_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=mSDG8A6lDn4Q7kNvwGBr7Qv&_nc_oc=AdoFc9nRVfNcSVSXC1qwg-bTcVDbfOBd2yx71EEGSfpBHrRRPmX3DXqjQiKgxjHRY8U&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=bRqKznFZp33gpM1bz17D7A&_nc_tpa=Q5bMBQKKoAI263vw3ZtKdigzwnfkwTAlhkRonf36diuJcrmmafNgq9s9WPoP8u1gnSmwhSSn_EveVOD3&oh=00_AQWZfG7tnmnrNLbVDszyPBJZu6K58sa2KhJPXo7VYhcOdg&oe=6B1609D0",
       "link": "https://www.facebook.com/reel/1887585302666959/",
       "publicado_em": "2026-11-21T17:01:42+0000",
       "curtidas": 10,
@@ -370,7 +370,7 @@
     {
       "id": "1753378231566500_1675209244393940",
       "titulo": "Comente: CONSULTA para receber mais informações 🥰\n\n#recemnascido #newborn #gestacao #maedeprimeiraviagem #amamentação #pega #leitematerno #",
-      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t51.82787-10/902954693_18484705708112114_988738891696600562_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=wXMpcWrcv5EQ7kNvwEXl4gY&_nc_oc=Ado9rumyF3feTpPybKDU426hfBHLbIztFY2hJOm5phgUGk9NROGOpPNrHyjB7Gr9_T4&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=3jg4lC8TezYkBbIihLaNiQ&_nc_tpa=Q5bMBQIF1dQcAREFe2a9eB3kSoIsNJ7dDI0lkaYL5lqf7z6ed27K3QINHD8RE6zQJKacpzh8dt3dzo_j&oh=00_AQVXVj9dI2ynUr2tpeZpHmDT1Xt0_QR0W7kVrif5OpwBUA&oe=6B14BB49",
+      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t51.82787-10/902954693_18484705708112114_988738891696600562_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=wXMpcWrcv5EQ7kNvwEXl4gY&_nc_oc=Ado9rumyF3feTpPybKDU426hfBHLbIztFY2hJOm5phgUGk9NROGOpPNrHyjB7Gr9_T4&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=WdpIenQKubOOS2AKUAORyA&_nc_tpa=Q5bMBQL6nYyFX_qDFi-2aVyfOUGsyP_LMJRSXrPUM9DV50HRVkHeaUQJmq4-EAw1jQbFcCihx30kM-Qo&oh=00_AQW56c25Rklgz3rQ0Lcsv8G3pbFB7ViJDbMnWpI06Gws7g&oe=6B160CC9",
       "link": "https://www.facebook.com/reel/4576540969251546/",
       "publicado_em": "2026-11-26T20:00:14+0000",
       "curtidas": 9,
@@ -381,7 +381,7 @@
     {
       "id": "1753378231566500_1675208821060649",
       "titulo": "👉 Comente GESTANTE para ter acesso à aula gratuita para gestantes 👈\n\n#recemnascido #newborn #bebe #maternidade #maedeprimeiraviagem #gesta",
-      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t51.82787-10/902954860_18484982131112114_81830686944225778_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=FQLNXXBwh40Q7kNvwF1cALh&_nc_oc=Adr1If3eDZsyjvRMH65DO1pTJpmmH_W0MgYcxv98NGRpfKZYbI29BlUF5W5KprKRKcI&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=zGKbeiZoK3uNkzSHXSA36Q&_nc_tpa=Q5bMBQJgcgsFBpAJmBnSx7Jz0qLEL5JUoZlb1lTNxFLKUjwb7tVXALT03i1jnXDovIsZlbYQP0DwxSLN&oh=00_AQVf0C_7tEp6aGQzNDNtsDtptz0Ecg3wztXJIMBDwviHEQ&oe=6B14DAAD",
+      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t51.82787-10/902954860_18484982131112114_81830686944225778_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=FQLNXXBwh40Q7kNvwF1cALh&_nc_oc=Adr1If3eDZsyjvRMH65DO1pTJpmmH_W0MgYcxv98NGRpfKZYbI29BlUF5W5KprKRKcI&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=WdpIenQKubOOS2AKUAORyA&_nc_tpa=Q5bMBQJSXpff0ihnlamt3jRy-fvaJu_t_HixE725hizyFi2A3m3ERyEsWvUmTjGiRvFgaMN-2iKv8TW0&oh=00_AQUPpGaktNQ0d4h1LnCgYDjkgeqsqeUmht1LfLDNQxY2EA&oe=6B162C2D",
       "link": "https://www.facebook.com/reel/2170020967723189/",
       "publicado_em": "2026-11-26T02:00:06+0000",
       "curtidas": 7,
@@ -390,9 +390,20 @@
       "engajamento": 8
     },
     {
+      "id": "1753378231566500_1675210027727195",
+      "titulo": "Comente ENXOVAL e receba gratuitamente o e-book Enxoval Descomplicado ❤\n\n#recemnascido #newborn #bebe #maternidade #maedeprimeiraviagem #ges",
+      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t51.82787-10/860339486_18483927742112114_2462877908473676876_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=xi9DG9_TMmAQ7kNvwHF6ANz&_nc_oc=AdqDFMSouB8kpbS_8TS_yCA9Gx3kvB3_RXRvORqhrTwaMJ6br9_kOhHIjHH9Qr2JavQ&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=XjKPP9VCsoQbmVETXDHjow&_nc_tpa=Q5bMBQL98VAZIf8KSKRjG_HOdNZTnfZXAhKrvPltIQLaBrai4hnFRaFyTJHY_C6uWjf2AUDtr8B9-OWI&oh=00_AQXrDNp9GtXbz3FFvr2YhHQ1qWg8SxRlCGn93S2oIoTjfQ&oe=6B162031",
+      "link": "https://www.facebook.com/reel/29318401317776807/",
+      "publicado_em": "2026-11-28T17:00:28+0000",
+      "curtidas": 6,
+      "comentarios": 0,
+      "compartilhamentos": 0,
+      "engajamento": 6
+    },
+    {
       "id": "1753378231566500_1675209761060555",
       "titulo": "👉 Comente AULA para ter acesso à aula gratuita de amamentação 👈\n\n#recemnascido #newborn #gestacao #maedeprimeiraviagem #amamentação #pega ",
-      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t51.82787-10/899610091_18484367728112114_2726109537811922087_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=MwAwF8uV7BQQ7kNvwEw6M4b&_nc_oc=AdoC5kZRa-SwqRn8R9po3MnDYbHFRAvJE1_NLeuGbOGlcqTwO-wZN-fzaGowGu0kVzI&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=3jg4lC8TezYkBbIihLaNiQ&_nc_tpa=Q5bMBQL4cRw34E_RoBV-nT88X1_GM1mps_9WWCnk948vKxj3_ZVN3RsHtip1SH32ocfD60_-1sX6D_Tv&oh=00_AQXPfiCpSsX5dVwyh_JFFM784hh9tCN3rQW72WRzjD19Cg&oe=6B14C232",
+      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t51.82787-10/899610091_18484367728112114_2726109537811922087_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=MwAwF8uV7BQQ7kNvwEw6M4b&_nc_oc=AdoC5kZRa-SwqRn8R9po3MnDYbHFRAvJE1_NLeuGbOGlcqTwO-wZN-fzaGowGu0kVzI&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=XjKPP9VCsoQbmVETXDHjow&_nc_tpa=Q5bMBQJuDT13m41sfUFHcdG1DoaNcu2RsF23lI8PlMtRBoeXJj-p5xhFX5TaIa8u_oH0VlNQTciwnYZ-&oh=00_AQWSgvquyYl0FnHpH7f0H61W0BhauqWREGLy6jxV_aLMQA&oe=6B1613B2",
       "link": "https://www.facebook.com/reel/1939165987053681/",
       "publicado_em": "2026-11-27T17:00:21+0000",
       "curtidas": 6,
@@ -403,7 +414,7 @@
     {
       "id": "1753378231566500_1675209407727257",
       "titulo": "🤰 Comente MATERNITY e entra no grupo da Black Maternity no WhatsApp.\n\n#recemnascido #newborn #bebe #maternidade #maedeprimeiraviagem #gesta",
-      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t51.82787-10/895915669_18484564297112114_3345001483546099934_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=jQTucP67F9QQ7kNvwHsJro1&_nc_oc=AdrEkxdqoziZm3ClrM_Ycv3ybqN5DjcT1yJeSYWS4Z8pJ5i3puIWYmFJoUsxevfz50I&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=3jg4lC8TezYkBbIihLaNiQ&_nc_tpa=Q5bMBQKzd-vmctT21-Csh7K1U2uGkO4rNJSV9TBxy8m1w9Y_o6us9wBOSIExbqSsJackdPtxCj6819_J&oh=00_AQV1TpcL4LsSnAQLOBGcLzBZ1e5uha5pwL_V6vmhoN39Fg&oe=6B14C5BA",
+      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t51.82787-10/895915669_18484564297112114_3345001483546099934_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=jQTucP67F9QQ7kNvwHsJro1&_nc_oc=AdrEkxdqoziZm3ClrM_Ycv3ybqN5DjcT1yJeSYWS4Z8pJ5i3puIWYmFJoUsxevfz50I&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=WdpIenQKubOOS2AKUAORyA&_nc_tpa=Q5bMBQJzoBOIq1_xT_C04IczEc1yRphxyAEvA_Iste2oCelSlfGmL7o8rnTV4dM1N_JNAjxhIrOXnIof&oh=00_AQXHhWDqlTdovJe06uw65BepcQNFsP6S6VEuWSjrYoCahg&oe=6B16173A",
       "link": "https://www.facebook.com/reel/1441192194838000/",
       "publicado_em": "2026-11-27T02:00:15+0000",
       "curtidas": 6,
@@ -414,7 +425,7 @@
     {
       "id": "1753378231566500_1675208727727325",
       "titulo": "Comente #AMA para receber o E-book Gratuito: Por que meu bebê parece não saciar no seio?\n\n#recemnascido #newborn #gestacao #maedeprimeiravia",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t51.82787-10/902954547_18485125396112114_4180758251091388249_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=clKfM3lRoDAQ7kNvwEw2aAZ&_nc_oc=Adpe891kPIj5KyWA41vrYuSmZiazxuTvXIsCICQC7_wXxFTOZ8Huvad7xA2wVC_trK0&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=zGKbeiZoK3uNkzSHXSA36Q&_nc_tpa=Q5bMBQKc3ghonn6b5YldU8oAsKLAGWBrvycIG2OQk6aqGkHv9MHxqWQwM4MM1bAdadKYg_sM17NAoPwp&oh=00_AQXOomgLuEYoGbDCL5WMXQjRbQN4oRPJl9xQeD2WtjsGIg&oe=6B14B680",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t51.82787-10/902954547_18485125396112114_4180758251091388249_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=clKfM3lRoDAQ7kNvwEw2aAZ&_nc_oc=Adpe891kPIj5KyWA41vrYuSmZiazxuTvXIsCICQC7_wXxFTOZ8Huvad7xA2wVC_trK0&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=WdpIenQKubOOS2AKUAORyA&_nc_tpa=Q5bMBQKWK9jgTHdwr-6GLG6_OlT9ssYgxjZwuf4kM33YaC3m6fPZltHSMOxcQINbns7QPPTc52H8cIDQ&oh=00_AQWn7QPFTPKFCb8gQ0cvYIiP9lbFuaLFZaq2LRoJ5Xy57A&oe=6B160800",
       "link": "https://www.facebook.com/reel/1838359230810484/",
       "publicado_em": "2026-11-25T20:00:06+0000",
       "curtidas": 5,
@@ -425,7 +436,7 @@
     {
       "id": "1753378231566500_1675208041060727",
       "titulo": "👉 Comente AULA para ter acesso à aula gratuita de amamentação 👈\n\n#recemnascido #newborn #gestacao #maedeprimeiraviagem #amamentação #pega ",
-      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t51.82787-10/902954501_18485819776112114_6940309855899862071_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=RxSKHfRbRKEQ7kNvwESJW0n&_nc_oc=Adq8o0NyMMDPc8up5hTbwjVkP9MX4nCQXuCpuZpzPKjrqQhomaxJx_FE7_qY4T_4cAg&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=9VqnbtXLb3Mn5eZdqpV68g&_nc_tpa=Q5bMBQLnYTAb-g9lLvtQYw2aeSShlKJYCd64yFNhZrRV6U65VCvj26F9a3xy-Ib9XPtQ-gTemwlDbsC2&oh=00_AQX0_tcFHGVJMznY367O0mfyalznrOX-tWdIXDz3Ieip7A&oe=6B14B35A",
+      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t51.82787-10/902954501_18485819776112114_6940309855899862071_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=RxSKHfRbRKEQ7kNvwESJW0n&_nc_oc=Adq8o0NyMMDPc8up5hTbwjVkP9MX4nCQXuCpuZpzPKjrqQhomaxJx_FE7_qY4T_4cAg&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=vERC9wtD_15dOYHiXWYY7g&_nc_tpa=Q5bMBQJEATJKzb40i3Fl_l8Hqba6v-RvamXSyfgOgvSTUdXXmYODA13iJMUKkIuBrn5ci5i1ZZMg0OqH&oh=00_AQXn-jG2Dbs9OBKew3H-J6l1eEGxA_lgs7ZFkvOMlgVarw&oe=6B1604DA",
       "link": "https://www.facebook.com/reel/2293951621152738/",
       "publicado_em": "2026-11-24T02:00:03+0000",
       "curtidas": 5,
@@ -436,7 +447,7 @@
     {
       "id": "1753378231566500_1636209211627277",
       "titulo": "Quem é a especialista da casa sobre o seu filho? Você. 💛\n\nDesde que ele nasceu você aprendeu a ler o que ele precisa antes mesmo dele saber",
-      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/850134027_2929823604064167_5577258945252249072_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=Ga_Ep89g7BAQ7kNvwFEl0m_&_nc_oc=AdqbjwaDgwHeMF62sigPVzdxcN1sFIX_QmnHynUMaE1UOSP69m0yeUIM3qj3tXBwbLg&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=STN_2GK4iwtVmVwxoOCF6Q&_nc_tpa=Q5bMBQISnV2RHGAwiUHwOlqzCgqDghxlgRXEszKRTZp5LVYoXxYtDaKz43J1kPDOXnGU61p8VIDoFAoN&oh=00_AQWlXS0SH2BGb4CFfWK_4JkDh0P-Ie0XZlACAk2pkVrMIA&oe=6B14B892",
+      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/850134027_2929823604064167_5577258945252249072_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=osjMKfSircgQ7kNvwG2RduR&_nc_oc=AdpFW_wLB9pfafdHUUSJURhRuTbdQDNT_WsrhWBZ1QRrWcVrMwVl-BI8n9ryV6KWE8U&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=lExwvgNtYd9HooMin-Bnyw&_nc_tpa=Q5bMBQJVfys5Q12SqFB3SCq6V4tbgYEhdTkMYX38pq_yVfS78u7ZPNgorSWVaHxgIkiPGMZr0FlmOq6J&oh=00_AQV3l5y9p-pdIz9CoW5222Lg4R1E8cxJ6WNMS5AxDwFMlQ&oe=6B160A12",
       "link": "https://www.facebook.com/reel/2929823440730850/",
       "publicado_em": "2026-10-14T11:05:38+0000",
       "curtidas": 6,
@@ -445,9 +456,31 @@
       "engajamento": 6
     },
     {
+      "id": "1753378231566500_1675211201060411",
+      "titulo": "QUER O LINK? Comente \"QUERO\" ❤️\n\nLixeira anti odor\nLixeira para quarto do bebê\nEnxoval do bebê\nFraldas do bebê\nLixeira sem cheiro\nFraldas su",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t51.82787-10/883300056_18482631349112114_4634376202582320423_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=N0o4gLi6TVMQ7kNvwE06Pm4&_nc_oc=Adpv1I52UBLFNgQGuFGCWS71rKdpuhBR_Zp_gCr9rRWK9cLBlt2j56_438fQrXCSUpY&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=QlEzKwLBM61OX5O9XXSlNw&_nc_tpa=Q5bMBQLSeCnI3udfoqOF_nNCGNL5sWbcg0OdZ2DPs9NK7XyNu18gl43WzqWYnhFXFAsLp1Oy_pJmPSav&oh=00_AQUmB-U--JXt6N1B22fQUIUn-K0pPPbgvTnK98VMD4MTvg&oe=6B162680",
+      "link": "https://www.facebook.com/reel/1163033559749654/",
+      "publicado_em": "2026-12-01T05:00:11+0000",
+      "curtidas": 5,
+      "comentarios": 0,
+      "compartilhamentos": 0,
+      "engajamento": 5
+    },
+    {
+      "id": "1753378231566500_1675211111060420",
+      "titulo": "Comente ENXOVAL e receba gratuitamente o e-book Enxoval Descomplicado ❤\n\n#recemnascido #newborn #bebe #maternidade #maedeprimeiraviagem #ges",
+      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t51.82787-10/883300082_18482854993112114_6612650465803676194_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=e-GxaWjL_9MQ7kNvwGAUuhq&_nc_oc=AdobUjfYKzM_xaQOy7ZrUDLqrFvnidEjoH3-h5LfQj9v7diYazHctlTbAG02sEJ8Bqs&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=QlEzKwLBM61OX5O9XXSlNw&_nc_tpa=Q5bMBQLcDq4W3M_Gqpwo3n8-3NoLFQL7GpY2-qbNxoA2kzAC4E01ze6sUciZ2ywIVTqkYp_HMizU0qYW&oh=00_AQXrCYLqryBKC4gX9aTmv6-7R0pRvg9plYM_5ql1KlaROg&oe=6B161EEE",
+      "link": "https://www.facebook.com/reel/2248064792797683/",
+      "publicado_em": "2026-12-01T02:00:36+0000",
+      "curtidas": 4,
+      "comentarios": 1,
+      "compartilhamentos": 0,
+      "engajamento": 5
+    },
+    {
       "id": "1753378231566500_1675210821060449",
       "titulo": "🤰 Comente MATERNITY e entra no grupo da Black Maternity no WhatsApp.\n\n#recemnascido #newborn #bebe #maternidade #maedeprimeiraviagem #gesta",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t51.71878-10/887085645_1058089443920106_136546754425768345_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=oMfoW_BfQPwQ7kNvwFRoGPy&_nc_oc=Adq59VQpJzAtMG1E2rJ9BD0kcoeGW8kB8OWTFGfVhhRbO_PgNgLOhinOfX7qIC88KHI&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=gw1Tk7X55GQlOblKbK9Q3w&_nc_tpa=Q5bMBQKMfdFcc8fYbqWzLCUpOOuosJm3IFd00wg8qjga0WWjTkVvcVO80d9dQb6CPZ2r1dZ-Q9Y-KgrF&oh=00_AQX5OsoxDtPS6dB3GuJEeAMWkPNNUP8W2NoYykj_HAGa1A&oe=6B14CF26",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t51.71878-10/887085645_1058089443920106_136546754425768345_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=64Hq55ZMCgwQ7kNvwHN31Ya&_nc_oc=AdqCraC8Tzk5zOzHmKWyz84yarg_7VqJqKbqa-dZHnPUX2CwuMhzww5LI26BdfxN7sQ&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=OstOKtLX09eu6iMwTIatag&_nc_tpa=Q5bMBQI8g-v-4eEQPlzKXR6RTZVv1N5Ywkl9O8GRkAd5J2sb6CO0Uk-zMzWf97pwWvAQ9Ripj8OUdxfX&oh=00_AQWXKNL6AwworiO-0cBJfc7ufnzc6b5bqfgk6t1VLVqydg&oe=6B1620A6",
       "link": "https://www.facebook.com/reel/1634604661221616/",
       "publicado_em": "2026-11-30T05:00:11+0000",
       "curtidas": 5,
@@ -456,20 +489,9 @@
       "engajamento": 5
     },
     {
-      "id": "1753378231566500_1675210027727195",
-      "titulo": "Comente ENXOVAL e receba gratuitamente o e-book Enxoval Descomplicado ❤\n\n#recemnascido #newborn #bebe #maternidade #maedeprimeiraviagem #ges",
-      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t51.82787-10/860339486_18483927742112114_2462877908473676876_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=xi9DG9_TMmAQ7kNvwHF6ANz&_nc_oc=AdqDFMSouB8kpbS_8TS_yCA9Gx3kvB3_RXRvORqhrTwaMJ6br9_kOhHIjHH9Qr2JavQ&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=jmFyPcfWuX90FSVyNNDMzw&_nc_tpa=Q5bMBQJMCdx0BKTXiQ__p9HgmrApuARIwZkkZEpZvIhT5-5WHd67pEr_bAsLRCN-cEcQt2dAQoeQQdaL&oh=00_AQWOGgSqAS_eMP9_Iou8plofVNHWKJUQEA1nFINRQbrRlQ&oe=6B14CEB1",
-      "link": "https://www.facebook.com/reel/29318401317776807/",
-      "publicado_em": "2026-11-28T17:00:28+0000",
-      "curtidas": 5,
-      "comentarios": 0,
-      "compartilhamentos": 0,
-      "engajamento": 5
-    },
-    {
       "id": "1753378231566500_1675208244394040",
       "titulo": "💛 Comente BF que eu te mando o link do grupo exclusivo da Black Friday no WhatsApp.\n\n#sonodobebe #rotinadobebe #recemnascido #maedeprimeira",
-      "thumb": "https://scontent-gru3-1.xx.fbcdn.net/v/t51.82787-10/904316006_18485607289112114_1570597336164482772_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=mys88s5ENc0Q7kNvwFs3T0u&_nc_oc=Adrlo97uQu0B1JEjB6qKHN49-7ZX4_FHY9-12T-YKJ79aEQ3_bCuS0nBkYLAhqqWghM&_nc_zt=23&_nc_ht=scontent-gru3-1.xx&edm=AKIiGfEEAAAA&_nc_gid=9VqnbtXLb3Mn5eZdqpV68g&_nc_tpa=Q5bMBQI0m2GTOvmjv6HHfkn1Q_ZuU0EGbV1yf0w2nIXA4_zgI8pa0Qdh_7lg8AMGc5idpuno-RHObuhJ&oh=00_AQW8Cyd--hEGlhjOw4fGAecX_KOAF_SpvT4fbKnf_ZCFrA&oe=6B14A641",
+      "thumb": "https://scontent-gru3-1.xx.fbcdn.net/v/t51.82787-10/904316006_18485607289112114_1570597336164482772_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=TlVHO0UlG0IQ7kNvwHR22Qm&_nc_oc=AdoLqxZSnU9EYdCQXJC1JBjogvJsRVA2nNUtzIJI4HB_O1Jq_GhRbAFjnZVS7m2Ujnk&_nc_zt=23&_nc_ht=scontent-gru3-1.xx&edm=AKIiGfEEAAAA&_nc_gid=2nJaYZrzNdT2HPaupcWE4Q&_nc_tpa=Q5bMBQIJbUPybXhEt5pK11D013QHcRHjQqFhY4NWfDT-KTLoQFO-PXLm-LlTXXyTxnB8lHF81E6NvVlV&oh=00_AQU_8KgWSBw1L92uxszXsHgdAOnns0c-s13sz3Pv79OykQ&oe=6B15F7C1",
       "link": "https://www.facebook.com/reel/2344569586393626/",
       "publicado_em": "2026-11-24T17:00:49+0000",
       "curtidas": 3,
@@ -480,7 +502,7 @@
     {
       "id": "1753378231566500_1675207511060780",
       "titulo": "QUER O LINK? Comente \"QUERO\" ❤️\n\nBabá eletrônica\nSegurança do bebê\nBebê dormindo seguro\nSono do recém nascido\nBabá eletrônica para bebê\nEnxo",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t51.82787-10/902954693_18486369955112114_5821990813122048543_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=04-DHONnCjUQ7kNvwFBao9o&_nc_oc=AdqtbQLCywyOg2e1SMBYA7VOT4G2atJU1E8vzz-8d3X556tJDUwlw_gF6_0B5qVAmeM&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=1jJegiUGtxy5Vf5GG4Xogw&_nc_tpa=Q5bMBQJOlLYvYup_eB9M0feCvf49BLke7nF6UsNWsmu3oaDVTe8ZhioLnRSpmcblaTaXH6A9V9SzuVes&oh=00_AQWqCjmnjYXFSl2vy1brrgrsXjAtwRsBKGydns-OSGHyfA&oe=6B14C8EA",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t51.82787-10/902954693_18486369955112114_5821990813122048543_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=04-DHONnCjUQ7kNvwFBao9o&_nc_oc=AdqtbQLCywyOg2e1SMBYA7VOT4G2atJU1E8vzz-8d3X556tJDUwlw_gF6_0B5qVAmeM&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=vERC9wtD_15dOYHiXWYY7g&_nc_tpa=Q5bMBQIPY49MxCBFnYiLK6rM4KjOWJ0x0biTOh7LUKi-bmuprv8aLuLLIRaEgXYKoEqS4J5eeao-VNOl&oh=00_AQW0IpJcKwowiZpy3B0DftzUD09qw5HtUUZchgJU09LLJg&oe=6B161A6A",
       "link": "https://www.facebook.com/reel/40095326060111144/",
       "publicado_em": "2026-11-22T17:00:52+0000",
       "curtidas": 4,
@@ -489,9 +511,20 @@
       "engajamento": 5
     },
     {
+      "id": "1753378231566500_1675211301060401",
+      "titulo": "Comente #AMA para receber o E-book Gratuito: Por que meu bebê parece não saciar no seio?\n\n#recemnascido #newborn #gestacao #maedeprimeiravia",
+      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t51.82787-10/870141307_18482208475112114_5176038853285526880_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=eLppFHzi0eAQ7kNvwGa8i80&_nc_oc=AdqZJWZDN3NYJZT90jGLyWk1E9VJCoxk4zTGjeJ4ljKs5ttbZKU0OkvfHdFNwmNa3Ss&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=QlEzKwLBM61OX5O9XXSlNw&_nc_tpa=Q5bMBQKsH_KYoXvdjY2g9pnOJ29ryzPVZF9Au6IQ8rIAVaM7nd-Dn-VCh60uES0zuUR5nt_cZiqQqyGA&oh=00_AQVhNYkrlYbot4qBRxqHLdxDvD51AGVXqc5JD2xs4KuQFw&oe=6B16139B",
+      "link": "https://www.facebook.com/reel/1460052588813608/",
+      "publicado_em": "2026-12-01T17:00:01+0000",
+      "curtidas": 3,
+      "comentarios": 1,
+      "compartilhamentos": 0,
+      "engajamento": 4
+    },
+    {
       "id": "1753378231566500_1675209977727200",
       "titulo": "QUER O LINK? Comente \"QUERO\" ❤️\n\nRuído branco\nMáquina de ruído branco\nSons calmantes para bebê\nAparelho de luz noturna\nMáquina de som\nAparel",
-      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t51.82787-10/886060447_18484076953112114_7253736423583050418_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=AigyPQc0MkEQ7kNvwGxoXT5&_nc_oc=Adp8c5aa5rt_Xt_ba-1MM66kzCprM1zCwCM1XCljZoqTIcSDqVrHxTcNeZqanbIum5k&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=jmFyPcfWuX90FSVyNNDMzw&_nc_tpa=Q5bMBQJqGB9hJZV4ntXZSq7JFMAoS-ZsS57xZL6vc02QjSZsO5Ozqes8zFBBFqNEso7al4uV-GJgNdBh&oh=00_AQWCjuNzXGVDLONRRQy0-30AomX6P0_nQ9IBmRphYTYbAw&oe=6B14CB49",
+      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t51.82787-10/886060447_18484076953112114_7253736423583050418_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=AigyPQc0MkEQ7kNvwGxoXT5&_nc_oc=Adp8c5aa5rt_Xt_ba-1MM66kzCprM1zCwCM1XCljZoqTIcSDqVrHxTcNeZqanbIum5k&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=XjKPP9VCsoQbmVETXDHjow&_nc_tpa=Q5bMBQL1on_IgMwEDvz3IteS1IbR3z_vrX1aBe6sDKHVX-3nmLXypp262qSRJ54iY1DoPsIvaamfPCL5&oh=00_AQWuYvGUFYQwcfgtLfXcfiBOrBM7CnpJ4njFEK352CWc8g&oe=6B161CC9",
       "link": "https://www.facebook.com/reel/1126325870320356/",
       "publicado_em": "2026-11-28T05:00:04+0000",
       "curtidas": 4,
@@ -502,7 +535,7 @@
     {
       "id": "1753378231566500_1675209857727212",
       "titulo": "Comente ENXOVAL e receba gratuitamente o e-book Enxoval Descomplicado ❤\n\n#recemnascido #newborn #bebe #maternidade #maedeprimeiraviagem #ges",
-      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t51.82787-10/893294842_18484292008112114_3211481878230928702_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=NWp26cUNNQUQ7kNvwGQbjYe&_nc_oc=AdrDDGKOhgqfEDiT--0UuBr60a_srzwCBJdNTotCbTkVbpZnGjWAvZwkaxAgifxIrQ4&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=3jg4lC8TezYkBbIihLaNiQ&_nc_tpa=Q5bMBQJoGi5YcUbB7a4GarPSnQCvMzfzaV3_ra9BElgGYCA1_VPQu6T254QUSez1aJHrKAFZ6m_lWhXg&oh=00_AQVbi7fPe1Vm9l4hUh71Els1nHDdoWMMEd-cnXNnrXLHrg&oe=6B14C925",
+      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t51.82787-10/893294842_18484292008112114_3211481878230928702_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=NWp26cUNNQUQ7kNvwGQbjYe&_nc_oc=AdrDDGKOhgqfEDiT--0UuBr60a_srzwCBJdNTotCbTkVbpZnGjWAvZwkaxAgifxIrQ4&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=XjKPP9VCsoQbmVETXDHjow&_nc_tpa=Q5bMBQIZqbLCaHaRntQ_mSdAFhaNasbJpZ5kefPCZsWuqwwxB2dcSRXBGBpaT4k63u03tKwV_2S-K8ml&oh=00_AQWqpTEKbdQUG8rf5BbOZjhF53hNK5x2LV7xiOC62gzbDg&oe=6B161AA5",
       "link": "https://www.facebook.com/reel/29234398969560901/",
       "publicado_em": "2026-11-27T20:00:07+0000",
       "curtidas": 4,
@@ -513,7 +546,7 @@
     {
       "id": "1753378231566500_1675209124393952",
       "titulo": "👉 Comente LIVE para ter acesso à aula gratuita sobre autonomia de sono 👈\n\n#sonodobebe #rotinadobebe #recemnascido #maedeprimeiraviagem #ma",
-      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t51.82787-10/902954518_18484768900112114_8864007512013387138_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=BZcLMLpoqr0Q7kNvwEfygip&_nc_oc=AdqfmVaOrb4dX6ELpLj5bl8UtB6Fntu0TgR9z0bj1Gm0JhH2EHlLiauoxy7oqqv8NLc&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=3jg4lC8TezYkBbIihLaNiQ&_nc_tpa=Q5bMBQLMIojrbrku4HGPXrzS3wlGI_3c1GnPsH3f8uSDIt6djyJ0bZ3mXqGH5xGtk7BzjUe9cWlsp380&oh=00_AQWMownHhtMPRO9Wq9gw5N_bB-Sid4Jw-2vof98vgMPX7g&oe=6B14A86D",
+      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t51.82787-10/902954518_18484768900112114_8864007512013387138_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=BZcLMLpoqr0Q7kNvwEfygip&_nc_oc=AdqfmVaOrb4dX6ELpLj5bl8UtB6Fntu0TgR9z0bj1Gm0JhH2EHlLiauoxy7oqqv8NLc&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=WdpIenQKubOOS2AKUAORyA&_nc_tpa=Q5bMBQKeEzZqQdCsCRgGlHroKqqoq6udz_1xM3hz6fn7bFU9qv4-i_4su_3C0p3Jl5I43R5P5eRHTaQq&oh=00_AQWK4LfxxkArLl9_qZURfUfc-JxXagYP_-t8-7HM1czgYg&oe=6B15F9ED",
       "link": "https://www.facebook.com/reel/1137439749058500/",
       "publicado_em": "2026-11-26T17:02:30+0000",
       "curtidas": 1,
@@ -524,7 +557,7 @@
     {
       "id": "1753378231566500_1675208917727306",
       "titulo": "QUER O LINK? Comente \"QUERO\" ❤️\n\nCartinhas de alto contraste\nBrinquedos para bebê\nBrinquedo recem nascido\nBrinquedo sensorial\nEstimula visão",
-      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t51.82787-10/902954506_18484917169112114_5194021049580091026_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=eCpAqyZNwRoQ7kNvwFIjeF9&_nc_oc=AdoLf37oQUqzj5UIzYs4QlBmDov06RMKCp4xumx-4QBqpfu3LYyzg9oRERtn8U3oxC8&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=zGKbeiZoK3uNkzSHXSA36Q&_nc_tpa=Q5bMBQIso3z1_uSIZVh970M-2UKaxlucv0YqUzMD5YwLi8xcJ_zPfmg6s4RuI79097p8OOIhCql7aTrn&oh=00_AQXzcIECDKnmKjAzDJdlaVRmNIJkk_Aw-aGZd8i8ojujzw&oe=6B14C882",
+      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t51.82787-10/902954506_18484917169112114_5194021049580091026_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=eCpAqyZNwRoQ7kNvwFIjeF9&_nc_oc=AdoLf37oQUqzj5UIzYs4QlBmDov06RMKCp4xumx-4QBqpfu3LYyzg9oRERtn8U3oxC8&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=WdpIenQKubOOS2AKUAORyA&_nc_tpa=Q5bMBQJYPZVsNptMz99RWAQb9KnE6qUwFjC9HmwNvmdr9rDzw-Xt12_vE8NObPJDMVhL7ngHJSZ_QVbX&oh=00_AQUFozRqFmTHFIkcVjiDfX02jl_nY04345eZX4i3ilLsDQ&oe=6B161A02",
       "link": "https://www.facebook.com/reel/1107207345467800/",
       "publicado_em": "2026-11-26T05:00:08+0000",
       "curtidas": 3,
@@ -535,7 +568,7 @@
     {
       "id": "1753378231566500_1675208647727333",
       "titulo": "💛 Comente BF que eu te mando o link do grupo exclusivo da Black Friday no WhatsApp.\n\n#recemnascido #newborn #gestacao #maedeprimeiraviagem ",
-      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t51.82787-10/902954675_18485183779112114_8555746140659830738_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=s0iHH9ks6-gQ7kNvwFax_dB&_nc_oc=AdoBq-WOGlHbFMcyy9WJRJwpLSXJSNVKi2qdyi1vD9UTju2SGpvHMfv08bzv4QjXBf8&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=zGKbeiZoK3uNkzSHXSA36Q&_nc_tpa=Q5bMBQL220q1vjxVk5rOuHyNxtLlizg4h821rvzV86ucST8r5uQDjjV7I6w-9WZAheQhusQsjAaUdTfi&oh=00_AQUIfLpus6h5iNF8-ej2K8C4U9W8dXjSYFnhgeLtu0WKqQ&oe=6B14C69B",
+      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t51.82787-10/902954675_18485183779112114_8555746140659830738_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=s0iHH9ks6-gQ7kNvwFax_dB&_nc_oc=AdoBq-WOGlHbFMcyy9WJRJwpLSXJSNVKi2qdyi1vD9UTju2SGpvHMfv08bzv4QjXBf8&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=2nJaYZrzNdT2HPaupcWE4Q&_nc_tpa=Q5bMBQLX7i06e6lL_U4NBZaP0gcmOGgNbgI4C8sLttXd9eFLCBIdvNF4hIjr9crUF_vNtI2ZvwyBoevQ&oh=00_AQWSojvB1QgmVihd-mmAfW206qIEb4WCnT1_DNxxxEjVkw&oe=6B16181B",
       "link": "https://www.facebook.com/reel/1973856807274728/",
       "publicado_em": "2026-11-25T17:00:33+0000",
       "curtidas": 4,
@@ -546,7 +579,7 @@
     {
       "id": "1753378231566500_1675208561060675",
       "titulo": "👉 Comente LIVE para ter acesso à aula gratuita sobre autonomia de sono 👈\n\n#sonodobebe #rotinadobebe #recemnascido #maedeprimeiraviagem #ma",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t51.82787-10/902954563_18485325070112114_7634560788133047679_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=6o_NBsU1BMsQ7kNvwGHEgsi&_nc_oc=AdodEbdYL0QLXJLbzZiSaKY5DDpmTSdaxj0GuBJUND5yZB7N41FFHP-us14nYsN5d24&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=zGKbeiZoK3uNkzSHXSA36Q&_nc_tpa=Q5bMBQJGA7bqdYbRzXQmbHf4ahl0qOJd2TNwWi8t56ls_r0SDNvHFZ1sS-uGMCladNZRk8fC_0PgwELj&oh=00_AQVrmIAKpD_y7d7YcKAxAlTce31Rj1tGSI0O1wzHAK1Qfw&oe=6B14D313",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t51.82787-10/902954563_18485325070112114_7634560788133047679_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=6o_NBsU1BMsQ7kNvwGHEgsi&_nc_oc=AdodEbdYL0QLXJLbzZiSaKY5DDpmTSdaxj0GuBJUND5yZB7N41FFHP-us14nYsN5d24&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=2nJaYZrzNdT2HPaupcWE4Q&_nc_tpa=Q5bMBQIQm5dx5eODVtbCKA-y3jgO-SzZD95jYQVmATBKkh2yDdniZE9OqP38JUa_U0FyqN2vCaA8E6UP&oh=00_AQXyVPDJjGeWHgIeH0mVmNgyW72vXnxNw3QLOy7yFUKFMw&oe=6B162493",
       "link": "https://www.facebook.com/reel/1815104326361616/",
       "publicado_em": "2026-11-25T05:00:06+0000",
       "curtidas": 3,
@@ -557,7 +590,7 @@
     {
       "id": "1753378231566500_1675207711060760",
       "titulo": "👉 Comente LIVE para ter acesso à aula gratuita sobre autonomia de sono 👈\n\n#sonodobebe #rotinadobebe #recemnascido #maedeprimeiraviagem #ma",
-      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t51.82787-10/902954500_18486253297112114_4376644745436544847_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=T1kmxFaRFPAQ7kNvwHNMHVJ&_nc_oc=AdrJyKl5q6wRl0hlsRJLYs4dVe6MsGH7YjzuuMpo8dFIucNAxdy2iaDnwL3-9RAYppU&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=1jJegiUGtxy5Vf5GG4Xogw&_nc_tpa=Q5bMBQILV_VBd75DivWXz1rJeLix1tF2N0zU0j6Kk_tje35iBW97kPcNpbKDBd9BE6oQJN37nUksu5cK&oh=00_AQXP61A0FbRuievId25ixDPZSmVylbLOxTvdQ8xynmDrjw&oe=6B14B202",
+      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t51.82787-10/902954500_18486253297112114_4376644745436544847_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=T1kmxFaRFPAQ7kNvwHNMHVJ&_nc_oc=AdrJyKl5q6wRl0hlsRJLYs4dVe6MsGH7YjzuuMpo8dFIucNAxdy2iaDnwL3-9RAYppU&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=vERC9wtD_15dOYHiXWYY7g&_nc_tpa=Q5bMBQL7LOpo9Ov8ZS8GC_p8UnrQl3Wk68miUYoY3jBvr2OYb-sH6PD9TZ0F8OmUIxrKgFHzy9HO0gkS&oh=00_AQXfDEGH-wKr6_oWXc8n2yigJG5_cw5gxseHQMilAzty7A&oe=6B160382",
       "link": "https://www.facebook.com/reel/2115711409150019/",
       "publicado_em": "2026-11-23T02:00:14+0000",
       "curtidas": 3,
@@ -566,31 +599,20 @@
       "engajamento": 4
     },
     {
-      "id": "1753378231566500_1675211201060411",
-      "titulo": "QUER O LINK? Comente \"QUERO\" ❤️\n\nLixeira anti odor\nLixeira para quarto do bebê\nEnxoval do bebê\nFraldas do bebê\nLixeira sem cheiro\nFraldas su",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t51.82787-10/883300056_18482631349112114_4634376202582320423_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=N0o4gLi6TVMQ7kNvwE06Pm4&_nc_oc=Adpv1I52UBLFNgQGuFGCWS71rKdpuhBR_Zp_gCr9rRWK9cLBlt2j56_438fQrXCSUpY&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=gw1Tk7X55GQlOblKbK9Q3w&_nc_tpa=Q5bMBQLlNnB6UGsL5YVNBKKlxW8A0Dq0Ap6Tf9nB8oVnOH9_dXMvfZQpHsHTOg55enAGjvnT773CBsbh&oh=00_AQU28r1S_981yH4Z_WIOxCoub4UQlcX5S190uSVYxxxwEQ&oe=6B14D500",
-      "link": "https://www.facebook.com/reel/1163033559749654/",
-      "publicado_em": "2026-12-01T05:00:11+0000",
+      "id": "1753378231566500_1675211497727048",
+      "titulo": "QUER O LINK? Comente \"QUERO\" ❤️\n\nLixador de unhas elétrico para bebê\nKit de unhas para bebê\nLixa segura para recém-nascido\nCuidados com o be",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t51.82787-10/869318691_18481965127112114_5101602150450082156_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=riGIz8S8gYwQ7kNvwFTGDHo&_nc_oc=AdpPUZYShGQ9ugR9jOlp3c7Pjl46P1CpJ7333NqNFRsgmw3lKLuhH1IwlyYnj-sEvQ8&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=QlEzKwLBM61OX5O9XXSlNw&_nc_tpa=Q5bMBQJZRzD9Ip07Oc70wtIJgVvYgHFQBF1lodL6HVaESAWHwjqglOQAdvSbEt92tVAZRg-GuZH1WVsF&oh=00_AQUbgQfCF90kB-znfjmQeZYw3xAELKaQIH9lPeWGMslU9g&oe=6B160EE2",
+      "link": "https://www.facebook.com/reel/1595121799034042/",
+      "publicado_em": "2026-12-01T20:00:17+0000",
       "curtidas": 3,
       "comentarios": 0,
       "compartilhamentos": 0,
       "engajamento": 3
     },
     {
-      "id": "1753378231566500_1675211111060420",
-      "titulo": "Comente ENXOVAL e receba gratuitamente o e-book Enxoval Descomplicado ❤\n\n#recemnascido #newborn #bebe #maternidade #maedeprimeiraviagem #ges",
-      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t51.82787-10/883300082_18482854993112114_6612650465803676194_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=e-GxaWjL_9MQ7kNvwGAUuhq&_nc_oc=AdobUjfYKzM_xaQOy7ZrUDLqrFvnidEjoH3-h5LfQj9v7diYazHctlTbAG02sEJ8Bqs&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=gw1Tk7X55GQlOblKbK9Q3w&_nc_tpa=Q5bMBQLMvQ82d6s63Wcbmuxz4qAjLXAcvw1c7GYdRUABKfupumtY8DeAVeKOcbXqkws-abdXAB_tdl5B&oh=00_AQUMcXV0sAKKMVYmDcUTpsNYFiw1q543IXynkuy44QVXGA&oe=6B14CD6E",
-      "link": "https://www.facebook.com/reel/2248064792797683/",
-      "publicado_em": "2026-12-01T02:00:36+0000",
-      "curtidas": 2,
-      "comentarios": 1,
-      "compartilhamentos": 0,
-      "engajamento": 3
-    },
-    {
       "id": "1753378231566500_1675210651060466",
       "titulo": "Comente: CONSULTA para receber mais informações 🥰\n\n#sonodobebe #rotinadobebe #recemnascido #maedeprimeiraviagem #maternidade #newborn #berç",
-      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t51.82787-10/883374990_18483240952112114_8966953443034973202_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=8a3jP080meQQ7kNvwGPFOU5&_nc_oc=AdpB3Umhhs13z4BWvJU6lr-bfFcFHrWIiqXn7E9W4V9J-78u4NHe3NoA_Cmd5qo50js&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=gw1Tk7X55GQlOblKbK9Q3w&_nc_tpa=Q5bMBQJcjULq3aT5UX6a6su1iBYgK_hQ2DifzopDBETQd_D4m0FsxGtCb0SBCfKmu-OnIu11gR-f93ii&oh=00_AQW78njrAgUlCNjf4clfRZbTwgZXrWc-21KghZgU2s2Xxg&oe=6B14AB3D",
+      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t51.82787-10/883374990_18483240952112114_8966953443034973202_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=stMw4HjF-ZAQ7kNvwH3wj43&_nc_oc=Adr-EjfMwNnSPI-dgDB48FRPVGM0OOWoAP41wDcQBA2YaoMWVeKj8DlawNd9lqz3aMo&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=OstOKtLX09eu6iMwTIatag&_nc_tpa=Q5bMBQJ2TJWaAX12vdssPPLo8bN8O35fVdsutd5L-nhasUr7y5A96rPhRPWxrl1z6eWXSs0WBSOHm5zS&oh=00_AQWwTS1EPsqLoQIedgW-sojJ3sg-uA09SEwV5pnRDuTScA&oe=6B15FCBD",
       "link": "https://www.facebook.com/reel/1410679517525597/",
       "publicado_em": "2026-11-30T02:00:14+0000",
       "curtidas": 3,
@@ -601,7 +623,7 @@
     {
       "id": "1753378231566500_1675210337727164",
       "titulo": "Comente #AMA para receber o E-book Gratuito: Por que meu bebê parece não saciar no seio?\n\n#recemnascido #newborn #gestacao #maedeprimeiravia",
-      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t51.82787-10/882489305_18483667762112114_7072563049354145049_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=hTaZn5i0iIsQ7kNvwG6MCmN&_nc_oc=AdoaX-HQjONEKpeme5WgFBO7Jssc-a4DxMUu7LA5UTnyhwCbV2PNHfRPaplF9PPkhq4&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=jmFyPcfWuX90FSVyNNDMzw&_nc_tpa=Q5bMBQKPGrHh3ccDyQ3BJRM2kDHxe4otUk33KVrXzxmsdD0SYPCmK4ffisDhxlDsZuILqWAJTRDTSKry&oh=00_AQVH_czkn4SXSghsUMczUfIQKOXbS7_22VtaXVM10-fF1g&oe=6B14C27C",
+      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t51.82787-10/882489305_18483667762112114_7072563049354145049_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=hTaZn5i0iIsQ7kNvwG6MCmN&_nc_oc=AdoaX-HQjONEKpeme5WgFBO7Jssc-a4DxMUu7LA5UTnyhwCbV2PNHfRPaplF9PPkhq4&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=OstOKtLX09eu6iMwTIatag&_nc_tpa=Q5bMBQKFmYDsgNSLruGMT6FNlSXFqKg-65g6RM8az_kTweHB46pefnNd2zEYHdbfGFjb80Z7AEyC3Dhx&oh=00_AQVT7peh-8qQwXV2cu6bHMFdvwYsMl_Bv9Y4EPOpVdKtDw&oe=6B1613FC",
       "link": "https://www.facebook.com/reel/1144302318148724/",
       "publicado_em": "2026-11-29T05:00:06+0000",
       "curtidas": 3,
@@ -612,7 +634,7 @@
     {
       "id": "1753378231566500_1675210104393854",
       "titulo": "👉 Comente LIVE para ter acesso à aula gratuita sobre autonomia de sono 👈\n\n#sonodobebe #rotinadobebe #recemnascido #maedeprimeiraviagem #ma",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t51.82787-10/888168080_18483864676112114_2110655501558112595_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=1xZY-VSlHVkQ7kNvwH-LjJg&_nc_oc=AdrnRbyR1FsIqW1pl6FdDOO96YPfnoH_rnUc_MdnbzjPtf4Xf4FU7sFNd1L4CVUv2Ck&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=jmFyPcfWuX90FSVyNNDMzw&_nc_tpa=Q5bMBQLePHefT06kvnouv2FWQYArGmxljX658TQMkdPTP25Y9y_jJJMbKa4hhst3il0ppo4p9a6eQeiJ&oh=00_AQWoRpbSPbiOwWnSVy8rzqqCnZfgQyGf32ockYkli6pwvA&oe=6B14D0EF",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t51.82787-10/888168080_18483864676112114_2110655501558112595_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=CVzRkE2ntYQQ7kNvwEEVS6n&_nc_oc=AdodnCSeKWkMwD7i26PCy8lk-VTlDcO_aL9ToIjlnz3uiwS33OV0Lkl8Rim3mevpUDU&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=XjKPP9VCsoQbmVETXDHjow&_nc_tpa=Q5bMBQK_TiSo4v06-ibOMYRZiGsmUm4AIOVnh4RtdveAkZEEBTOh1fgmTyzpjyHfCvtO76mYNlK7_1Oz&oh=00_AQUuAJ2dlo9sjAdDibBSnHK-jSn_JziPayJ5z3jLtuS3hQ&oe=6B16226F",
       "link": "https://www.facebook.com/reel/1661754718979192/",
       "publicado_em": "2026-11-28T20:00:16+0000",
       "curtidas": 3,
@@ -623,7 +645,7 @@
     {
       "id": "1753378231566500_1675209601060571",
       "titulo": "Comente aqui SONO25 e receba gratuitamente o e-book: O que ninguém te contou sobre o sono do bebê no berço ❤\n\n#sonodobebe #rotinadobebe #rec",
-      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t51.82787-10/891099614_18484511497112114_4299499381557734448_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=oiMcxbwZd9YQ7kNvwEXoao7&_nc_oc=AdrcTLHW3DGr6VcJ0hm2rrKoi0BcNwlFbFW1vS0yPnbgs60GDFrTjrVYU9rc7yCq_-4&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=3jg4lC8TezYkBbIihLaNiQ&_nc_tpa=Q5bMBQLjuomHtWiBAPSx3VVFVy_ldnpP5KveanaEdiQAtXqcx8e1cgyM3VFY66-LgF6fkcYlwpVligxd&oh=00_AQUsTVYIQUFThGC96vIIVompwebd3HIo9bbdxp25Uj5bHQ&oe=6B14B159",
+      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t51.82787-10/891099614_18484511497112114_4299499381557734448_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=oiMcxbwZd9YQ7kNvwEXoao7&_nc_oc=AdrcTLHW3DGr6VcJ0hm2rrKoi0BcNwlFbFW1vS0yPnbgs60GDFrTjrVYU9rc7yCq_-4&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=WdpIenQKubOOS2AKUAORyA&_nc_tpa=Q5bMBQJTUma4pEmgISikocFr1DuRxdUg0fmNJUC8sjGVrJo0v1jbFWCTnXdFfP25LHRAMHujR6jSMbGV&oh=00_AQXR60AUMQOYjliQ5aTqqY_I-nXPRwZwL3H1WYoRTpl4Bw&oe=6B1602D9",
       "link": "https://www.facebook.com/reel/1768598487580253/",
       "publicado_em": "2026-11-27T05:00:16+0000",
       "curtidas": 3,
@@ -634,7 +656,7 @@
     {
       "id": "1753378231566500_1675207854394079",
       "titulo": "🤰 Comente MATERNITY e entra no grupo da Black Maternity no WhatsApp.\n\n#recemnascido #newborn #bebe #maternidade #maedeprimeiraviagem #gesta",
-      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t51.71878-10/907603329_959179447042593_8721416153654973212_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=CQjemTOoZq8Q7kNvwHEK2wJ&_nc_oc=AdqVYp0fb_e3ZLerlolO0Xzqsx28luogfT09zdACGbcMwz3cPqqX8OdbhnxDISYqZzA&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=9VqnbtXLb3Mn5eZdqpV68g&_nc_tpa=Q5bMBQJ2ei_kKFf9-McFqi4pd-aSw_VyfAK5MVnJNEvuqUNcdF8OCj1p2SYvDKX7JUXH7hrpDkGJsaXR&oh=00_AQXxV_jCsWtZzcnjKC3YHnropxJX2qhWR1_QztL6fj5B0A&oe=6B14A724",
+      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t51.71878-10/907603329_959179447042593_8721416153654973212_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=CQjemTOoZq8Q7kNvwHEK2wJ&_nc_oc=AdqVYp0fb_e3ZLerlolO0Xzqsx28luogfT09zdACGbcMwz3cPqqX8OdbhnxDISYqZzA&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=vERC9wtD_15dOYHiXWYY7g&_nc_tpa=Q5bMBQKF2JyWhmc1mN4OaRE-_D8ZjKH_5TFMn294sQ8htERMXw3Qc54QWYrnJWLeaTc_gM4LLjzsRQ9j&oh=00_AQXyqFTVcNSa4SXQ1IlNt1llPzQwNgna2sQLZJG_L2JBvQ&oe=6B15F8A4",
       "link": "https://www.facebook.com/reel/1171670878644251/",
       "publicado_em": "2026-11-23T17:00:33+0000",
       "curtidas": 3,
@@ -645,7 +667,7 @@
     {
       "id": "1753378231566500_1675207651060766",
       "titulo": "Cria conteúdo e quer conhecer o programa? Comenta QUERO que eu te mando o link 👇\n\nHá dois anos eu recomendo produto de bebê aqui. E se você",
-      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t51.82787-10/910059663_18486276466112114_5766802899938192260_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=nYsNUoxV5VoQ7kNvwFDxhF0&_nc_oc=Adpcna6ijY8_-3CPMNesjqyNJ5cfGeeUPag3sfWCO6TQGzhdxHdERex-5C6tPSZdTKw&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=1jJegiUGtxy5Vf5GG4Xogw&_nc_tpa=Q5bMBQLomzZs0iHiDuc3EqhAr9xNFyochhCBMmsDPZIpsIUVryBz-C6ZQO0ttarsI0rSYjoCOEW1lHYJ&oh=00_AQU70vlsdQxZlVcmxaOvbNwQBIyo11exuWSoyuOG41gwUg&oe=6B14CB66",
+      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t51.82787-10/910059663_18486276466112114_5766802899938192260_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=nYsNUoxV5VoQ7kNvwFDxhF0&_nc_oc=Adpcna6ijY8_-3CPMNesjqyNJ5cfGeeUPag3sfWCO6TQGzhdxHdERex-5C6tPSZdTKw&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=vERC9wtD_15dOYHiXWYY7g&_nc_tpa=Q5bMBQKHTDLzU7Tt4_rKtlngFYpGzfbR32q2LZCwQb-FJdpnqgVahR02BUPdwcg_V4eo-rxdQiZwugsg&oh=00_AQXE3Im2_v6lj_-18_IQNVaJOFg4ZEr2JP1jNCEiNay56Q&oe=6B161CE6",
       "link": "https://www.facebook.com/reel/1127059416624895/",
       "publicado_em": "2026-11-22T20:00:06+0000",
       "curtidas": 3,
@@ -656,7 +678,7 @@
     {
       "id": "1753378231566500_1675207344394130",
       "titulo": "💛 Comente BF que eu te mando o link do grupo exclusivo da Black Friday no WhatsApp.\n\n#recemnascido #newborn #gestacao #maedeprimeiraviagem ",
-      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t51.82787-10/902954680_18486584671112114_1861519884803549586_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=xG0m5wZTYBkQ7kNvwEeOUKN&_nc_oc=Adpyz_iXE9IDeqzdZtmrWVKBAD-Txwckf424KvNZJs06nOQ1kAkXJ-BQNCHfxSfJgkM&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=1jJegiUGtxy5Vf5GG4Xogw&_nc_tpa=Q5bMBQKdjqc5r72z5D4NysCCuAH5beQPZzKvsHFk53z1FEV60cVtFAR2FZ0oAvkpxAtDI0JMNbHUc-mw&oh=00_AQXM9pfKjvmqbW-xiDWJJ2cwtiGVX7y1KfLWTguvr1g7gQ&oe=6B14CFCF",
+      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t51.82787-10/902954680_18486584671112114_1861519884803549586_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=xG0m5wZTYBkQ7kNvwEeOUKN&_nc_oc=Adpyz_iXE9IDeqzdZtmrWVKBAD-Txwckf424KvNZJs06nOQ1kAkXJ-BQNCHfxSfJgkM&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=bRqKznFZp33gpM1bz17D7A&_nc_tpa=Q5bMBQLjwq6izshqmspXQYJ2QmYdRyYjHzKumqqrFeOtguWiNBjDRi9MssLZGsStDCV8TlhLt3dpoVGG&oh=00_AQXvveqBSGMC6x2m74AondY82umdkfA5v4W4ymiupwNz6g&oe=6B16214F",
       "link": "https://www.facebook.com/reel/1165436242581960/",
       "publicado_em": "2026-11-22T02:00:10+0000",
       "curtidas": 3,
@@ -665,9 +687,31 @@
       "engajamento": 3
     },
     {
+      "id": "1753378231566500_1675211747727023",
+      "titulo": "QUER O LINK? Comente \"QUERO\" ❤️\n\n#publicidade\n#banhodobebê\n#rotinadobebê\n#maternidade\n#maedeprimeiraviagem\n#brinquedosdebebê\n#atividadespara",
+      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t51.82787-10/864581502_18481014697112114_1386526315588073742_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=o-zn97UDeLUQ7kNvwFZ7r0A&_nc_oc=AdrKwL23WhA3u0nklp-oc77pFlaJkPXGJImWGCBnJjJFx-jk0A5L6fscIUjqz7b5uOI&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=QlEzKwLBM61OX5O9XXSlNw&_nc_tpa=Q5bMBQI_kFFPazkVYNDd-KC0Sab67rN6-TwXJxOlYMH9LGVNHSzCOfNdZImRS1Y8SNj3j4VssvPQRnyK&oh=00_AQX4F15fUeMgb8lHpEtzMe4N7ouWIEzivvyHq2zIC0peIw&oe=6B160B4D",
+      "link": "https://www.facebook.com/reel/4106808776120883/",
+      "publicado_em": "2026-12-02T05:00:13+0000",
+      "curtidas": 2,
+      "comentarios": 0,
+      "compartilhamentos": 0,
+      "engajamento": 2
+    },
+    {
+      "id": "1753378231566500_1675211604393704",
+      "titulo": "Comente aqui SONO25 e receba gratuitamente o e-book: Meu bebê não dorme no berço ❤\n\n#sonodobebe #rotinadobebe #recemnascido #maedeprimeiravi",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t51.82787-10/865812460_18481490239112114_3809761665581466879_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=1YUF0R01jSMQ7kNvwF7UVNx&_nc_oc=AdoZQGwxiyFl0UqqWGgVNWlbO4q99nGgH-50g5wNPNx_-yzG1g5BRSQgJkRLdf3Cu-c&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=QlEzKwLBM61OX5O9XXSlNw&_nc_tpa=Q5bMBQKK2kLmQuJQ4As2oJKkavMiSkEiUIDPShvlGyAOhLdkWpAtuzJZC4cr6rQkYX9hICA5LY9A1tLZ&oh=00_AQUyKH5YjJyvtxLTEwvMS79igrSiGrOJM9RB110xVSfc7A&oe=6B15FA43",
+      "link": "https://www.facebook.com/reel/1173830461989461/",
+      "publicado_em": "2026-12-02T02:00:13+0000",
+      "curtidas": 2,
+      "comentarios": 0,
+      "compartilhamentos": 0,
+      "engajamento": 2
+    },
+    {
       "id": "1753378231566500_1675210501060481",
       "titulo": "👉 Comente LIVE para ter acesso à aula gratuita sobre autonomia de sono 👈\n\n#sonodobebe #rotinadobebe #recemnascido #maedeprimeiraviagem #ma",
-      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t51.82787-10/875347789_18483292462112114_1901672065029898868_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=LWxGedJqJk0Q7kNvwEMpkTp&_nc_oc=Ado18pbL_Jjecz_nH3yjRavjMXAvrqMofT50CdLyAtcPpC5hPW6Dc5IDNg-r-ATdDcc&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=gw1Tk7X55GQlOblKbK9Q3w&_nc_tpa=Q5bMBQLkEG9qYQ6OY0nDlR7jMT1wMXANRjJ64uPsVRUmsF3QTgRovdDz79wAwKQ-0hg6N5JEx_-Asfhz&oh=00_AQV3YXnjm4c6MBCVEvW4GSEdlJ7pWzqcBA3Xj5E2ar1eFw&oe=6B14D5DE",
+      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t51.82787-10/875347789_18483292462112114_1901672065029898868_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=LWxGedJqJk0Q7kNvwEMpkTp&_nc_oc=Ado18pbL_Jjecz_nH3yjRavjMXAvrqMofT50CdLyAtcPpC5hPW6Dc5IDNg-r-ATdDcc&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=OstOKtLX09eu6iMwTIatag&_nc_tpa=Q5bMBQL5vgOdmkxqB_HjGHNc28jEgNyGCJgWsMjvzgL_6qxbOJ_95ZAUEIcOjT49PiSf9MlxgCP12c6T&oh=00_AQVpVa-m2IpOvxgR02-J0cm6IFOI0S8fu1fP1zYPAZBkfA&oe=6B16275E",
       "link": "https://www.facebook.com/reel/2520553905146501/",
       "publicado_em": "2026-11-29T20:00:04+0000",
       "curtidas": 1,
@@ -678,7 +722,7 @@
     {
       "id": "1753378231566500_1675209934393871",
       "titulo": "Praticidade é tudo pra quem tem filho pequeno.\n\nUma cadeirinha que gira 360 mesmo instalada e um carrinho que fecha com uma mão. Conheci a i",
-      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t51.82787-10/893319155_18484134025112114_4577207823342552638_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=Z3D4OPb0Q7YQ7kNvwFJmWJu&_nc_oc=AdrnoYAXNEsNKcEtw18NUI-gCjfPv2jh9Umf_oL3_XiwteHj-wE4W5fnzGZ8GYW96SU&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=3jg4lC8TezYkBbIihLaNiQ&_nc_tpa=Q5bMBQILv7_BuFtv9F_9jT2kC057su9A9Z4o-XmWPjf2WdiOCZ_CII9PnAIiRwe8mVowwev5lmdIUG4z&oh=00_AQWSstGuAGETiF-vEqbk3tL01TxBLsfnQKtP3ljWPP4HVg&oe=6B14A8DA",
+      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t51.82787-10/893319155_18484134025112114_4577207823342552638_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=Z3D4OPb0Q7YQ7kNvwFJmWJu&_nc_oc=AdrnoYAXNEsNKcEtw18NUI-gCjfPv2jh9Umf_oL3_XiwteHj-wE4W5fnzGZ8GYW96SU&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=XjKPP9VCsoQbmVETXDHjow&_nc_tpa=Q5bMBQJ73-2gL4UU1dMQLO6z9OoJj7mOCjbsWgMTVz0mlbB9DT471WYJjK9pk_rq24OXIJyhZhfe2qB1&oh=00_AQVtxQhckKrEt4ijsO3bCQQ55cvg1rdE0fOyx1FeSkkUYw&oe=6B15FA5A",
       "link": "https://www.facebook.com/reel/1482344843829526/",
       "publicado_em": "2026-11-28T02:00:04+0000",
       "curtidas": 2,
@@ -689,7 +733,7 @@
     {
       "id": "1753378231566500_1675208461060685",
       "titulo": "👉 Comente GESTANTE para ter acesso à aula gratuita para gestantes 👈\n\n#recemnascido #newborn #bebe #maternidade #maedeprimeiraviagem #gesta",
-      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t51.82787-10/902954727_18485382085112114_5592608767262606655_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=dAlBDRlB5SkQ7kNvwGPTIVt&_nc_oc=Adptc7ogSrYlu2BHcg8pmqUxynGa_Inluj4Ffn6rdqre4gynCKldeSraNnF_61OZM1w&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=zGKbeiZoK3uNkzSHXSA36Q&_nc_tpa=Q5bMBQJ1wOhNDMPzbHuqU71k9-_76oHs2th7scKxsAAprAQ1bV58K7vYT3UO1N0zDW3Y-owAPcGRIERX&oh=00_AQUQ7fATPQpB-LABr3BuubwL_lRGKMWMfIpODCs6CbYPaA&oe=6B14A9A4",
+      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t51.82787-10/902954727_18485382085112114_5592608767262606655_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=dAlBDRlB5SkQ7kNvwGPTIVt&_nc_oc=Adptc7ogSrYlu2BHcg8pmqUxynGa_Inluj4Ffn6rdqre4gynCKldeSraNnF_61OZM1w&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=2nJaYZrzNdT2HPaupcWE4Q&_nc_tpa=Q5bMBQIfYFs8intOEjB6q1DiMKW0p7RZMfwRzob_bax-seCHFxlPgM2VXjyTjGRa_DQ0RQi2l_9n2Vgm&oh=00_AQWGUKXL_AXZlpd2jK5iehZmAve20ygRKA4yXxwJtjoHhg&oe=6B15FB24",
       "link": "https://www.facebook.com/reel/1616009293084380/",
       "publicado_em": "2026-11-25T02:00:10+0000",
       "curtidas": 1,
@@ -700,7 +744,7 @@
     {
       "id": "1753378231566500_1675208181060713",
       "titulo": "Comente ENXOVAL e receba gratuitamente o e-book Enxoval Descomplicado ❤\n\n#recemnascido #newborn #bebe #maternidade #maedeprimeiraviagem #ges",
-      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t51.82787-10/902954763_18485754946112114_2228581877968314404_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=Hj2kSC_vfcgQ7kNvwGa1JwY&_nc_oc=AdpteXRPySMTEbi9qfNNiZO38sqYjPJn565xtFVfgTAKCOWN9N0PRt6TpdHmnSlR4MQ&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=9VqnbtXLb3Mn5eZdqpV68g&_nc_tpa=Q5bMBQKDOOtcJzHHDDqGRRbI5Sb5mWcmyNNtBGDZ740nw6RbgkesFfEqBG19UF7ucUIsBXzGsaLHLY6Y&oh=00_AQVN4AeRFgExxVpWvnxiQ2N1E84iRPvjhEQ6SUMT_IcHyg&oe=6B14C606",
+      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t51.82787-10/902954763_18485754946112114_2228581877968314404_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=359yAoPvzg0Q7kNvwFqC8mO&_nc_oc=Ado3UPz6UqQnbusZSoEN8wlz939hE4UJYTdz2vLBa7niLhWJA_3C4TcDIxxdTJx8_Cc&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=2nJaYZrzNdT2HPaupcWE4Q&_nc_tpa=Q5bMBQIsDYfq7Qkluy7LxTcYmG4_RRpiICtZXoiwSImOEO6KWagm-jwJz5clLfp8K4Lb3Y79H6dHCFZ6&oh=00_AQVp3y6px95rTql8UmAr05lNa_DGcjQFw6y2J7U_eEIszQ&oe=6B161786",
       "link": "https://www.facebook.com/reel/1972521944156439/",
       "publicado_em": "2026-11-24T05:00:06+0000",
       "curtidas": 2,
@@ -711,7 +755,7 @@
     {
       "id": "1753378231566500_1675211024393762",
       "titulo": "👉 Comente AULA para ter acesso à aula gratuita de amamentação 👈\n\n#recemnascido #newborn #gestacao #maedeprimeiraviagem #amamentação #pega ",
-      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t51.82787-10/883299829_18482917078112114_4279784561430531377_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=3_KKNbLjslkQ7kNvwEmIgaw&_nc_oc=Adqedl9arFEe3d-daRbJxKph84kwR9p7SnPs054jwc519UBBXWGndL5qjhBAZW0PcHE&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=gw1Tk7X55GQlOblKbK9Q3w&_nc_tpa=Q5bMBQKsrnVo2AO9m12mn8qn2K5T_32k66g-yFCe9uGrJ4Y6gWMB8ptdIdHPp8xB0VfFM3sJtNnO1ADX&oh=00_AQWncPePDG3H0sL3jj1pgxvRnvLtooBfgBltCMdz5w3Nsw&oe=6B14AF34",
+      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t51.82787-10/883299829_18482917078112114_4279784561430531377_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=3_KKNbLjslkQ7kNvwEmIgaw&_nc_oc=Adqedl9arFEe3d-daRbJxKph84kwR9p7SnPs054jwc519UBBXWGndL5qjhBAZW0PcHE&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=QlEzKwLBM61OX5O9XXSlNw&_nc_tpa=Q5bMBQIkNoAGp_3UuRO2sDNNaNhz-9c8fkd1U0xQyDdq2Vj8yWvJGE8Y-1dSRlakIAWv6TpjT1QSx6G0&oh=00_AQUcMgciHUd-qZ0dUKDl-Vq6GfY7ogLla1lREsYeQ3gCMA&oe=6B1600B4",
       "link": "https://www.facebook.com/reel/3017424568642927/",
       "publicado_em": "2026-11-30T20:00:04+0000",
       "curtidas": 1,
@@ -722,7 +766,7 @@
     {
       "id": "1753378231566500_1675210237727174",
       "titulo": "💛 Comente BF que eu te mando o link do grupo exclusivo da Black Friday no WhatsApp.\n\n#recemnascido #newborn #gestacao #maedeprimeiraviagem ",
-      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t51.82787-10/890411855_18483723301112114_7913223370426910369_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=xqFa6r_Y6oQQ7kNvwGNt6d9&_nc_oc=Adq3FrABK_vmKMP_FS1x9xWeoyNkntmLKYp6o_OAc0a-_LHSMZzQ0e7K02aEJMMkWyo&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=jmFyPcfWuX90FSVyNNDMzw&_nc_tpa=Q5bMBQLbejiCF0bFUWCyuNLmdZAGKvkX6VlbdzNR5g2shElGtZnOhXy6PColH7rPogMyCIoYYQyTIBtr&oh=00_AQUtRllaDwYqBHegYjKN4xjrSXDTu7pQJZa4opey0J9eJA&oe=6B14B9A5",
+      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t51.82787-10/890411855_18483723301112114_7913223370426910369_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=5fad0e&_nc_ohc=xqFa6r_Y6oQQ7kNvwGNt6d9&_nc_oc=Adq3FrABK_vmKMP_FS1x9xWeoyNkntmLKYp6o_OAc0a-_LHSMZzQ0e7K02aEJMMkWyo&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=XjKPP9VCsoQbmVETXDHjow&_nc_tpa=Q5bMBQJ2c5Ik0ewNrD0EPMpLTHR_-1Jyq2_rPlOkEIMSVdYSt-KU0MsXUPPPCxMBVSwW9hQUmhYJfqSo&oh=00_AQVyR53F-yq02whCT0_O6CHOPYKiYdr9BWY_ZgMji8FTFQ&oe=6B160B25",
       "link": "https://www.facebook.com/reel/1826566558261040/",
       "publicado_em": "2026-11-29T02:00:24+0000",
       "curtidas": 1,
@@ -733,7 +777,7 @@
     {
       "id": "1753378231566500_1652892153292316",
       "titulo": "QUER O LINK? Comente \"QUERO\" ❤️\n\nLixeira anti odor\nLixeira para quarto do bebê\nEnxoval do bebê\nFraldas do bebê\nLixeira sem cheiro\nFraldas su",
-      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/884418226_2519037448593902_4494430610483761711_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=90ur8z9tiHkQ7kNvwHGq47D&_nc_oc=AdoXQC-TciiHdUcXhz053fanrVdkMK-6CKJ5NS6qNoAo0X2CEIMtC66Y3UyA4S97XYc&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=2DXAAFJWW0fGjLGUKG0rFQ&_nc_tpa=Q5bMBQL0cAqJ4C4ggeBF2YJwG7YkwnNIEGGo80XfaHJaeZuzwKMe3Z0ZuQ7wnIDhHQTA6QG6IN8gHKHW&oh=00_AQWdLQwNSnrQOVk6xcyPNlgVKhOjvsaYkO2N4gEIa9-9gg&oe=6B14B2EE",
+      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/884418226_2519037448593902_4494430610483761711_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=1ihx7eHnPhQQ7kNvwECxTxU&_nc_oc=AdqSMFqmWOnoqecf6Ay16IAXV--_NEzqg57Ez2Zos5DPCAWFxsTxPtAs2bHjba-uF64&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=4YcaU-6PA2m5X3t7UDHPOg&_nc_tpa=Q5bMBQImJlWGBU2gKb46gnQeSkBVNe8x2V70buVe_s2QR8gq5-eZyonUpnf4KgBuHcbbHHENQ26qu5Sr&oh=00_AQXkxC1hWeNDoKWQA8reR5xtL6I1THzTJG5DO6FsMz_bXA&oe=6B16046E",
       "link": "https://www.facebook.com/reel/2519037338593913/",
       "publicado_em": "2026-10-31T11:02:29+0000",
       "curtidas": 0,
@@ -742,9 +786,31 @@
       "engajamento": 1
     },
     {
+      "id": "1753378231566500_1687888343126030",
+      "titulo": "QUER O LINK? Comente \"QUERO\" ❤️\n\nLixeira anti odor\nLixeira para quarto do bebê\nEnxoval do bebê\nFraldas do bebê\nLixeira sem cheiro\nFraldas su",
+      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/904367526_2274155000110296_8977825015176606053_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=fZ7vrh0hmgAQ7kNvwG9ulO8&_nc_oc=AdozLeYqMIj4M9HNT8AIVA77BtNz3S2wNfneNmk7ORLx-GtbypFwSk2GqCEmWSbAvrc&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=QlEzKwLBM61OX5O9XXSlNw&_nc_tpa=Q5bMBQIVy2GFRDZiequPxB689toAmEEdkd0ub4zIqUWaeUSZC6x5ThY4iSVLw19d4wmt01UNts2VUFS5&oh=00_AQV0NHxW5stFiae5i2r5o4jukQbZj-zJrszIEU74ZWEWmw&oe=6B161AF3",
+      "link": "https://www.facebook.com/reel/2274154956776967/",
+      "publicado_em": "2026-12-02T11:03:33+0000",
+      "curtidas": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0,
+      "engajamento": 0
+    },
+    {
+      "id": "1753378231566500_1687158359865695",
+      "titulo": "👉 Comente LIVE para ter acesso à aula gratuita sobre autonomia de sono 👈\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#sono",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/902463495_1740445947455629_3172866223536243472_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=Snn_0kkoLw0Q7kNvwHHM7t-&_nc_oc=AdpWyChZOrYk-sGY9MQdm7dsC5yKRokuWR5B8TU8tR4cVMgnPyRGLbadk2zLiz6Hwj8&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=QlEzKwLBM61OX5O9XXSlNw&_nc_tpa=Q5bMBQLmGo01mIY5O9cdY2SUI1v67Fyag3L2HcgmZwfw-XYncQoToIeUvPpv_bmRuuykkZHcCbxRpW6z&oh=00_AQWW9Kp0eVmeDiABPFcUUQ-qDazwnYvGu61nqg9midig-g&oe=6B161B10",
+      "link": "https://www.facebook.com/reel/1740445824122308/",
+      "publicado_em": "2026-12-01T17:04:05+0000",
+      "curtidas": 0,
+      "comentarios": 0,
+      "compartilhamentos": 0,
+      "engajamento": 0
+    },
+    {
       "id": "1753378231566500_1686832886564909",
       "titulo": "Comente: CONSULTA para receber mais informações 🥰\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#sonodobebe #rotinadobebe #re",
-      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/904451816_1590262862841585_7239552667952581967_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=bcZm79oHo5sQ7kNvwFXQOp3&_nc_oc=AdqSZTxK860vjp_3-Yvz3j8lCNuTNojqj9_Ig1dgrP8-V0Q0LvE3XJypWV68TjHRU5Y&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=gw1Tk7X55GQlOblKbK9Q3w&_nc_tpa=Q5bMBQIQAzgnRqfwykwwqCJfGZLpfQ1iyga63XobfPQ4U5QRzBGVWzwgjqpgCPiq2VQs8arbe65CWrGS&oh=00_AQVXjHYY4kud8OYW2c8FSlUYbf54q3R-Hw9PSW4xY0F-9w&oe=6B14D1E1",
+      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/904451816_1590262862841585_7239552667952581967_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=bGi3tBHOkK8Q7kNvwH09DfJ&_nc_oc=Ado_2QbIu_QRLXvIE3GtBQckWW7q5d1XOC5sqcGzkV_mdn6v59DHSDbow4ytxS8fFkw&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=QlEzKwLBM61OX5O9XXSlNw&_nc_tpa=Q5bMBQIWoBTZ5d_MsKyHhUuhTDXZOdXP4rHUZ1C_3XYmFahHrjbQHQkbcXzz7sThBA9XdVBMkX42V3EE&oh=00_AQUOJpjCXbeMLQxZtQInDCKHId3SIKJjuChWTknGlVZrFw&oe=6B162361",
       "link": "https://www.facebook.com/reel/1590262742841597/",
       "publicado_em": "2026-12-01T11:04:03+0000",
       "curtidas": 0,
@@ -755,7 +821,7 @@
     {
       "id": "1753378231566500_1686050716643126",
       "titulo": "🤰 Comente MATERNITY e entra no grupo da Black Maternity no WhatsApp.\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#recemnasc",
-      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/902875496_1865097767852571_4911409575782326406_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=BtNKxRzZwK8Q7kNvwHc9ftf&_nc_oc=AdoAiSrUFLdtsTVzaHOjmmtV3BIkktsIMs59S8StHEOAgx0e9NqiLnUHjGPlayZ7skM&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=gw1Tk7X55GQlOblKbK9Q3w&_nc_tpa=Q5bMBQJeQjt3qaqMKmug-GOKpAg64CujELfKBfaNr54FFkoKYZp06NUGIOUWuy35JJOEGvoJP-lYm692&oh=00_AQUAwYoksGwndflEYmVljb-h4279kqiqeqq6_D3ejOlraQ&oe=6B14AF84",
+      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/902875496_1865097767852571_4911409575782326406_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=BtNKxRzZwK8Q7kNvwHc9ftf&_nc_oc=AdoAiSrUFLdtsTVzaHOjmmtV3BIkktsIMs59S8StHEOAgx0e9NqiLnUHjGPlayZ7skM&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=OstOKtLX09eu6iMwTIatag&_nc_tpa=Q5bMBQIklhdbvOhym0qjoAtFA2MDRmaomb9MyT9qQrPLchmvrvTaCcqNs0X8CoxuCZ3pFkcsjE2CsXcF&oh=00_AQWxI5fWQu3j0UKxKPh8OLiQ4E3IImMmrp6OODEea2nfDQ&oe=6B160104",
       "link": "https://www.facebook.com/reel/1865097651185916/",
       "publicado_em": "2026-11-30T17:04:03+0000",
       "curtidas": 0,
@@ -766,7 +832,7 @@
     {
       "id": "1753378231566500_1685728630008668",
       "titulo": "Comente aqui SONO25 e receba gratuitamente o e-book: O que ninguém te contou sobre o sono do bebê no berço ❤\n\nCompartilha essa informação im",
-      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/904479341_1173970322272188_5025458491517059548_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=azCsMg8_D7MQ7kNvwHHh_KO&_nc_oc=AdoRkGAAL0voa2wGEfXBNGOyDX4qzUYJyKJa9FhuPWokfFeYAK5WAm2Ogsh0tJfFSso&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=gw1Tk7X55GQlOblKbK9Q3w&_nc_tpa=Q5bMBQIwXPn1mz0rszJatMjFfscaGzvF39D2bxykX-PlNn7f6bUd0QU8bb7zJJaqG3K1CbneaKDJZiYc&oh=00_AQW3MqLCuuADE2ryatIpbRdgqnFtEHSjz8oWGxRA59Xwtw&oe=6B14D6FC",
+      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/904479341_1173970322272188_5025458491517059548_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=azCsMg8_D7MQ7kNvwHHh_KO&_nc_oc=AdoRkGAAL0voa2wGEfXBNGOyDX4qzUYJyKJa9FhuPWokfFeYAK5WAm2Ogsh0tJfFSso&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=OstOKtLX09eu6iMwTIatag&_nc_tpa=Q5bMBQIHd65TZJzBHmhrONuh05NC3yT9qsyQpW0IBFHcmaalnpD7nuhAYMziuwUVe_ZKxVtwCxp30kc9&oh=00_AQXiDBS9PDVfxsR7h1JCYDdFJv31ejrIk0KYHaTFDcLFxQ&oe=6B16287C",
       "link": "https://www.facebook.com/reel/1173970175605536/",
       "publicado_em": "2026-11-30T11:03:14+0000",
       "curtidas": 0,
@@ -777,7 +843,7 @@
     {
       "id": "1753378231566500_1684968953417969",
       "titulo": "👉 Comente AULA para ter acesso à aula gratuita de amamentação 👈\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#recemnascido ",
-      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/904137329_2205999466621669_2702989796823310630_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=TyjSvTdlwbwQ7kNvwGszzDV&_nc_oc=AdrVE5fzdtyw8BPYmjsIEROC1a5MZ3IW-2bjEgMaakjWd1dhcgmDOvb2KdaA4AcQi08&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=jmFyPcfWuX90FSVyNNDMzw&_nc_tpa=Q5bMBQI3s7-1jGCkOdWPBU1MV7GJU9coijThDw256sK8xAYnH4yoZcvuS1udGL9fMnLI7AOvBFwHmmw8&oh=00_AQVyY9bKV8LNwkmSrYz18M7vfHPXdgPQXS4aFNq15pL_MA&oe=6B14D2FB",
+      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/904137329_2205999466621669_2702989796823310630_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=gaqkun1u-JgQ7kNvwGeBxpE&_nc_oc=Adpcb6KzCM3oOErZpW61YBTPX_iPpsY2Z_qevW4YqTd38-jz5tJnQSFq2ncNdHnr00s&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=OstOKtLX09eu6iMwTIatag&_nc_tpa=Q5bMBQJS3tCzDx2g5FUIFlVSRM2lszTEL0VqAqr-i-V4t5-c4UCVNaCq9CBfei9yVp2hMkUiztD5idVQ&oh=00_AQUK1JXANEW_MA5rGV6VI177EIzO_oXtjOB2Rx9Umk3Cwg&oe=6B16247B",
       "link": "https://www.facebook.com/reel/2205999366621679/",
       "publicado_em": "2026-11-29T17:03:22+0000",
       "curtidas": 0,
@@ -788,7 +854,7 @@
     {
       "id": "1753378231566500_1684646593450205",
       "titulo": "Comente ENXOVAL e receba gratuitamente o e-book Enxoval Descomplicado ❤\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#recemna",
-      "thumb": "https://scontent-gru3-1.xx.fbcdn.net/v/t15.5256-10/904420358_2070702893628037_3170935256329201757_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=TZEOp6S7DCcQ7kNvwGhelDD&_nc_oc=AdpJldf9DFLFouhkXbP3EZHKeAkdmEht3adnLtZnNgpBYh_N2B4V3_ErhSH_6TOlTXM&_nc_zt=23&_nc_ht=scontent-gru3-1.xx&edm=AKIiGfEEAAAA&_nc_gid=jmFyPcfWuX90FSVyNNDMzw&_nc_tpa=Q5bMBQKuxMni_amOXWusyElxyXcrBkxUeft0IZYt1dS-yr0CcacpZjDWqb4lhw6uF_3jdbUrXDS1pVLp&oh=00_AQXahNX4lnmE0ElMiEpeM9X2z-1pr_v8dMTSCcLCfqU1Og&oe=6B14CC71",
+      "thumb": "https://scontent-gru3-1.xx.fbcdn.net/v/t15.5256-10/904420358_2070702893628037_3170935256329201757_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=i9tVdzgL1bwQ7kNvwF9aVmP&_nc_oc=Adqh6cc4ZT3RCpp7ZdhnulUw4O2UvqNbIZkFpBkb19g7G1pK5zys_ipE9q1bnJaZ-HQ&_nc_zt=23&_nc_ht=scontent-gru3-1.xx&edm=AKIiGfEEAAAA&_nc_gid=OstOKtLX09eu6iMwTIatag&_nc_tpa=Q5bMBQK4GneN3r5t5Edz3uoIVAq7ZBl2dru2vCbRhn7YmtYQF0gqjHzNxsrebNm-Hv3bjQwd-Fsh1JVi&oh=00_AQX9UCa_QizeaJEa56DWQ-gPOX6Bhxgw5esd2j8TbLV83g&oe=6B161DF1",
       "link": "https://www.facebook.com/reel/2070702783628048/",
       "publicado_em": "2026-11-29T11:02:15+0000",
       "curtidas": 0,
@@ -799,7 +865,7 @@
     {
       "id": "1753378231566500_1683867936861404",
       "titulo": "💛 Comente BF que eu te mando o link do grupo exclusivo da Black Friday no WhatsApp.\n\nCompartilha essa informação importante com uma mamãe \ud83d",
-      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/894321646_2337966256961089_1066740997157409832_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=l4jHroV__LkQ7kNvwECwkUH&_nc_oc=AdpvRwmFW5-bpfZ4vwfgScekPSQ0PHM1e9NMjbqQsv9LfqvBb06RYK3rvciCOcKCxT4&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=jmFyPcfWuX90FSVyNNDMzw&_nc_tpa=Q5bMBQLBjy1en3ApC6-ZS5jvSe4UWhHmaV2FGfSUO5rIdc95H92rZUQHAuOHxCz7CyE1m4vt2cwLyiwL&oh=00_AQVZrI5do2h2MIVX6o6nrs_TMTPe6Rgz1b7Kl8VS4We_og&oe=6B14C820",
+      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/894321646_2337966256961089_1066740997157409832_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=l4jHroV__LkQ7kNvwECwkUH&_nc_oc=AdpvRwmFW5-bpfZ4vwfgScekPSQ0PHM1e9NMjbqQsv9LfqvBb06RYK3rvciCOcKCxT4&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=XjKPP9VCsoQbmVETXDHjow&_nc_tpa=Q5bMBQLIxJ3fd78GJBcMf9YebWBwXjVWuNyFyWDGdSvSPQuHYzdUZUsvzLkZgHO4UgLEB6Q1hgelDWfA&oh=00_AQVeHRKuS35LD7EdGbPC9rQC550-2wfcfmsrlK95MO6bRw&oe=6B1619A0",
       "link": "https://www.facebook.com/reel/2337966110294437/",
       "publicado_em": "2026-11-28T17:02:28+0000",
       "curtidas": 0,
@@ -810,7 +876,7 @@
     {
       "id": "1753378231566500_1683545490226982",
       "titulo": "QUER O LINK? Comente \"QUERO\" ❤️\n\nLixador de unhas elétrico para bebê\nKit de unhas para bebê\nLixa segura para recém-nascido\nCuidados com o be",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/896272892_1576053980953471_961868809248284824_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=PIoD2f5rG9EQ7kNvwEBVMJw&_nc_oc=AdouQbhecuw8uhrKseNQZREHc37R53J9X91OKXjPb7dNc6E4jIXzMeYeXcdvX9WBRUM&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=jmFyPcfWuX90FSVyNNDMzw&_nc_tpa=Q5bMBQLT1qjc4StQ3CvMwUz2Sdwj0ktnEB_s3gUz1mQ-16itIK0KHHoTRnoKmfgQLsZRq5mRig6B05X0&oh=00_AQUEoK0XxbOqgY_UcVJaalqaFk3LpEqwgTtKHNvwZKcH-A&oe=6B14C99A",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/896272892_1576053980953471_961868809248284824_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=DhI5EZ_Jms8Q7kNvwFQMvMd&_nc_oc=Adr2yhlLSaFAnjgTcp_bxQo4pAzWnGKKVlFl8LQujrWVr_W5jz_k-DCRWyVcgWUHYRM&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=XjKPP9VCsoQbmVETXDHjow&_nc_tpa=Q5bMBQI3On2K-5ONB1JsfSkPlWezIV43LG-RJrQOJwvo-p-EA40fYYiZKe_wKpxf5sqzS64JQBLd4zVs&oh=00_AQU4CiyNEnXOSjNJDqawKizIHsO-hI6cQ4LHOOe2MRHf5w&oe=6B161B1A",
       "link": "https://www.facebook.com/reel/1576053910953478/",
       "publicado_em": "2026-11-28T11:02:30+0000",
       "curtidas": 0,
@@ -821,7 +887,7 @@
     {
       "id": "1753378231566500_1682761780305353",
       "titulo": "👉 Comente GESTANTE para ter acesso à aula gratuita para gestantes 👈\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#recemnasc",
-      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/902700128_3657145357772473_4552860278829726487_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=PZmVS1wms2IQ7kNvwEuQHMy&_nc_oc=Adpx14owBhwRGxp-7APnzBKes4IDfBYhP0juJtgW_CGx0PLV3dOZ-eYDUlUfmDmO-JY&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=3jg4lC8TezYkBbIihLaNiQ&_nc_tpa=Q5bMBQIQOKv8ghkNJsW5n1HlL3BjXgv8nKuuFexMhB7qKabggNkIediUZH9MpfYEYDTeQd6u7KnQ5i2r&oh=00_AQW8QvNUnlMulAWtAlwj79rIoQ_kTJOzqejUK60B3JBDbA&oe=6B14B247",
+      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/902700128_3657145357772473_4552860278829726487_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=PZmVS1wms2IQ7kNvwEuQHMy&_nc_oc=Adpx14owBhwRGxp-7APnzBKes4IDfBYhP0juJtgW_CGx0PLV3dOZ-eYDUlUfmDmO-JY&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=XjKPP9VCsoQbmVETXDHjow&_nc_tpa=Q5bMBQL5p023M2fg0U1KaJO-Fq96nPNdWK8PO-_NI_86U8j-K66BsFbfG0V9cjwLaWMx2WVwxvImjFYw&oh=00_AQW6EU46t7E63rbD08q6FNno_TQnJsUmw5eoSgEFCMRJ_A&oe=6B1603C7",
       "link": "https://www.facebook.com/reel/3657145201105822/",
       "publicado_em": "2026-11-27T17:03:28+0000",
       "curtidas": 0,
@@ -832,7 +898,7 @@
     {
       "id": "1753378231566500_1682427103672154",
       "titulo": "👉 Comente LIVE para ter acesso à aula gratuita sobre autonomia de sono 👈\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#sono",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/904320719_1485976350142353_1998731833270344974_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=-vth9_rj5zUQ7kNvwHjI9Ud&_nc_oc=AdpH21FlDPWWLI73LfOrgkU3HVzQmtQxcBWDVqOd38h7Tv-WRYBT2Byv2HQBQ_ODVuU&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=3jg4lC8TezYkBbIihLaNiQ&_nc_tpa=Q5bMBQLTAtjaSx53lyt-Vn2CV31AIxTDms-izIHhd_uOLyO2Ltd1HEb-77pNIS5TZ1PGPBUiKjKSqAUn&oh=00_AQVPSrqO6ojbZ1yO0LqgoZbYPJFPZ0ktfcvn8j7PTJJZXg&oe=6B14C4FA",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/904320719_1485976350142353_1998731833270344974_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=-vth9_rj5zUQ7kNvwHjI9Ud&_nc_oc=AdpH21FlDPWWLI73LfOrgkU3HVzQmtQxcBWDVqOd38h7Tv-WRYBT2Byv2HQBQ_ODVuU&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=WdpIenQKubOOS2AKUAORyA&_nc_tpa=Q5bMBQLMI9WqxyE1iXu3NCLANbAAbqGXwUkyg01CttqHRQk5VUdQjd0W4AsfjWousmWih3DKqmGpErwj&oh=00_AQXcE3HbGdPVPAGdSFLEGCkNxVPouJs_mCx9m1GctdgAfg&oe=6B16167A",
       "link": "https://www.facebook.com/reel/1485976263475695/",
       "publicado_em": "2026-11-27T11:02:32+0000",
       "curtidas": 0,
@@ -843,7 +909,7 @@
     {
       "id": "1753378231566500_1681602850421246",
       "titulo": "💛 Comente BF que eu te mando o link do grupo exclusivo da Black Friday no WhatsApp.\n\nCompartilha essa informação importante com uma mamãe \ud83d",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/896802718_3586512011522179_53162106434948885_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=YgshzyPa_QIQ7kNvwGfiZFP&_nc_oc=AdrdpOIzvJdXsJHGkO4JdZ5E5PSohLLi4sIoOaiQoQOi3xPf4fwxsmM-2Ct7qzr6jao&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=3jg4lC8TezYkBbIihLaNiQ&_nc_tpa=Q5bMBQI9vVGxxqNhRjD66wpk3I-q6XvwAorvFAtH6PayZQ1dYTM3MYxN-dFUL-HDNIKfSUncRzj1hM9W&oh=00_AQVMF2tvZ1rx0mj7A-_7avUS82r5JoSu1Ayymom-fgDLyQ&oe=6B14C3CE",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/896802718_3586512011522179_53162106434948885_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=YgshzyPa_QIQ7kNvwGfiZFP&_nc_oc=AdrdpOIzvJdXsJHGkO4JdZ5E5PSohLLi4sIoOaiQoQOi3xPf4fwxsmM-2Ct7qzr6jao&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=WdpIenQKubOOS2AKUAORyA&_nc_tpa=Q5bMBQIjRaZgxarBM3U9HZKV5D3HXROSzoooLKBl-EFcBcQ8-mYRpwWrULxDzMnrK324pkY3-sSt4Q3t&oh=00_AQVZo3MAXGPW0PV707J-bENochVsTmGsnJf1DwatvORPbA&oe=6B16154E",
       "link": "https://www.facebook.com/reel/3586511851522195/",
       "publicado_em": "2026-11-26T17:02:45+0000",
       "curtidas": 0,
@@ -854,7 +920,7 @@
     {
       "id": "1753378231566500_1681269810454550",
       "titulo": "Comente #AMA para receber o E-book Gratuito: Por que meu bebê parece não saciar no seio?\n\nCompartilha essa informação importante com uma mam",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/903240091_1080822461640910_2746701688465943922_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=2GVxv0-af40Q7kNvwEShfip&_nc_oc=AdpQ3Oc_BIGp59H2MDITCwZPsuw8iap47pvRyNP40OPdguY0UGV3tYnsXJuIEQ8bXXU&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=zGKbeiZoK3uNkzSHXSA36Q&_nc_tpa=Q5bMBQLRi2lvimzwXXvQqOX1pfO9IwXEgsckOo-emZ32VFRi_42S5Vdh02GWDnXUdMzsovKZtcFQsnGb&oh=00_AQVRRVPVcCGhof8dNihr5CziVuGdGHT4bEo9WDIa88uMnw&oe=6B14B206",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/903240091_1080822461640910_2746701688465943922_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=2GVxv0-af40Q7kNvwEShfip&_nc_oc=AdpQ3Oc_BIGp59H2MDITCwZPsuw8iap47pvRyNP40OPdguY0UGV3tYnsXJuIEQ8bXXU&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=WdpIenQKubOOS2AKUAORyA&_nc_tpa=Q5bMBQLYYYkpc_HLWNnZe_nGtg1ytpRaNzM8730Z9RlLgmz2XsvfuK6BRzS4KIqeQWM2irX3lmIj9dXK&oh=00_AQUlBnkj5PTWhkOIWqwgQ_HiIUveg2HVpKoNj-GuoNGASQ&oe=6B160386",
       "link": "https://www.facebook.com/reel/1080822234974266/",
       "publicado_em": "2026-11-26T11:03:58+0000",
       "curtidas": 0,
@@ -865,7 +931,7 @@
     {
       "id": "1753378231566500_1680467920534739",
       "titulo": "👉 Comente GESTANTE para ter acesso à aula gratuita para gestantes 👈\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#recemnasc",
-      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/905003913_2581184629026309_8683394663330169019_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=ZeNi_XFoxl8Q7kNvwHeQSAE&_nc_oc=Ado_jilVtdnUNCAKsWa4_Xsi8yfAV3PXDS9mI3o5RQbW0llPT_M-5hkjmPz_2aNe5WQ&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=zGKbeiZoK3uNkzSHXSA36Q&_nc_tpa=Q5bMBQLf98HQc0wNwx3RRzqslNQrAHK_fMITOYe6CNLgWQq02nPCHkl5IzydtdZYchjYzj0g4vS4id5e&oh=00_AQXLFuEGr7BqtUricjWn9BiEAh8ejibUgdFjT6b1Sd-Q6A&oe=6B14B3F5",
+      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/905003913_2581184629026309_8683394663330169019_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=iQ9njphmG90Q7kNvwH2-gbF&_nc_oc=Ado5Xwk9F9Y9Jwlp1fPMLOQZ6KSR885R2LBQSQ8T8aZL3qWw-clcxUcIfPUgQFbIUkw&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=2nJaYZrzNdT2HPaupcWE4Q&_nc_tpa=Q5bMBQIxOdnC5wT6wVuYRjIiV0lctAKvgg8RyU-JUBRhx3oBiHPlkSRd09c9r6L35ZFN1jCvUsMF5fkw&oh=00_AQW3LI7_GOzd4roYdRfW-rzFJWl2gEecUlzHpNYiu--6tw&oe=6B160575",
       "link": "https://www.facebook.com/reel/2581184469026325/",
       "publicado_em": "2026-11-25T17:04:48+0000",
       "curtidas": 0,
@@ -876,7 +942,7 @@
     {
       "id": "1753378231566500_1680136233901241",
       "titulo": "QUER O LINK? Comente \"QUERO\" ❤️\n\n#publicidade\n#banhodobebê\n#rotinadobebê\n#maternidade\n#maedeprimeiraviagem\n#brinquedosdebebê\n#atividadespara",
-      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/904569796_4750981961852537_255801605303955567_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=j5nUS1y5YWoQ7kNvwFjCpJl&_nc_oc=AdqNAW-P_JJjQotjFQHMWAw-vAkZh_J-Iqw4qqxBr78o7-NoLpcFat-Wdz8suBcxwiA&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=zGKbeiZoK3uNkzSHXSA36Q&_nc_tpa=Q5bMBQKlFjJP5vM-lsjaLDzMKkDyGMOFeSTec2GbVHTsJcjuRmAtfqO01qqmmT7PeIaiaBut2XAXRof6&oh=00_AQVTpmsF-0OshtYJ4yG6PBTrgZ8yFN3Y8Hj9NQruDWwQYg&oe=6B14C239",
+      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/904569796_4750981961852537_255801605303955567_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=AXInPGsn5aEQ7kNvwEl4Ip9&_nc_oc=AdqoMhhNnBEtzLrj_Ym52RTYcyWiZiaSZ7Zbm-ESYnOH0FItaHsVrze8u0ERE2sG3gY&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=2nJaYZrzNdT2HPaupcWE4Q&_nc_tpa=Q5bMBQK81LGeo_2HSIGkIndQGTtigXJfeVleRu2NQecViX6FzCXlSF3FYjiclxTlfv0EwRNB0wY6Ehw-&oh=00_AQX6nTGmhThXEezuH86vdHm29e3m65FFvh6DYm8rC1GOnQ&oe=6B1613B9",
       "link": "https://www.facebook.com/reel/4750981835185883/",
       "publicado_em": "2026-11-25T11:02:10+0000",
       "curtidas": 0,
@@ -887,7 +953,7 @@
     {
       "id": "1753378231566500_1679342023980662",
       "titulo": "👉 Comente LIVE para ter acesso à aula gratuita sobre autonomia de sono 👈\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#sono",
-      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/906475357_1634007107946790_7282160316375295666_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=EI2ZOXcjWL8Q7kNvwHDhP6z&_nc_oc=AdqbOcNz-1hvc-nhcHxZ9XlnNH2NL-bjRDcOUtNwK1L_d5qKW5gRPOgLSUBAh30QphM&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=9VqnbtXLb3Mn5eZdqpV68g&_nc_tpa=Q5bMBQKVpo2OxkrMgARAgiqkgn5dJfdqpHIAHQ4ERjrvnwOceiGiURPCFrGhdn0rIfArKWjyxr9JgKef&oh=00_AQX07oBsWxYw2KM-XMYNnb_Q8GUMkjwT_YL5uxkHhqI8Ag&oe=6B14B7F1",
+      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/906475357_1634007107946790_7282160316375295666_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=cul7qNgo_KUQ7kNvwG8Z48d&_nc_oc=AdrUiVBKCFhj7iQNF_fiLG51jG4icvRktJyLVTwLOFl1rgjzB_2XQ7qZF4-xaHqzzNk&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=2nJaYZrzNdT2HPaupcWE4Q&_nc_tpa=Q5bMBQKJOU34EaTW5irAyxi7fjaJYYL-EPXu_7gU5aS4U_LAXrX-DTY3KXZmyFmpNDTpKjxbk4uIYxHT&oh=00_AQU3R9t_jlUkIYjTaNsMUZcczxCmuqTiGxzd0fDtHWBG2g&oe=6B160971",
       "link": "https://www.facebook.com/reel/1634006964613471/",
       "publicado_em": "2026-11-24T17:03:07+0000",
       "curtidas": 0,
@@ -898,7 +964,7 @@
     {
       "id": "1753378231566500_1678997094015155",
       "titulo": "Comente: CONSULTA para receber mais informações 🥰\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#recemnascido #newborn #gesta",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/902875472_1194203420199949_8905542636388141073_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=0bdKhRtKwl8Q7kNvwF3wG9Q&_nc_oc=AdrYAE0bmWVGzqTsyH6O-msDGDyQx_Q3Gx6xyRf9zelhdy7MZMQdLWYP6ver1eIIsH4&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=9VqnbtXLb3Mn5eZdqpV68g&_nc_tpa=Q5bMBQK9G3HUsnMdFjUEqpkE5WIkJJ0rHMgH9F2ezTQ8-Ffl8ZVFZGRZ5Og5C8krZTISIL-QgQ3jtaJi&oh=00_AQX8mXzuX2h2KvuzHH-6snnLb5iukTuAj2cY7yLI5XA_Vg&oe=6B14BD4B",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/902875472_1194203420199949_8905542636388141073_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=vGRgBrjYtz4Q7kNvwEuW0_K&_nc_oc=AdoIYX07eXYvXkEPFUJr3OD7XVVlaWaK17ARNeVf3S7McW-Fd2AhwI3yp9OpDmUk8H8&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=2nJaYZrzNdT2HPaupcWE4Q&_nc_tpa=Q5bMBQK_3qTACM6BY_b0N3qUC5Lllo5cQS_PbQ1Gaf2ZjO0HvvO0tD__-xeEhS2Iz7X-AxibKIuNYDiu&oh=00_AQVVsQfyJlZnuBfAKjzK6iI5gBEPHGZYZQxPHWA5NJKD9A&oe=6B160ECB",
       "link": "https://www.facebook.com/reel/1194203333533291/",
       "publicado_em": "2026-11-24T11:03:31+0000",
       "curtidas": 0,
@@ -909,7 +975,7 @@
     {
       "id": "1753378231566500_1678232437424954",
       "titulo": "🤰 Comente MATERNITY e entra no grupo da Black Maternity no WhatsApp.\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#recemnasc",
-      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/902290965_2664039437353119_2419129243097261775_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=xSuH8UEJrz4Q7kNvwEuL29a&_nc_oc=Adq-aKsf_LIJz1iWYaEEwXnrnIa_5aH-L7O3Qm6Al4sk-rDDIC6vasbnf1AoxEEuLgg&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=9VqnbtXLb3Mn5eZdqpV68g&_nc_tpa=Q5bMBQKhiyE11uiJPF1plG8Lk1raWH6-dXP0W84FKosNchVKuMPN_2b-u7vQ4yy23sjPXBiifTcng5Zn&oh=00_AQWlPNhegL9OO9zC1mBN82jjixLNmblDOWaAtb4UsO_Zzw&oe=6B14A867",
+      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/902290965_2664039437353119_2419129243097261775_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=xSuH8UEJrz4Q7kNvwEuL29a&_nc_oc=Adq-aKsf_LIJz1iWYaEEwXnrnIa_5aH-L7O3Qm6Al4sk-rDDIC6vasbnf1AoxEEuLgg&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=vERC9wtD_15dOYHiXWYY7g&_nc_tpa=Q5bMBQIw2qE1oNtzPlljyx4Puwbudfq4CeEsajLulxPAohEA4GB_07bKAFqY_bMCDgareTTITaBdQ2_v&oh=00_AQUECOczdUQzPB5qlIC_B6B7TQ2IPdCnw3bYY4mOVv3RLQ&oe=6B15F9E7",
       "link": "https://www.facebook.com/reel/2664039304019799/",
       "publicado_em": "2026-11-23T17:05:11+0000",
       "curtidas": 0,
@@ -920,7 +986,7 @@
     {
       "id": "1753378231566500_1677910764123788",
       "titulo": "Comente aqui SONO25 e receba gratuitamente o e-book: O que ninguém te contou sobre o sono do bebê no berço ❤\n\nCompartilha essa informação im",
-      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/902334826_981409021335436_6331029755945204279_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=mfUyzUy-1OUQ7kNvwEoy4hZ&_nc_oc=AdqorKOhTNVRKauEm6mOH4BkTDW8ylabRdxo34ay93ICYN2Bnt6e5viyNZkaEGfsW_g&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=9VqnbtXLb3Mn5eZdqpV68g&_nc_tpa=Q5bMBQK-hexPoz8OrfX0_b71luJ3jlRM9VQ-oRSRWmDtb5LnM6o6TZJvIZUXa_ibhS2Os6psXuhv8JPD&oh=00_AQUve7RJc5DeZwCP9aUYhszmDkdQMgGoWzeHS7fixJLkHw&oe=6B14B452",
+      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/902334826_981409021335436_6331029755945204279_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=mfUyzUy-1OUQ7kNvwEoy4hZ&_nc_oc=AdqorKOhTNVRKauEm6mOH4BkTDW8ylabRdxo34ay93ICYN2Bnt6e5viyNZkaEGfsW_g&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=vERC9wtD_15dOYHiXWYY7g&_nc_tpa=Q5bMBQJiyR1VFOisAU--F7ZKizKm3kqBLMq3y8m_KFJ1Jt_oFuw71xNhRIEqKrXv8d6uwp6Bx7cc0WhG&oh=00_AQWVfi0OlQ21_yaptVBmbexfYbI7ocVC0ti6JeupMLUwww&oe=6B1605D2",
       "link": "https://www.facebook.com/reel/981408938002111/",
       "publicado_em": "2026-11-23T11:03:05+0000",
       "curtidas": 0,
@@ -931,7 +997,7 @@
     {
       "id": "1753378231566500_1677164654198399",
       "titulo": "👉 Comente AULA para ter acesso à aula gratuita de amamentação 👈\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#recemnascido ",
-      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/902252942_4686370674963706_423715003374530406_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=-mqFwZeec8kQ7kNvwHN0JkB&_nc_oc=AdqhMZk3AsD_ryYecJEZrmG_sz9WUS2LHlhxznw53B4XtniG1lmnHbTsVnRxBIJ_SNs&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=1jJegiUGtxy5Vf5GG4Xogw&_nc_tpa=Q5bMBQK9S5ARQcu-ZIVC4ldHftwIyT6cBdO0l89ISPLX5W6Oe1wTzgfGk3NoBacoJcP_HPIvPEdKu417&oh=00_AQWhPM7Hrmy7lCjP7_o8J-Fo8lbagaSlvYsO0S2pNQi-yA&oe=6B14DCE8",
+      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/902252942_4686370674963706_423715003374530406_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=-mqFwZeec8kQ7kNvwHN0JkB&_nc_oc=AdqhMZk3AsD_ryYecJEZrmG_sz9WUS2LHlhxznw53B4XtniG1lmnHbTsVnRxBIJ_SNs&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=vERC9wtD_15dOYHiXWYY7g&_nc_tpa=Q5bMBQKvKPBI4thVuZd_iDFWG-vAi1LoO3mPIAJaioZOygQeKXdXLhUbwbv1kg7tDD_LYYsRWyddyGan&oh=00_AQWQkV909ZaHe_Ra-DCio2GAywwFDKKpGi6WsrwlO_PtNg&oe=6B162E68",
       "link": "https://www.facebook.com/reel/4686370458297061/",
       "publicado_em": "2026-11-22T17:04:18+0000",
       "curtidas": 0,
@@ -942,7 +1008,7 @@
     {
       "id": "1753378231566500_1676844207563777",
       "titulo": "Comente ENXOVAL e receba gratuitamente o e-book Enxoval Descomplicado ❤\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#recemna",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/901335304_1700500448402410_1641993647150587364_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=gmPjfeqa6QwQ7kNvwEpFH2O&_nc_oc=AdpdFfh0vGvUH_0Y2odqHDgbnqvEDZFYz1K9ye7M-fAjO51aJSIr1mnVYyDKO_Ajyac&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=1jJegiUGtxy5Vf5GG4Xogw&_nc_tpa=Q5bMBQLir5Caeh2CZNUhlRhShwxtJ9YKuxmEbhl43YZgiP7Cz4eHmnnMvzHlV4uH5WfcgtzzpdtzyhoA&oh=00_AQUbt3-RH94QHxcMyxV-YdyI3Ibv8KB2yaex6IhHs5ufQQ&oe=6B14B68F",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/901335304_1700500448402410_1641993647150587364_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=gmPjfeqa6QwQ7kNvwEpFH2O&_nc_oc=AdpdFfh0vGvUH_0Y2odqHDgbnqvEDZFYz1K9ye7M-fAjO51aJSIr1mnVYyDKO_Ajyac&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=bRqKznFZp33gpM1bz17D7A&_nc_tpa=Q5bMBQLNvdn9opZGAs84ZwhWI9k-q4ee5fnGD8t5T25U9FYaDsqbXtbAvBtUCGdg8k5cTJIXN6MMzziL&oh=00_AQUv14z1qaQ0wKXp0gyfpA4b1dcZ-eS9K9yfQzhEWMwGwA&oe=6B16080F",
       "link": "https://www.facebook.com/reel/1700500361735752/",
       "publicado_em": "2026-11-22T11:03:48+0000",
       "curtidas": 0,
@@ -953,7 +1019,7 @@
     {
       "id": "1753378231566500_1676077110973820",
       "titulo": "💛 Comente BF que eu te mando o link do grupo exclusivo da Black Friday no WhatsApp.\n\nCompartilha essa informação importante com uma mamãe \ud83d",
-      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/896071039_1449399263443254_5499455335854155571_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=21gTGCGEHSQQ7kNvwH4p-8E&_nc_oc=Adr9crCl4EjKsBcw9_SBOFioyvFaMfrwK2ULdKwGabWK_3cLqy5DdQkh5eUjeX0GI_E&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=1jJegiUGtxy5Vf5GG4Xogw&_nc_tpa=Q5bMBQIHT3iMHRH2lufctRY5S6-0oj2Aa_qYScbosg1LaydaderD8y_kouddsgJtF8I771ukrrAQtOgB&oh=00_AQWCZacddf27hNFox4bqgSFK13EDA3l4mI5iQO9r-QPrDQ&oe=6B14BAD1",
+      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/896071039_1449399263443254_5499455335854155571_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=21gTGCGEHSQQ7kNvwH4p-8E&_nc_oc=Adr9crCl4EjKsBcw9_SBOFioyvFaMfrwK2ULdKwGabWK_3cLqy5DdQkh5eUjeX0GI_E&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=bRqKznFZp33gpM1bz17D7A&_nc_tpa=Q5bMBQI_R2SStjxhfJ7KKv-0Kv_qZ_37lqyJ0DW_ElTXwQMuvLpur1p0vQS8Y7HiXgw1fzfFoS-fT82l&oh=00_AQW-qmmHSUguuIgils_NevutoMNw5TBhgWiesmp-dAv8eQ&oe=6B160C51",
       "link": "https://www.facebook.com/reel/1449399136776600/",
       "publicado_em": "2026-11-21T17:03:03+0000",
       "curtidas": 0,
@@ -964,7 +1030,7 @@
     {
       "id": "1753378231566500_1675761327672065",
       "titulo": "QUER O LINK? Comente \"QUERO\" ❤️\n\nAlmofada de ervas anti cólica para bebês\nAlívio para cólicas infantis\nAlmofada terapêutica para bebês\nAlmof",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/902792192_1611357346919390_2091303102918578812_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=M-I6QkyCqj4Q7kNvwGt0v0f&_nc_oc=AdqmZOQgOUZXyLVxwYC8eGLZZiN01zNyyOwpVAFHTa3-M7LCvczYENa4Ok6k4AIEukI&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=s0qgPkfEmi17ukMjqLcc2Q&_nc_tpa=Q5bMBQJv0wqLscmPIHd5FKCguKvwx4Y1DhgYc5IcNceTL5mht2zo9kYaAV7OeiufhFn4hHCOGZl4bMI_&oh=00_AQXXq_zvfjWX_TBt2Z29qrf4gGOdLZex6V7L_aBkBLilTQ&oe=6B14CE1D",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/902792192_1611357346919390_2091303102918578812_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=M-I6QkyCqj4Q7kNvwGt0v0f&_nc_oc=AdqmZOQgOUZXyLVxwYC8eGLZZiN01zNyyOwpVAFHTa3-M7LCvczYENa4Ok6k4AIEukI&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=bRqKznFZp33gpM1bz17D7A&_nc_tpa=Q5bMBQIwfRo3-pkXhnyYvQaTV952BWu1RNqhAWqEh8efd5X-gg9q6gkpJNgsidnAQZshD7NFJdRmqMn8&oh=00_AQWI2HiWbWgwdCMIVy_7W1KieEhzt59HhugPprRrGGSmAg&oe=6B161F9D",
       "link": "https://www.facebook.com/reel/1611357173586074/",
       "publicado_em": "2026-11-21T11:04:34+0000",
       "curtidas": 0,
@@ -975,7 +1041,7 @@
     {
       "id": "1753378231566500_1674992781082253",
       "titulo": "Comente ENXOVAL e receba gratuitamente o e-book Enxoval Descomplicado ❤\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#recemna",
-      "thumb": "https://scontent-gru3-1.xx.fbcdn.net/v/t15.5256-10/896226257_2209277646662989_8343915849373860324_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=X8JhfjBDlc0Q7kNvwHQdbUm&_nc_oc=AdrR8agDoeRvVuAfgeU3Z_JVjdCqH7-uTcIz-aVvLaVolBbfMJ_J98YDAOAVS38dNhk&_nc_zt=23&_nc_ht=scontent-gru3-1.xx&edm=AKIiGfEEAAAA&_nc_gid=s0qgPkfEmi17ukMjqLcc2Q&_nc_tpa=Q5bMBQJbMNK18d9BJGLoTS6hSPA6Z2PFPNEEtQw1MBDcj40PnsylzGk4tlQv36zLWGUlVReHNH17wLWv&oh=00_AQUQdMZi1xr0jvy7O_dyx3Bhk8ZUB_HAFOS6jN4C5UQwCw&oe=6B14D83E",
+      "thumb": "https://scontent-gru3-1.xx.fbcdn.net/v/t15.5256-10/896226257_2209277646662989_8343915849373860324_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=X8JhfjBDlc0Q7kNvwHQdbUm&_nc_oc=AdrR8agDoeRvVuAfgeU3Z_JVjdCqH7-uTcIz-aVvLaVolBbfMJ_J98YDAOAVS38dNhk&_nc_zt=23&_nc_ht=scontent-gru3-1.xx&edm=AKIiGfEEAAAA&_nc_gid=bRqKznFZp33gpM1bz17D7A&_nc_tpa=Q5bMBQK1-hgf75zJmIoqFvipik5x7TE5jiQTQMfTgYaN0BPO3kKwkg5VAfbs-voslGT_ALYLhLui5tqv&oh=00_AQVpYjxhCj2Mo6QuRjKYXsZFfm40j6FOVic0B5SMHiA6ig&oe=6B1629BE",
       "link": "https://www.facebook.com/reel/2209277513329669/",
       "publicado_em": "2026-11-20T17:04:05+0000",
       "curtidas": 0,
@@ -986,7 +1052,7 @@
     {
       "id": "1753378231566500_1674671614447703",
       "titulo": "👉 Comente LIVE para ter acesso à aula gratuita sobre autonomia de sono 👈\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#sono",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/896683976_1168560579014063_1685916755082938307_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=4oGowmbVm58Q7kNvwFOZ5Cm&_nc_oc=AdrBwcyPh7B1C6aBpoo8wyIbpE0ofqiBNGF8FdXbBp9BI5LJeTQYmOUe6UInl5eW7ok&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=s0qgPkfEmi17ukMjqLcc2Q&_nc_tpa=Q5bMBQIKROgHVkeMQkGmrb1X1foWI9oYL3qqdLqOwvzvU__4Y6yAihTFMD__FfpYMHBRaMRn__GfD1ki&oh=00_AQXkHecB3EFP1hPUebjMQ1mWOTIGdJyYhpS7B5qk-KB3jA&oe=6B14CCA4",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/896683976_1168560579014063_1685916755082938307_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=4oGowmbVm58Q7kNvwFOZ5Cm&_nc_oc=AdrBwcyPh7B1C6aBpoo8wyIbpE0ofqiBNGF8FdXbBp9BI5LJeTQYmOUe6UInl5eW7ok&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=bRqKznFZp33gpM1bz17D7A&_nc_tpa=Q5bMBQL0GwCOdl7FV5OTkhMCXBX17t6Bp4Mh0DiMQmksgBKQlX9ud-ohsRuacwDgcfeN3xIHwxOnySwV&oh=00_AQXFpf5SxiK7g6pcpufpWVJNMHnE0HzbkH-32mkRv6LVkA&oe=6B161E24",
       "link": "https://www.facebook.com/reel/1168560499014071/",
       "publicado_em": "2026-11-20T11:03:14+0000",
       "curtidas": 0,
@@ -997,7 +1063,7 @@
     {
       "id": "1753378231566500_1673760991205432",
       "titulo": "💛 Comente BF que eu te mando o link do grupo exclusivo da Black Friday no WhatsApp.\n\nCompartilha essa informação importante com uma mamãe \ud83d",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/896643550_4469094813341427_721635603300048223_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=G_Fjq4Gnt_oQ7kNvwGrH7aT&_nc_oc=Adob1aTo16vyJPhgV8JAye5fblYthWo2Vcc2sGNcXYQxPEYUHODUrHLhRO66rc0xFBk&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=s0qgPkfEmi17ukMjqLcc2Q&_nc_tpa=Q5bMBQLsQjogeDnS3ZUrFHFmSFHuMqfRFmjK8xIvhgbnK3Dd7PQdRwPn3z_9ejW1N4aPuh2N8Iq5YWG4&oh=00_AQXI1_07EjbFj4zJVC41dPuCdh8hxUgqmYawimiBFSH4pQ&oe=6B14C280",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/896643550_4469094813341427_721635603300048223_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=G_Fjq4Gnt_oQ7kNvwGrH7aT&_nc_oc=Adob1aTo16vyJPhgV8JAye5fblYthWo2Vcc2sGNcXYQxPEYUHODUrHLhRO66rc0xFBk&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=bRqKznFZp33gpM1bz17D7A&_nc_tpa=Q5bMBQL3Ezi3IVnQ2FjF4v_v11NopKGDpxG10IGxlK-x8vgkOqeHK2LYG25C4mzpG1o8MR82KjjKgKe0&oh=00_AQXnx5Dlumkd1kETLBg62UQf1HLflK1XCwgzZ91mkkdtuQ&oe=6B161400",
       "link": "https://www.facebook.com/reel/4469094680008107/",
       "publicado_em": "2026-11-19T17:03:55+0000",
       "curtidas": 0,
@@ -1008,7 +1074,7 @@
     {
       "id": "1753378231566500_1673327414582123",
       "titulo": "Comente #AMA para receber o E-book Gratuito: Por que meu bebê parece não saciar no seio?\n\nCompartilha essa informação importante com uma mam",
-      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/904136480_1138664545716629_8324956996359352350_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=MY6wdV2DrQQQ7kNvwFkjvMi&_nc_oc=AdpTYuOk7cc3Vw-hhFKZ9C5zMiebFTC3nETiWsYPg2YzGueQROqHt5wtMDvecMoGDfw&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=s0qgPkfEmi17ukMjqLcc2Q&_nc_tpa=Q5bMBQLMwdH63ayZauCY2fqIJhU1pm07Vs78DD1C4NPo3tf4v_m_9k8bhRsGYGdRmDpJuhl2RUIv9hpA&oh=00_AQWgOTbZ0eApGHkhRjtSokpLbySlSE3HZ-0MqF0YBxLxPg&oe=6B14CBFF",
+      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/904136480_1138664545716629_8324956996359352350_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=MY6wdV2DrQQQ7kNvwFkjvMi&_nc_oc=AdpTYuOk7cc3Vw-hhFKZ9C5zMiebFTC3nETiWsYPg2YzGueQROqHt5wtMDvecMoGDfw&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=ysMixXxhHE8XiZqiX_Dg2A&_nc_tpa=Q5bMBQJerUVeXFmPBuDrULLqmBY1iqKTnwCa8bvd9qdfLzMmqQ0nfu-BSVlEz8nJGqVrq_s0Wqc9IZfF&oh=00_AQV4WXFM--VVJ7LKsqBogeCOp-Gm79T4XASpborQJL9eNg&oe=6B161D7F",
       "link": "https://www.facebook.com/reel/1138664405716643/",
       "publicado_em": "2026-11-19T11:03:53+0000",
       "curtidas": 0,
@@ -1019,7 +1085,7 @@
     {
       "id": "1753378231566500_1672214178026780",
       "titulo": "QUER O LINK? Comente \"QUERO\" ❤️\n\nBabá eletrônica\nSegurança do bebê\nBebê dormindo seguro\nSono do recém nascido\nBabá eletrônica para bebê\nEnxo",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/904479061_2218987345633604_215234878433946722_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=biEAmWrWARUQ7kNvwHmNKwg&_nc_oc=AdqGr0NfEWS8sQUq8RB9HlTqV8PDlz6xYkxxBuegHH5Zm4d42twqZNawFQUJiAJsYM4&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=s0qgPkfEmi17ukMjqLcc2Q&_nc_tpa=Q5bMBQI8Xg4fIu1CP5KXF9hPzVMuS1IYysYtG6WzSpDpNqsHBzfD26yvFMZGUUJhhiKWGiraybplyets&oh=00_AQXVXTqSlhReWE5hw35tc-w9ODe28QEQyutFDvfkBler9g&oe=6B14BA79",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/904479061_2218987345633604_215234878433946722_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=biEAmWrWARUQ7kNvwHmNKwg&_nc_oc=AdqGr0NfEWS8sQUq8RB9HlTqV8PDlz6xYkxxBuegHH5Zm4d42twqZNawFQUJiAJsYM4&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=ysMixXxhHE8XiZqiX_Dg2A&_nc_tpa=Q5bMBQL0UAusE9fDOzj1hGfNysiAA5q52Rnb7ZEXGCqCy9zgUF8u7ip2VSlEU7Io6g6WVkma_96trmDC&oh=00_AQVw3CvsGu2It9Z4i7S2vlBXAHegmI62ZoNtNMb7aMljLw&oe=6B160BF9",
       "link": "https://www.facebook.com/reel/2218987228966949/",
       "publicado_em": "2026-11-18T11:03:21+0000",
       "curtidas": 0,
@@ -1030,7 +1096,7 @@
     {
       "id": "1753378231566500_1671524128095785",
       "titulo": "👉 Comente LIVE para ter acesso à aula gratuita sobre autonomia de sono 👈\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#sono",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/902253211_1660834245776413_708756456362739766_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=n4ZtruhiNeUQ7kNvwHuE6sG&_nc_oc=Adq8ZiGVDES-Z0oyUHo1fcdqLibxXgfcHdv0lsfSIzxqu5zCwoFN-WvB3irx4LxFlME&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=s0qgPkfEmi17ukMjqLcc2Q&_nc_tpa=Q5bMBQJasdemAJT11TBKehFqNGx1zxREJDL_ngHMbO7UpIVTfM_2T5hoquzqe64r30sHzN5P1hZznxXB&oh=00_AQUijpvzeYe9QmNOkCWsMcQ1kNfPxI0JJ_XiPbt8fyS2bQ&oe=6B14A956",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/902253211_1660834245776413_708756456362739766_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=n4ZtruhiNeUQ7kNvwHuE6sG&_nc_oc=Adq8ZiGVDES-Z0oyUHo1fcdqLibxXgfcHdv0lsfSIzxqu5zCwoFN-WvB3irx4LxFlME&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=ysMixXxhHE8XiZqiX_Dg2A&_nc_tpa=Q5bMBQKp6hjKCMHROzPxJ61q2nvVEq9dLyebPW2Ju_5nOAaFxuY2RMXLoR8e_5AtJIxK3GqSbqe7QoEH&oh=00_AQXuanLM2cb2vCXO3ULAK56QWaSGSyBf4Q7BZ2t8Yyh8yw&oe=6B15FAD6",
       "link": "https://www.facebook.com/reel/1660834179109753/",
       "publicado_em": "2026-11-17T17:03:53+0000",
       "curtidas": 0,
@@ -1041,7 +1107,7 @@
     {
       "id": "1753378231566500_1671184328129765",
       "titulo": "Comente: CONSULTA para receber mais informações 🥰\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#sonodobebe #rotinadobebe #re",
-      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/906373407_1659670735566866_1424040169528839009_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=gSxuj0ZLlK0Q7kNvwH6AYbS&_nc_oc=AdpkdgW_YJxrH4WGDf_fIcladVoQCOmfJxsh0uA5CTYMyFgaWmKe1QOm5-NZFHH7Vps&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=s0qgPkfEmi17ukMjqLcc2Q&_nc_tpa=Q5bMBQJT27N-hg11Z-ia7oz-JvRw10AQfzyXVrQ9tQbHaiN7rksOIvCxpMBHaYdsOhvDBBctTmW6TPCz&oh=00_AQWi_R544kMp3iip7PmQyoPycTEaHW5YEoM08jjjHVb3HQ&oe=6B14D6BC",
+      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/906373407_1659670735566866_1424040169528839009_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=gSxuj0ZLlK0Q7kNvwH6AYbS&_nc_oc=AdpkdgW_YJxrH4WGDf_fIcladVoQCOmfJxsh0uA5CTYMyFgaWmKe1QOm5-NZFHH7Vps&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=ysMixXxhHE8XiZqiX_Dg2A&_nc_tpa=Q5bMBQI8qdaNleiMJgObgJ1-Cxx4uJvOBdiYV3qHDG1ubVg3g4qvaOyEIfs84vFUN2mKiYdbT6i0RvnA&oh=00_AQVidOVbRPkBbp7xazdAzj_KN121oOCsS_IK_wxZvBrBEg&oe=6B16283C",
       "link": "https://www.facebook.com/reel/1659670545566885/",
       "publicado_em": "2026-11-17T11:03:52+0000",
       "curtidas": 0,
@@ -1052,7 +1118,7 @@
     {
       "id": "1753378231566500_1670461708202027",
       "titulo": "🤰 Comente MATERNITY e entra no grupo da Black Maternity no WhatsApp.\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#recemnasc",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/907609935_1800411787926744_1586894610877590355_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=MbGbDeF3BC0Q7kNvwG3Mhan&_nc_oc=AdpL0MOkMvuzTH9N8DxmUBZOVRUZOlc0cvr8yVTEvvc2RpWj9q-OyImzG8xKdeG5xfA&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=s0qgPkfEmi17ukMjqLcc2Q&_nc_tpa=Q5bMBQLi1CyCq5DcWZFAr43EVwpnC6DtaY6UymbKUszwdFLUIcolcXiUdlyo4WvDc9K9zU_m3ffncgO8&oh=00_AQVqSiQof59YSvbPGsiBB6M5Mu6ptsIJ9Lpkv2lprFbrwg&oe=6B14C8C6",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/907609935_1800411787926744_1586894610877590355_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=MbGbDeF3BC0Q7kNvwG3Mhan&_nc_oc=AdpL0MOkMvuzTH9N8DxmUBZOVRUZOlc0cvr8yVTEvvc2RpWj9q-OyImzG8xKdeG5xfA&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=ysMixXxhHE8XiZqiX_Dg2A&_nc_tpa=Q5bMBQL1smZKytiZbhi6Z9k6CHPB9Z3V3ld91vrMATkjtTeQ5Zpm_izX2nQ5jZHrlq3S_s6VdVOJqAQO&oh=00_AQUdqcwOhCQP7VtwqmABTDckVxgcfuanbGPn9OdjLjDezw&oe=6B161A46",
       "link": "https://www.facebook.com/reel/1800411684593421/",
       "publicado_em": "2026-11-16T17:04:40+0000",
       "curtidas": 0,
@@ -1063,7 +1129,7 @@
     {
       "id": "1753378231566500_1670139104900954",
       "titulo": "Comente aqui SONO25 e receba gratuitamente o e-book: O que ninguém te contou sobre o sono do bebê no berço ❤\n\nCompartilha essa informação im",
-      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/895465773_1659987888954663_369950399912518714_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=QV07qaLwdR4Q7kNvwHw-WTK&_nc_oc=AdqKyAwPoQzzGLqMTSMB5TBNe6BQaWNQPq9X_P2JP5SlbAGUc-s3gQ3KVSpNrsyj0og&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=s0qgPkfEmi17ukMjqLcc2Q&_nc_tpa=Q5bMBQKWdMUhyYBwfsWEhwFcYNYMxSabCcA2Y63D7-dau-oqwW8FmzIeL2AsFHVQY1aAmsmI6reojDxu&oh=00_AQVsB2Y2E4rnMqs8TinDGy4oDpxC2n7d9v4QAzy86ygyPg&oe=6B14D9CC",
+      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/895465773_1659987888954663_369950399912518714_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=0lshsHpKLUgQ7kNvwGbEIb8&_nc_oc=AdpB9F-xwx2AXWjTqUgWwW0RZYCTBJygDhHFA2FavvViUh_sUIbLSbxnsDrUOLszZv8&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=ysMixXxhHE8XiZqiX_Dg2A&_nc_tpa=Q5bMBQJbmqs1KjWxgAlguCftH5NWB2Ar7SIMEW3R7Vq3BmZS9a5FBVNcse7uFQMgM6ohvhJrphjGrhNO&oh=00_AQW_KsFyl7YbCsbPHdzvjg2RPF6fGZbwhQczCrRkyhbQrg&oe=6B162B4C",
       "link": "https://www.facebook.com/reel/1659987712288014/",
       "publicado_em": "2026-11-16T11:03:15+0000",
       "curtidas": 0,
@@ -1074,7 +1140,7 @@
     {
       "id": "1753378231566500_1669435378304660",
       "titulo": "👉 Comente AULA para ter acesso à aula gratuita de amamentação 👈\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#recemnascido ",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/899778032_1459402269639178_3023537243448157957_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=KvBbbLV9sicQ7kNvwG0ttsD&_nc_oc=Adp-QDZZYumBTDt96edfURj6uDNj6gOWn0DexOOiev62iDSzqjd_1iw2J9Cu0tD01Mo&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=O4tQw2mwcNQyGtXs_0eMUw&_nc_tpa=Q5bMBQIpR1mHXvMr6tmdAf-50AisTZw8PROne0w94rinui-qMjdjoYSJN7tu7_xpfD0c7YrrjR02Peaz&oh=00_AQVR-1zCHdFZ7XrKw0qI_MI8N50vD_irrMZAbcZE3JkCtw&oe=6B14BE97",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/899778032_1459402269639178_3023537243448157957_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=KvBbbLV9sicQ7kNvwG0ttsD&_nc_oc=Adp-QDZZYumBTDt96edfURj6uDNj6gOWn0DexOOiev62iDSzqjd_1iw2J9Cu0tD01Mo&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=ysMixXxhHE8XiZqiX_Dg2A&_nc_tpa=Q5bMBQIrELEQdGVMQv5Dr2jTR6trFFRtmvEFjnloIG3byhtuKMMbLRKw0JqNFQhCeWwwv4eHQf8JMKYP&oh=00_AQV2LBEhiMcyssPey-vjRKJrQrAPQLI7Ukz5MgfL1xQRkw&oe=6B161017",
       "link": "https://www.facebook.com/reel/1459402192972519/",
       "publicado_em": "2026-11-15T17:03:35+0000",
       "curtidas": 0,
@@ -1085,7 +1151,7 @@
     {
       "id": "1753378231566500_1669089081672623",
       "titulo": "Comente ENXOVAL e receba gratuitamente o e-book Enxoval Descomplicado ❤\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#recemna",
-      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/895465854_984012028105771_5210967276005140520_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=7lh95zsU01sQ7kNvwEtq72g&_nc_oc=AdoxxzqT6rt0bH95FILIccvQD_6lO7ep5XMhyPnQ1FQnqomo7Bd6u8mO4DjJH959Pjs&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=O4tQw2mwcNQyGtXs_0eMUw&_nc_tpa=Q5bMBQJIIzCEc-QZ60oR1NqqurOi_unud2roj97EtPcMYAxwwkYQMCV2LSxR-LNEe_KYWSdyUPLF2CaN&oh=00_AQVQYyvYiA_-t5wt7w5HPvWLJM7c5_wVY9rSd8uzKw3RHQ&oe=6B14C6DA",
+      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/895465854_984012028105771_5210967276005140520_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=7lh95zsU01sQ7kNvwEtq72g&_nc_oc=AdoxxzqT6rt0bH95FILIccvQD_6lO7ep5XMhyPnQ1FQnqomo7Bd6u8mO4DjJH959Pjs&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=ysMixXxhHE8XiZqiX_Dg2A&_nc_tpa=Q5bMBQKY8yVF_Q7Y7P3od__LHUB4hZ3lHUVZ7gKoHBIMEXF1hExs6mJjnoa-7mWNw9y1Wq412CenphAa&oh=00_AQVO_MglX1NDz61k7ix6V_02MIMHhUUelyesfUw4LOHkPQ&oe=6B16185A",
       "link": "https://www.facebook.com/reel/984011938105780/",
       "publicado_em": "2026-11-15T11:03:26+0000",
       "curtidas": 0,
@@ -1096,7 +1162,7 @@
     {
       "id": "1753378231566500_1668218988426299",
       "titulo": "💛 Comente BF que eu te mando o link do grupo exclusivo da Black Friday no WhatsApp.\n\nCompartilha essa informação importante com uma mamãe \ud83d",
-      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/896715049_1730360818451011_624714526318766048_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=tq7s0yJaYeIQ7kNvwEr83Io&_nc_oc=AdrK6BzhuTAhThDSkHA8YlhLBG4m_4wEVgioFvNvO8U_xfLHcNNeYRaFvDOu-wHFoKI&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=O4tQw2mwcNQyGtXs_0eMUw&_nc_tpa=Q5bMBQKpbYSiGaaKOlq8WpEHNONE-ljT5iHYZpxqvO4BKGxEW2av3Umff-XF_2qZgV-OkzHdGqoNrvdn&oh=00_AQXNKcegJeo0sQU15en93PkQ_o9lIxZWBQiCttBYtTwFxw&oe=6B14D207",
+      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/896715049_1730360818451011_624714526318766048_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=a-wQDgjKHHwQ7kNvwEa4dYN&_nc_oc=AdpQ6ozBSfWLR2GiNheVpqySu4a9ilOBzFFtG3A4WERE0HDwmTG5FmsFH3_8YlW16OQ&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=ysMixXxhHE8XiZqiX_Dg2A&_nc_tpa=Q5bMBQIaZx-zGwhnAd13RiFj3wBkgBdMOyd5fXSgG-Jt9eKFcfkwfEz5CQf166fueVB0XxIjhW56TV75&oh=00_AQVxCM_zN9B_jF6XxXPYXcLosEiJt72hWZb9fzyZXHkwxg&oe=6B162387",
       "link": "https://www.facebook.com/reel/1730360748451018/",
       "publicado_em": "2026-11-14T17:03:27+0000",
       "curtidas": 0,
@@ -1107,7 +1173,7 @@
     {
       "id": "1753378231566500_1667881718460026",
       "titulo": "QUER O LINK? Comente \"QUERO\" ❤️\n\nNinho redutor\nSono do bebê\nNinho redutor para amarrar\nBerço do bebê\nNinho confortável e seguro\nNinho ajustá",
-      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/901220026_967135969469650_2078316221730150044_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=OV633cLZN14Q7kNvwFFQGmO&_nc_oc=AdpElAZbEhLJ06qk7kNFoTXgg2PXnmvbX5aR2AhI1-_4bf2rYniMG5ct4CXN3k405mw&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=O4tQw2mwcNQyGtXs_0eMUw&_nc_tpa=Q5bMBQKyK2VPCc81cbPZ9ryk3SqzqrfB7tB2jCMskb_HgeMMzyqmCLuDRfWPkL292FAreKRPu2-1e_qN&oh=00_AQXliK5pA5WXon9oTSK9RC_-8QA1lP78WSjigdPcPnrzLQ&oe=6B14BCB6",
+      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/901220026_967135969469650_2078316221730150044_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=DXngZ9muwKUQ7kNvwHYAZuA&_nc_oc=AdoMjKcUe0lv8Ic2I0_jP-w3D2I_Q1xtKwNWKJUSkre9RUObQHYA6tKQ_W8nhsFwlVE&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=ysMixXxhHE8XiZqiX_Dg2A&_nc_tpa=Q5bMBQI7HJWxl6asJlrU29qDH71itn8hGilxAcHmir-HOBcehjuZiKXg4fsC9AQdd2W2kS9k90HCrivk&oh=00_AQVbwy6XikEBueOnmE-sn-IAPmss7c3DmFuJXDtVLiYp0Q&oe=6B160E36",
       "link": "https://www.facebook.com/reel/967135469469700/",
       "publicado_em": "2026-11-14T11:03:04+0000",
       "curtidas": 0,
@@ -1118,7 +1184,7 @@
     {
       "id": "1753378231566500_1667051171876414",
       "titulo": "👉 Comente GESTANTE para ter acesso à aula gratuita para gestantes 👈\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#recemnasc",
-      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/903285849_1833485811230958_1173222260612868358_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=Wa-TcqdnR5AQ7kNvwHiVeWT&_nc_oc=AdqIXXGwV_bF05Uu1Td5qRNTWhF4PDm7Vk0mw4Ws1aP1LIJl1JlPkpbZA-SZs5HoaME&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=O4tQw2mwcNQyGtXs_0eMUw&_nc_tpa=Q5bMBQLEdE9L8c7NwHcNgFn3CU7hG6YPp1a-WtOqi_RzVGarX0Y4xsLv57ldkL6kw2r2-0sFuNVYC5fF&oh=00_AQX4StbIGszyQng9NlDc-efbvXFJZQnctVGloWd6XlR9lQ&oe=6B14C97D",
+      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/903285849_1833485811230958_1173222260612868358_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=rp-CxqA59ikQ7kNvwHJDwhQ&_nc_oc=AdovZITN8HBrczsRd3gjzhsto-bLwF4y6EfU897ceQbeG40-su6Zt06PrWx1A94WdCA&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=GtKFbwgu32XPc5S58nTq_g&_nc_tpa=Q5bMBQKFopInTRFlGQjUUCXBuOjrmjr7pVLDuRDYHxBT4eZKwgezhDxOq-MuWYOz0tJiihuDoRjUoSmR&oh=00_AQVPf5WZQ4n4NzUtnYELYBYskyZCtIlq41aa4VXthRP2Vw&oe=6B161AFD",
       "link": "https://www.facebook.com/reel/1833485694564303/",
       "publicado_em": "2026-11-13T17:03:54+0000",
       "curtidas": 0,
@@ -1129,7 +1195,7 @@
     {
       "id": "1753378231566500_1666705381910993",
       "titulo": "👉 Comente LIVE para ter acesso à aula gratuita sobre autonomia de sono 👈\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#sono",
-      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/896271690_1146536634634746_3278669312680848747_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=9QgyvjpzKAYQ7kNvwG7xyIf&_nc_oc=Adp9FnBXEPph73qNJYMoCD7Ba2ND0dzjNJaIOoA-2zYfE8WJ6hO9g0GSWo34WWrJsO8&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=O4tQw2mwcNQyGtXs_0eMUw&_nc_tpa=Q5bMBQIDfBSkkpFmu6VN-lZpK6aENiQEH3hEfxm8MWsLkEy5EEegZHWFd6IAx0qpeC2VrIaSvNxrMgrx&oh=00_AQW7ORt8S7SDHBEQkHtnx4rtomL9okKbZ41Tw9-05kuoCA&oe=6B14AF01",
+      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/896271690_1146536634634746_3278669312680848747_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=9QgyvjpzKAYQ7kNvwG7xyIf&_nc_oc=Adp9FnBXEPph73qNJYMoCD7Ba2ND0dzjNJaIOoA-2zYfE8WJ6hO9g0GSWo34WWrJsO8&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=GtKFbwgu32XPc5S58nTq_g&_nc_tpa=Q5bMBQLSxe-YVSBdzPXNKc2vqVK2VLC478Rjt29z3I4JBvx28Ctb6dV6tl6lIEnNud_6k232Yzxb1Z83&oh=00_AQV6ZFhmJFYPBk_yItROzKGYeuB7vvd1R2xmtjGZcdx04Q&oe=6B160081",
       "link": "https://www.facebook.com/reel/1146536521301424/",
       "publicado_em": "2026-11-13T11:03:00+0000",
       "curtidas": 0,
@@ -1140,7 +1206,7 @@
     {
       "id": "1753378231566500_1665871878661010",
       "titulo": "💛 Comente BF que eu te mando o link do grupo exclusivo da Black Friday no WhatsApp.\n\nCompartilha essa informação importante com uma mamãe \ud83d",
-      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/895746509_2223410041547251_2135432460975553494_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=6oXD80P_m8wQ7kNvwEdGou4&_nc_oc=Adr1bnT9HBq_Hu3zGpaUlPMLlcufQaRzJnsootW3iisTFh8VZWxhcQ88tgbIeE8lGfk&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=O4tQw2mwcNQyGtXs_0eMUw&_nc_tpa=Q5bMBQIKGUdReinz8kPrC2a0xuDDvj76TopsFFE6HFZ4UmFMF6mHclA9cafYu1eueZ4i2AUWr9LeEMtT&oh=00_AQUxDl10Bc-xeAIiX8LKGf52LZGfvf26Trmk5PImPoJEMg&oe=6B14C07F",
+      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/895746509_2223410041547251_2135432460975553494_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=TTW_uoH2dLIQ7kNvwGc916I&_nc_oc=AdpDREVQTTPVQFHTlHAX8vNhCZeP0zJTK6ZnU5vRz0u_Q8TnOLTprxSl5if5x2E8-vA&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=GtKFbwgu32XPc5S58nTq_g&_nc_tpa=Q5bMBQJpD5ueoCkhSrov57cyxKB-_w3PVEVUSZQT9sDvRTDDoiTAgmyRJJfUTh8U4e9z5iaYSfJewo2z&oh=00_AQW7uJFie-OosxgRQcDSgXIhskihA3nP5dfo2GeTBspaOQ&oe=6B1611FF",
       "link": "https://www.facebook.com/reel/2223409868213935/",
       "publicado_em": "2026-11-12T17:03:41+0000",
       "curtidas": 0,
@@ -1151,7 +1217,7 @@
     {
       "id": "1753378231566500_1665541182027413",
       "titulo": "Comente #AMA para receber o E-book Gratuito: Por que meu bebê parece não saciar no seio?\n\nCompartilha essa informação importante com uma mam",
-      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/902290910_1605903497382913_5083501966676587838_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=hpTYFY55T7EQ7kNvwGpzNkG&_nc_oc=AdqAm8vR7iw7cZvpqUQLf0k1q5A0aQMqdSOwEFjDoXk1zX_0wtEJ5NGWLpRAWGSCDhQ&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=O4tQw2mwcNQyGtXs_0eMUw&_nc_tpa=Q5bMBQI9EfcJ0RyJ-TSSJpvgBxg_Y1Zq2RVMrN6Kr4Xi44GBEnDeLO5T7FIrpUCflICclEDnKRF81W1a&oh=00_AQXIh0hpZjAXXXo-RhTEBtopiy_a7SMWiNLriAufkBHMcg&oe=6B14BACA",
+      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/902290910_1605903497382913_5083501966676587838_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=hpTYFY55T7EQ7kNvwGpzNkG&_nc_oc=AdqAm8vR7iw7cZvpqUQLf0k1q5A0aQMqdSOwEFjDoXk1zX_0wtEJ5NGWLpRAWGSCDhQ&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=GtKFbwgu32XPc5S58nTq_g&_nc_tpa=Q5bMBQKliaXzfz6OTtwFhlXZTS65ZDkNGOzx6aOvPWm18rG9c0kc1j2WgkBIzi5eHH3uOTSJwKP62WaO&oh=00_AQVE-BNhdfLbvdeDrEy3xNSmko3_xujmMl9eUQYeLhG44w&oe=6B160C4A",
       "link": "https://www.facebook.com/reel/1605903400716256/",
       "publicado_em": "2026-11-12T11:03:51+0000",
       "curtidas": 0,
@@ -1162,7 +1228,7 @@
     {
       "id": "1753378231566500_1664780465436818",
       "titulo": "👉 Comente GESTANTE para ter acesso à aula gratuita para gestantes 👈\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#recemnasc",
-      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/899717808_1070153976079777_6543498832840470954_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=UgBuFwtMzUcQ7kNvwFGDfZK&_nc_oc=AdpV8n0ZaDhJJk_SOg3TWLjUiSniDjJamOL-m3Otv5eFXck6IduVyC1kXbyc5A-ibiI&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=O4tQw2mwcNQyGtXs_0eMUw&_nc_tpa=Q5bMBQJr581zNHTqvyYRmpoKvUj-n-YObS1qXAcyzFP7KTU4g2Xfsj1z7aTHYcGh3UOdmoXF3o-HM9nc&oh=00_AQXGxBHeUYV8MygiWT-e4pDDhM7GlpgMLUdTlIMfnrYSDg&oe=6B14D8D8",
+      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/899717808_1070153976079777_6543498832840470954_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=Sb742eKYVDIQ7kNvwFvG1Pa&_nc_oc=AdqE8uQTGjP58oF4_gXFZuH_4h4IRJ4GY6ypdeKRuZAr_sLrvIzIb4pl8kOry6bUFrc&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=GtKFbwgu32XPc5S58nTq_g&_nc_tpa=Q5bMBQJBG000NGHiLLUB84Bx3rfe57wt1vnwEoUqU5CevNgil47uLKP6bvno1jxIQV3ZpyuDNSbyWdgD&oh=00_AQU-wM1C2W_KAwhRN2R52H17Y1JzWOqM8ZYa_-ZPg6f2Aw&oe=6B162A58",
       "link": "https://www.facebook.com/reel/1070153896079785/",
       "publicado_em": "2026-11-11T17:04:00+0000",
       "curtidas": 0,
@@ -1173,7 +1239,7 @@
     {
       "id": "1753378231566500_1664460848802113",
       "titulo": "QUER O LINK? Comente \"QUERO\" ❤️\n\nCartinhas de alto contraste\nBrinquedos para bebê\nBrinquedo recem nascido\nBrinquedo sensorial\nEstimula visão",
-      "thumb": "https://scontent-gru3-1.xx.fbcdn.net/v/t15.5256-10/899468350_1902027831148141_121042483797184876_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=zo3j6NfFD7gQ7kNvwECGELj&_nc_oc=AdowJDkOz4uARFwzOAv9Fk-0NtBpDmJMMKgcoPApCuWspfdOW-baYjmFGvj6q_GKRuA&_nc_zt=23&_nc_ht=scontent-gru3-1.xx&edm=AKIiGfEEAAAA&_nc_gid=O4tQw2mwcNQyGtXs_0eMUw&_nc_tpa=Q5bMBQI05E8NS4gHD98Wum3Uj4Esu7l1F69_F4AActC-U6b22jKhpUUFSGeEpQi9tegf7QQR6YAkDjXk&oh=00_AQWHpfJxD9fiRHKTn_VmpBaJCKovq73ncxKSPOurwdPWZQ&oe=6B14CC7A",
+      "thumb": "https://scontent-gru3-1.xx.fbcdn.net/v/t15.5256-10/899468350_1902027831148141_121042483797184876_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=zo3j6NfFD7gQ7kNvwECGELj&_nc_oc=AdowJDkOz4uARFwzOAv9Fk-0NtBpDmJMMKgcoPApCuWspfdOW-baYjmFGvj6q_GKRuA&_nc_zt=23&_nc_ht=scontent-gru3-1.xx&edm=AKIiGfEEAAAA&_nc_gid=GtKFbwgu32XPc5S58nTq_g&_nc_tpa=Q5bMBQLyZJ1XE9eElXEGzSRAQKkV7eHCMmIxezA4AfCh2Q6ikUvJSjEuZ8MGDTmII4AcxdTwvss2eo7U&oh=00_AQXzV7hJtnzDpiIp9y6W2QvLm3bwfkwsnSGW_1sjfze3bg&oe=6B161DFA",
       "link": "https://www.facebook.com/reel/1902027771148147/",
       "publicado_em": "2026-11-11T11:02:15+0000",
       "curtidas": 0,
@@ -1184,7 +1250,7 @@
     {
       "id": "1753378231566500_1663693588878839",
       "titulo": "👉 Comente LIVE para ter acesso à aula gratuita sobre autonomia de sono 👈\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#sono",
-      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/899741188_1617860870005649_4098561553987471625_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=MHlmjNnXBtgQ7kNvwF8cFhG&_nc_oc=AdppvHxeIxS3zQtRRnCOYmlsrIIwR3L8z_R-G4jsvtPbV8DR33fS1XuEaZcikWQaRS0&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=k_ww_2JSoTZ_2_jphO-rag&_nc_tpa=Q5bMBQI5lufvCtb-PjC_Oj81SH-978RUy000O10DPgPaBOjhBBZ-1pGzFuDHAHf-Rey9VSqWPMnk3MoW&oh=00_AQV7tcaAIoGLhdRtJqsrMsRpyqjba8tdiQHeH0YIcvqllA&oe=6B14B3DB",
+      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/899741188_1617860870005649_4098561553987471625_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=HNCpCAUp0N0Q7kNvwF4MqtO&_nc_oc=Adp3blblwLF2KqScEPNYQUs8FhXGdQoYhNNLIy-vKkIXjJSA3c1x7dXHKRPHXaI53wM&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=GtKFbwgu32XPc5S58nTq_g&_nc_tpa=Q5bMBQK6ouU5gPtfC8pq_TrQ5E-zTiprRrv6N8ayEbx1GsJzIOejwXzOAMrG9dd34ybfcjhmth0OSjHg&oh=00_AQVePdxyiSmLFBlwHV6m604_KxLbIKEU_n5iemIRTBJGSQ&oe=6B16055B",
       "link": "https://www.facebook.com/reel/1617860746672328/",
       "publicado_em": "2026-11-10T17:04:49+0000",
       "curtidas": 0,
@@ -1195,7 +1261,7 @@
     {
       "id": "1753378231566500_1663376765577188",
       "titulo": "Comente: CONSULTA para receber mais informações 🥰\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#recemnascido #newborn #gesta",
-      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/896136381_1801650324440084_1528581031301665851_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=R0EiCOJ7SSEQ7kNvwFL7OPk&_nc_oc=AdoB8O-Iq2VXyKMmSxrQZbuYj-t9la2SaKDvJYVQXoZO7MwJqWlb7hYH1_7lEXsnyqo&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=k_ww_2JSoTZ_2_jphO-rag&_nc_tpa=Q5bMBQLVpjjynr8KmfkMtun7WOLQKmXkkncDmVt4hQIEksXv2m2fexsahQQDE-KZeGrG9nGIjXIZlAhr&oh=00_AQUqAoO--rNwo_Hsv3CGB1z50Dw4Nf3xnri5yO_xasHoNw&oe=6B14C7DE",
+      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/896136381_1801650324440084_1528581031301665851_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=bzaP65-b22oQ7kNvwGDrHZS&_nc_oc=AdovKG2NGnYxYm3E-AYzRB4Jl5gftZt67lWeGSijqo8rCw_zkS39x8aipoRPkNgpTbQ&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=GtKFbwgu32XPc5S58nTq_g&_nc_tpa=Q5bMBQImW1cc0euov0Q_xW9ZZdftq5CD7_cp3ueBdj-iDLeiVUdlPM4G_pXg_8XEQ10Qm1ozhv8omrlF&oh=00_AQXA7vNbCj2gqpmBmqNnKbSdjib1ambqkZLFCUrTFVhKhQ&oe=6B16195E",
       "link": "https://www.facebook.com/reel/1801650221106761/",
       "publicado_em": "2026-11-10T11:03:54+0000",
       "curtidas": 0,
@@ -1206,7 +1272,7 @@
     {
       "id": "1753378231566500_1662643915650473",
       "titulo": "🤰 Comente MATERNITY e entra no grupo da Black Maternity no WhatsApp.\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#recemnasc",
-      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/901478313_1766151288017493_3432640619938093718_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=-0PPAqrMtxAQ7kNvwEnv4Pg&_nc_oc=Adq2nwuz9QYKdagKI1IueSIaMD8Ca3-SNs-W4aOyStb9uE2wLYNEwFyogosWA996Izg&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=k_ww_2JSoTZ_2_jphO-rag&_nc_tpa=Q5bMBQI1Faj9IyNHPucF77iglfXSiPSliBYb6eUj-hBd7WqfYYfw0yAA9oIfjcwP7sP_lwT06QRi3_2Z&oh=00_AQWMsqHRwblst1M76MhApZr0KBnDc3oKs60BV-pB9TI1-w&oe=6B14B661",
+      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/901478313_1766151288017493_3432640619938093718_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=-0PPAqrMtxAQ7kNvwEnv4Pg&_nc_oc=Adq2nwuz9QYKdagKI1IueSIaMD8Ca3-SNs-W4aOyStb9uE2wLYNEwFyogosWA996Izg&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=GtKFbwgu32XPc5S58nTq_g&_nc_tpa=Q5bMBQJp28H4dwGw3K0o3NP1qD1BkZe3KbAjsqP5kkVs7WZrBxtwFrtAHPUyXV8ncSGz0lg6g5mze5gJ&oh=00_AQUmGFKbgoQTV0-uewaLrB3buZ6P7qY2eemsA5_uySRo0A&oe=6B1607E1",
       "link": "https://www.facebook.com/reel/1766151194684169/",
       "publicado_em": "2026-11-09T17:04:28+0000",
       "curtidas": 0,
@@ -1217,7 +1283,7 @@
     {
       "id": "1753378231566500_1662347935680071",
       "titulo": "Comente aqui SONO25 e receba gratuitamente o e-book: O que ninguém te contou sobre o sono do bebê no berço ❤\n\nCompartilha essa informação im",
-      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/897572148_1352862140138125_8602155143881877281_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=AJI3YiZuv_kQ7kNvwH3nteN&_nc_oc=Adr8WRLutuMcsIz-8XDNC8ctakOOI8-Jie5W6H7bQXNz1_n8syfA3LRdshoQ5Rxj5KI&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=k_ww_2JSoTZ_2_jphO-rag&_nc_tpa=Q5bMBQIAWHTXHApoxYCjfEZUtnuBki604R9bEE0zz1XjQ6UqbX2OlqWW6BYVsrn4sBFGparMpTFlGISb&oh=00_AQX-8iKiQk-3ADWonDiO2rJq39yhvgQ0qJquD2NoeNcR-A&oe=6B14AF91",
+      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/897572148_1352862140138125_8602155143881877281_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=1aI2lMWln1UQ7kNvwErxNr0&_nc_oc=AdrkiqIQSMcIrS0tS228PiBlT1g8QiGJxMix7SL4YstSYotmwj8asejDfZ6QmSrpvv8&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=GtKFbwgu32XPc5S58nTq_g&_nc_tpa=Q5bMBQKs9OPyRKTNcgfjdHFoMNdQ_KYhnKB0sfjCBSc7CD21jcD7aJhPI-IPB-zzeo19rvXY2TNXWH5C&oh=00_AQUJ0irPyrIhlNKTjX411bJsSRp8hX8mwJk7aEQRKMF3KQ&oe=6B160111",
       "link": "https://www.facebook.com/reel/1352862063471466/",
       "publicado_em": "2026-11-09T11:03:54+0000",
       "curtidas": 0,
@@ -1228,7 +1294,7 @@
     {
       "id": "1753378231566500_1661552649092933",
       "titulo": "👉 Comente AULA para ter acesso à aula gratuita de amamentação 👈\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#recemnascido ",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/895342548_1135012369381284_9110279367425161150_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=tXGX0qBJ3Z8Q7kNvwFAdnyG&_nc_oc=Adp-J0KhFEf_XqJ2lz-GBfRQYhA6tZE4957iNBNxgd9UGe_7SFppybE5WC7h5amPPsY&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=k_ww_2JSoTZ_2_jphO-rag&_nc_tpa=Q5bMBQIyIorOZGAIeTk3cb-woOxLEu5WZ2Nuwe98SwA1poNPnHPY4eQko9Gq31RHN1bB-s27E7CbQJj1&oh=00_AQVVyRJ7l_RqAJLNlWNdyBqkdhuhl8xamWEyv9lUvDdJmQ&oe=6B14BE01",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/895342548_1135012369381284_9110279367425161150_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=tXGX0qBJ3Z8Q7kNvwFAdnyG&_nc_oc=Adp-J0KhFEf_XqJ2lz-GBfRQYhA6tZE4957iNBNxgd9UGe_7SFppybE5WC7h5amPPsY&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=xLY5q7Cd1Uz4BGcV1cSuCg&_nc_tpa=Q5bMBQK7m1UZXISA1NsO-8CZVwGtS05zYyzu6SuBzThyOusy8F81u7zxSLssWhCrqjTNN8RSJ3LK-GMM&oh=00_AQUyrHnYfasNcZnPa2rj9Kdnj354YqgO6y9cufo1sc419Q&oe=6B160F81",
       "link": "https://www.facebook.com/reel/1135012242714630/",
       "publicado_em": "2026-11-08T17:04:23+0000",
       "curtidas": 0,
@@ -1239,7 +1305,7 @@
     {
       "id": "1753378231566500_1661228909125307",
       "titulo": "Comente ENXOVAL e receba gratuitamente o e-book Enxoval Descomplicado ❤\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#recemna",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/895912353_1654641719452267_7979752285873022589_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=HzNOcKWLKr4Q7kNvwHpk4IZ&_nc_oc=AdrUHzJ121fJxyOPAVxnALP4TgZ6m7xYxLd288JiQpdqaSX3KyPW9OSkrMkR848OPHE&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=k_ww_2JSoTZ_2_jphO-rag&_nc_tpa=Q5bMBQJgQppNPIo4KFxGZ9OIK9waWHVqK_CsWZiH5UTPhNFA_-x0rmmVm0SrKjFSFm2kIBPujkdb8t7I&oh=00_AQWHgly6JGIKW3-FR6g_qH74j0SeHGzEhydDXRa7iTNaAA&oe=6B14D9AE",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/895912353_1654641719452267_7979752285873022589_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=0PU92LSlpbsQ7kNvwEzgMWn&_nc_oc=AdojyqPjFr-U8hfrnc8U3-OxBQSJDX8raqvliNprfTDK_zAWJWeH40_v716x_JKyOUU&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=xLY5q7Cd1Uz4BGcV1cSuCg&_nc_tpa=Q5bMBQIpPTyRbDVW-C_jPB6zIcREUpu9CmfsWaG90_MwwRjKYz7e7YlfL7nSkS3FUmFnAeCpHE64LeIj&oh=00_AQU8iui__g5LbRDl-9ozAzoJ9tKezXN0EL7N9ezvQg7NNQ&oe=6B162B2E",
       "link": "https://www.facebook.com/reel/1654641626118943/",
       "publicado_em": "2026-11-08T11:02:41+0000",
       "curtidas": 0,
@@ -1250,7 +1316,7 @@
     {
       "id": "1753378231566500_1660166722564859",
       "titulo": "QUER O LINK? Comente \"QUERO\" ❤️\n\nRuído branco\nMáquina de ruído branco\nSons calmantes para bebê\nAparelho de luz noturna\nMáquina de som\nAparel",
-      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/892964159_29958896510363786_2773339559812864193_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=fGWsX6mZx0cQ7kNvwHaSvMR&_nc_oc=Adqubxw92_P4KTWrWrSwykg4F6COemCg-hVxXSKxYhnl3H5hm5CcNpj6D2Z7wWr8tXM&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=k_ww_2JSoTZ_2_jphO-rag&_nc_tpa=Q5bMBQKGaIe5ebJ7ETTbq6gsNwuwe-DuFEJ5E56mqiFK6c7sQcRRoeov5o71gtouGkGIdVmoSI9WqNtP&oh=00_AQUo31UtbtC3l0uCCxeRkKsI9INkYUfszofy-ypZR_Ztbw&oe=6B14B614",
+      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/892964159_29958896510363786_2773339559812864193_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=fGWsX6mZx0cQ7kNvwHaSvMR&_nc_oc=Adqubxw92_P4KTWrWrSwykg4F6COemCg-hVxXSKxYhnl3H5hm5CcNpj6D2Z7wWr8tXM&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=xLY5q7Cd1Uz4BGcV1cSuCg&_nc_tpa=Q5bMBQKpCFjQYhbpfpBhp7vmvQ4pClg0_uXKGRqZ5VgyIOCgGcDVtMagzValssRE2Mu85TJgkQ4xHX18&oh=00_AQXjKzNhxU1QY6KG0XRDfAOP00xRVzISV7Tj5ZYcMO3YSg&oe=6B160794",
       "link": "https://www.facebook.com/reel/29958894873697283/",
       "publicado_em": "2026-11-07T11:04:22+0000",
       "curtidas": 0,
@@ -1261,7 +1327,7 @@
     {
       "id": "1753378231566500_1659422789305919",
       "titulo": "Comente ENXOVAL e receba gratuitamente o e-book Enxoval Descomplicado ❤\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#recemna",
-      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/892260945_1468388451921459_2631530094268166906_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=n544WpUIu-sQ7kNvwEfsVfT&_nc_oc=AdpajC3NttV2UeSWHpIkTYEOwNlkKznBuOpBlg5_FVW_ezBv56MIJgpVfDxXHKxRgYM&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=k_ww_2JSoTZ_2_jphO-rag&_nc_tpa=Q5bMBQJVovMf9hTXBJ4qtjuy3IOICp-4YOutfLZ1wvYKu_ZaOfvgj6Au-TpE9vlrElL46E8RRke8ALSC&oh=00_AQXKe4rHmledyMrtd0rkYSu7P-a4974kPqMxuvcsa8NSuw&oe=6B14C16E",
+      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/892260945_1468388451921459_2631530094268166906_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=n544WpUIu-sQ7kNvwEfsVfT&_nc_oc=AdpajC3NttV2UeSWHpIkTYEOwNlkKznBuOpBlg5_FVW_ezBv56MIJgpVfDxXHKxRgYM&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=xLY5q7Cd1Uz4BGcV1cSuCg&_nc_tpa=Q5bMBQJyY5AIPJfuZE2G2xBlKWxg4mEKBh1oBv8Ic1IV_cwxgYHw15wfCfmgNyupg7520Wdnbs22rxSo&oh=00_AQUTTXWsGzolEhg0_EbYRAyOrHrSomt20WzDXdTcq2I9yQ&oe=6B1612EE",
       "link": "https://www.facebook.com/reel/1468388395254798/",
       "publicado_em": "2026-11-06T17:03:08+0000",
       "curtidas": 0,
@@ -1272,7 +1338,7 @@
     {
       "id": "1753378231566500_1659121062669425",
       "titulo": "👉 Comente LIVE para ter acesso à aula gratuita sobre autonomia de sono 👈\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#sono",
-      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/894089354_1314356984108510_8637454087805373293_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=XS2WgGFMA-0Q7kNvwGNWZ9E&_nc_oc=AdpWUCIp6wkUIQak_XYvpzf8nh5S_HKGYa99o_D1BqCJrvUg5_l8xacLo4zYX095haY&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=k_ww_2JSoTZ_2_jphO-rag&_nc_tpa=Q5bMBQJnXP7YynZL83vvqSdRdCC8n4fC4JfmlODOal8Q_0k8et7W2HvQSDNCeJGmWEPiN5peqBYVVcHk&oh=00_AQVEOYHT_SaPoO88_Z7ae6Y2oP5oJCgWAvuBKqNqkxGUUA&oe=6B14A847",
+      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/894089354_1314356984108510_8637454087805373293_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=XS2WgGFMA-0Q7kNvwGNWZ9E&_nc_oc=AdpWUCIp6wkUIQak_XYvpzf8nh5S_HKGYa99o_D1BqCJrvUg5_l8xacLo4zYX095haY&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=xLY5q7Cd1Uz4BGcV1cSuCg&_nc_tpa=Q5bMBQLj9xWy1VBy59VICgDczs1WNN6_AI9vDXc94XbCKs0TN6JQlCZZbuT6SJVc-w8cFPtjYeHzMQgV&oh=00_AQUEkFZs0Zy_WvJMNrwqg4POFW1LX0c27Pl7FL133LaAXQ&oe=6B15F9C7",
       "link": "https://www.facebook.com/reel/1314356847441857/",
       "publicado_em": "2026-11-06T11:03:32+0000",
       "curtidas": 0,
@@ -1283,7 +1349,7 @@
     {
       "id": "1753378231566500_1658366892744842",
       "titulo": "💛 Comente BF que eu te mando o link do grupo exclusivo da Black Friday no WhatsApp.\n\nCompartilha essa informação importante com uma mamãe \ud83d",
-      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/890359057_1949198402710849_5892851059149027157_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=Ine9AylqrqkQ7kNvwHrfv1G&_nc_oc=AdrS32nW_5dE_6TmFAoNfZTRq3Pay2Avx3z8jVOi0Otd3egCbjvv7URBGUFbUVRqGuI&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=k_ww_2JSoTZ_2_jphO-rag&_nc_tpa=Q5bMBQL5Jqq5tPUwCNZGlYv2_UNp5MwptgWAYKSW1hhZEWIpKsYgxwZhDsFHNBi-q-Kdus37Ui5e2c6K&oh=00_AQU1aME7KeqpBaYc27EZ1B4Fe-sbeV0S6KD2pYYaagYn4A&oe=6B14B8B1",
+      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/890359057_1949198402710849_5892851059149027157_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=5x-ylL0zLG0Q7kNvwFqztGV&_nc_oc=Adqpy4wclFljibN45YPUfK7rSyC25UA_0rHOrFzItzXlfw-33atgqglVw9pyNv04xv8&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=xLY5q7Cd1Uz4BGcV1cSuCg&_nc_tpa=Q5bMBQJ7R5GMX8ZY7Mup6UHWz9EYmveQDUrgceScUT-UeFraYFz4WLpvYbRH7fe3cUtQDoE7u7dslHa8&oh=00_AQXvSDgrk4lQr0ALlfX-GbfrVsrbEJJT1UUb0494wQk66Q&oe=6B160A31",
       "link": "https://www.facebook.com/reel/1949198196044203/",
       "publicado_em": "2026-11-05T17:03:14+0000",
       "curtidas": 0,
@@ -1294,7 +1360,7 @@
     {
       "id": "1753378231566500_1658055376109327",
       "titulo": "Comente #AMA para receber o E-book Gratuito: Por que meu bebê parece não saciar no seio?\n\nCompartilha essa informação importante com uma mam",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/890559614_3393596847608524_6879662501635817920_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=A0tEma4OvJYQ7kNvwHW8wX3&_nc_oc=Ado_fDZp1Tu7ypS-GfMPqC3XNMDZGaZCOyloSQrA_UPQ4MUWOneUFMFZjnTQqsb0U5g&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=2DXAAFJWW0fGjLGUKG0rFQ&_nc_tpa=Q5bMBQIF-kiFNvheH0_PLBbYRAv0df1H-CnmMsN2MLK_KZoUyBWqN5G_rF9E5oC7ArlPEFFQdJkSvEba&oh=00_AQVHjMbFk9evB0VAawRFoEVMasO3pOJSQy_uG_vS394Wpw&oe=6B14C418",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/890559614_3393596847608524_6879662501635817920_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=A0tEma4OvJYQ7kNvwHW8wX3&_nc_oc=Ado_fDZp1Tu7ypS-GfMPqC3XNMDZGaZCOyloSQrA_UPQ4MUWOneUFMFZjnTQqsb0U5g&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=xLY5q7Cd1Uz4BGcV1cSuCg&_nc_tpa=Q5bMBQLD3CDMuWk5ps7qPoPRWPLb9R8IKY6zb-L4azPzBvmmZZz0NqEQZez4AVNDuXGEsvbI9R3rD6PX&oh=00_AQUJxENOudL61peD5yaUNMvz5A6y7vzOOWpmYSaMPBhq9w&oe=6B161598",
       "link": "https://www.facebook.com/reel/3393596760941866/",
       "publicado_em": "2026-11-05T11:04:06+0000",
       "curtidas": 0,
@@ -1305,7 +1371,7 @@
     {
       "id": "1753378231566500_1657015556213309",
       "titulo": "QUER O LINK? Comente \"QUERO\" ❤️\n\nAspirador nasal\nLimpeza nariz do bebê\nHigiene do bebê\nAspirador nasal elétrico\nLimpeza de secreção bebê\nCui",
-      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/882258746_3843168095822971_5882423951893030642_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=iJKCtS_jR-EQ7kNvwGXZqe6&_nc_oc=AdrzseN8KAstCnaHbSQwa9jgqhVexUq0B5HwEk5YELmj98m2wphV1Yf0RsUiBod9egQ&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=2DXAAFJWW0fGjLGUKG0rFQ&_nc_tpa=Q5bMBQKwpAXAw1PJI-2R_7mps_GY7kibKt0vlg-MoPYiQr3tsZFg9t2C2T5KMgi8tbVi0PXmyDmcl3KW&oh=00_AQX9jJGBWOySZ_eu5ZvL8aWFkz3fPLRhRE6-ykzBm8gbIg&oe=6B14C772",
+      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/882258746_3843168095822971_5882423951893030642_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=iJKCtS_jR-EQ7kNvwGXZqe6&_nc_oc=AdrzseN8KAstCnaHbSQwa9jgqhVexUq0B5HwEk5YELmj98m2wphV1Yf0RsUiBod9egQ&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=xLY5q7Cd1Uz4BGcV1cSuCg&_nc_tpa=Q5bMBQJFMW_5ZbWKn7N3Ty5ODCQ_B8Ke6kmM7sYmDvTUM2eKG1Pr6hRtwvp8ZopXCXeke4dSzfxTohL7&oh=00_AQV7KKOMX6bbq19ea_3HSY5lELtGkuu68q5OgEdJaQSaCQ&oe=6B1618F2",
       "link": "https://www.facebook.com/reel/3843167932489654/",
       "publicado_em": "2026-11-04T11:04:00+0000",
       "curtidas": 0,
@@ -1316,7 +1382,7 @@
     {
       "id": "1753378231566500_1656278329620365",
       "titulo": "👉 Comente LIVE para ter acesso à aula gratuita sobre autonomia de sono 👈\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#sono",
-      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/887452991_1675958204118439_1953754535889894009_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=5UHYJRzqgbQQ7kNvwEtnVM3&_nc_oc=AdrVUMVTR-CnpgrlWt7efve0zRa-C0UqaT3O7gNznZuT6Rx9bX2cp5YqqOf2_JT2XlQ&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=2DXAAFJWW0fGjLGUKG0rFQ&_nc_tpa=Q5bMBQILW3DypwzFs5xZBYKCqaAeCLAUjGIpCYpXAdldbNCDbaT853lJrezEFYnomJBSieZMB7GU2zO4&oh=00_AQXb0KZkRpM-p8QJxKl7fAt0icx3xgoAR9BMpn9b16jkMg&oe=6B14B71D",
+      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/887452991_1675958204118439_1953754535889894009_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=IqXcWGw6nHoQ7kNvwFPklkN&_nc_oc=Adq0lb3lVkf7Zpfnu04GPUD_gaskttj4uZmBMFvoXv1POQMezcAgbF3Ku_o0wK1v5ZY&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=xLY5q7Cd1Uz4BGcV1cSuCg&_nc_tpa=Q5bMBQKVhUOPjHVrriF5SEiBcVysSbi9IrgZn8fLA6OBZv7FmnEHdx9jvDI8xtIhpzQ5CGCruTKfdVqU&oh=00_AQXX5cMiJHFNh4JcissJAGmirinPv0u1TeG6RpcfWYhDQg&oe=6B16089D",
       "link": "https://www.facebook.com/reel/1675958047451788/",
       "publicado_em": "2026-11-03T17:03:08+0000",
       "curtidas": 0,
@@ -1327,7 +1393,7 @@
     {
       "id": "1753378231566500_1655981209650077",
       "titulo": "Comente: CONSULTA para receber mais informações 🥰\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#sonodobebe #rotinadobebe #re",
-      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/885295240_1106540555323101_4826786157093728436_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=01wpRhqfzSoQ7kNvwGL45kT&_nc_oc=Adp9m6HZ4GMa0f3z7_mNlp0BZqQhNz4ZA8z3QFhW6L7wz4YJ2mJDY7OfQcOfZZWHX2I&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=2DXAAFJWW0fGjLGUKG0rFQ&_nc_tpa=Q5bMBQKb_FXvfqKb-2djdMW_MpbDe-JLAt8JrIDMlSqj8FsssHcISmiwLH6yWroGh1_hhodxVKZKak8S&oh=00_AQX8-djY0kKgMiuibNAdCtnx_6RwEYnoTn98WcyUyTJ9LQ&oe=6B14D86C",
+      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/885295240_1106540555323101_4826786157093728436_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=01wpRhqfzSoQ7kNvwGL45kT&_nc_oc=Adp9m6HZ4GMa0f3z7_mNlp0BZqQhNz4ZA8z3QFhW6L7wz4YJ2mJDY7OfQcOfZZWHX2I&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=xLY5q7Cd1Uz4BGcV1cSuCg&_nc_tpa=Q5bMBQK6njftAJlg02vvfdWUueneLJz5MBfryrDvKTtFnNObDoiRTseoAT_8Kry0lPgu5olcsbplfQBi&oh=00_AQWy4RD6B7_cp6H5-pN8qctQMxe_aCCTcXCOggL87H1Tng&oe=6B1629EC",
       "link": "https://www.facebook.com/reel/1106540478656442/",
       "publicado_em": "2026-11-03T11:03:50+0000",
       "curtidas": 0,
@@ -1338,7 +1404,7 @@
     {
       "id": "1753378231566500_1655259926388872",
       "titulo": "🤰 Comente MATERNITY e entra no grupo da Black Maternity no WhatsApp.\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#recemnasc",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/883629904_2240396446893422_8165164811510712580_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=Q9IGl-NjugUQ7kNvwFF0zwk&_nc_oc=AdqE5rjI4NOQDoFgIGTuIZtwPNNZ_5l69h3cZ33Co3xUDgoYFN2h6jAR3cyVJA9D9Sk&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=2DXAAFJWW0fGjLGUKG0rFQ&_nc_tpa=Q5bMBQIkHEUNQj1QHDWv1lgGhfK4Wp4OIb7EAkp3-_1gaIbQg03W6RKSGb4I1bJPNUlTrXSQdgULymnG&oh=00_AQUW-iSDQpdlh5NcsJuUAUdmbP_R4hnVG9CpIW0Kf3LFBw&oe=6B14C989",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/883629904_2240396446893422_8165164811510712580_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=Q9IGl-NjugUQ7kNvwFF0zwk&_nc_oc=AdqE5rjI4NOQDoFgIGTuIZtwPNNZ_5l69h3cZ33Co3xUDgoYFN2h6jAR3cyVJA9D9Sk&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=4YcaU-6PA2m5X3t7UDHPOg&_nc_tpa=Q5bMBQJCNXU5xdHUmuKLkCxY18JCycVRYccWN55Db0UUPxdI-JI1elTWdy7cACcahph_9gjl68RdtV_H&oh=00_AQWa3yAVe6GdhcVvGMrTcWCZCpolvOBnE-1gkfgM-Udrew&oe=6B161B09",
       "link": "https://www.facebook.com/reel/2240396273560106/",
       "publicado_em": "2026-11-02T17:04:53+0000",
       "curtidas": 0,
@@ -1349,7 +1415,7 @@
     {
       "id": "1753378231566500_1654969393084592",
       "titulo": "Comente aqui SONO25 e receba gratuitamente o e-book: O que ninguém te contou sobre o sono do bebê no berço ❤\n\nCompartilha essa informação im",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/886527742_2144488092807785_7130878372224537643_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=LgbEPAYyuoEQ7kNvwE5klLo&_nc_oc=AdqaIQ4t7FU3aQ0KbEmRhwloXNRScGfQ92JzhRmNQYpzqborUV5oTDht3hk_JkHJ2bc&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=2DXAAFJWW0fGjLGUKG0rFQ&_nc_tpa=Q5bMBQIYk-ohVJUV9SqE9HlVxp_9ts1S2FtAijev_OX4-WTSq2oMZVK2QyqCZKwCVOkbYpB-5_RPdOft&oh=00_AQUOVQpdtSA5rk5iXwxwsOnbl9KG2HiqwmNXod3CgkEmCg&oe=6B14BEB9",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/886527742_2144488092807785_7130878372224537643_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=LgbEPAYyuoEQ7kNvwE5klLo&_nc_oc=AdqaIQ4t7FU3aQ0KbEmRhwloXNRScGfQ92JzhRmNQYpzqborUV5oTDht3hk_JkHJ2bc&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=4YcaU-6PA2m5X3t7UDHPOg&_nc_tpa=Q5bMBQK5N6tjO1PN3tIfev_TaJgoMwPZhWUj9m7sW2jvD5owlNLzb_tr8klBSzcG7zhSKl1eVY3savKT&oh=00_AQUwkHpgagKobhDfG52bexp6tDAL0TCUhoXli8WfkH-W_g&oe=6B161039",
       "link": "https://www.facebook.com/reel/2144487942807800/",
       "publicado_em": "2026-11-02T11:02:33+0000",
       "curtidas": 0,
@@ -1360,7 +1426,7 @@
     {
       "id": "1753378231566500_1654260913155440",
       "titulo": "👉 Comente AULA para ter acesso à aula gratuita de amamentação 👈\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#recemnascido ",
-      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/883482097_2276287206643634_4232086611807126201_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=_836VmPYQ2oQ7kNvwF3QK46&_nc_oc=Adr3m7XPGaB-8eidKc20daoM8cjMp08NkQLUPonrcwNRVa_bEi3i-Rb1rfgCGFI0Nv8&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=2DXAAFJWW0fGjLGUKG0rFQ&_nc_tpa=Q5bMBQJBEguTt1-b50UeSrWgsaO8US6C05JV7lMmiZyQGNNkcONdymm30OnVT9tRlRvyBZ8UwJm-c8ku&oh=00_AQVf-eby25jJBEd1YtfOAGHLoYyOI4A8B6_t3eOkW8kfiQ&oe=6B14B27D",
+      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/883482097_2276287206643634_4232086611807126201_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=_836VmPYQ2oQ7kNvwF3QK46&_nc_oc=Adr3m7XPGaB-8eidKc20daoM8cjMp08NkQLUPonrcwNRVa_bEi3i-Rb1rfgCGFI0Nv8&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=4YcaU-6PA2m5X3t7UDHPOg&_nc_tpa=Q5bMBQIVm5uAIC5_olr8q_muDbQCOXtpgaftOQoMZqvc7o-sTwS-obexkgFGMAKwRJGp5kUnU8kE9-Yx&oh=00_AQXru7c9eKynby-KXsJPcHDcvV8W5jvGTeb-95YbvKQEbg&oe=6B1603FD",
       "link": "https://www.facebook.com/reel/2276287089976979/",
       "publicado_em": "2026-11-01T17:03:52+0000",
       "curtidas": 0,
@@ -1371,7 +1437,7 @@
     {
       "id": "1753378231566500_1653943856520479",
       "titulo": "Comente ENXOVAL e receba gratuitamente o e-book Enxoval Descomplicado ❤\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#recemna",
-      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/883481757_1872003990643521_4117613637766933243_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=xTUgAeHEIhMQ7kNvwH4KG6O&_nc_oc=AdreDnGG8rOVlfKD9GCBpUuLbAlewt37Gun-2PBm0VS4RuoONxOt17fYRTIjlxlkIHY&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=2DXAAFJWW0fGjLGUKG0rFQ&_nc_tpa=Q5bMBQJwZ7xdzrYKvn_0n7m4pSosVqJZ1jVbH-xFodrMqyR5C2SgJt2J_k8k17X797WIC2RDzI96LpQW&oh=00_AQUMl7VmmpHFYz8F-o9v1-1s-BraYab3ej97K-SmUKUl9A&oe=6B14C7A4",
+      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/883481757_1872003990643521_4117613637766933243_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=xTUgAeHEIhMQ7kNvwH4KG6O&_nc_oc=AdreDnGG8rOVlfKD9GCBpUuLbAlewt37Gun-2PBm0VS4RuoONxOt17fYRTIjlxlkIHY&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=4YcaU-6PA2m5X3t7UDHPOg&_nc_tpa=Q5bMBQLMnDKNkCmWY02jD5uavY_DxzKgWuT1oAVjQriYLKWyMCA0RfFMTrCrr1Au6R9YhPxJa_Njcy8E&oh=00_AQWVW5VK_KvG8gwnFKf1E_-pZrNfjN8mmGzdn2N9vzKrUA&oe=6B161924",
       "link": "https://www.facebook.com/reel/1872003887310198/",
       "publicado_em": "2026-11-01T11:03:42+0000",
       "curtidas": 0,
@@ -1382,7 +1448,7 @@
     {
       "id": "1753378231566500_1650795836835281",
       "titulo": "Comente #AMA para receber o E-book Gratuito: Por que meu bebê parece não saciar no seio?\n\nCompartilha essa informação importante com uma mam",
-      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/877029668_4670629596516302_179645811561513297_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=wD7S00MIAiMQ7kNvwFuMBir&_nc_oc=AdqxuVSamWRqBFkGkfdbcbLggq0ByPOKnc-Dn0TYm0zXogEqjt2mb_Q9fO45Cl8eyKc&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=2DXAAFJWW0fGjLGUKG0rFQ&_nc_tpa=Q5bMBQKinE1oZbIOiE9rT3022ng65mhesi_6f6uoKgLdSo4o2mfWHRK-VIsm2Hr4895ybCFSkiJ3BIaq&oh=00_AQVxRr7_5iY9gpPQabQPDwxv6FfyMz9fGLzWyYTRFpyidA&oe=6B14C80A",
+      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/877029668_4670629596516302_179645811561513297_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=wD7S00MIAiMQ7kNvwFuMBir&_nc_oc=AdqxuVSamWRqBFkGkfdbcbLggq0ByPOKnc-Dn0TYm0zXogEqjt2mb_Q9fO45Cl8eyKc&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=4YcaU-6PA2m5X3t7UDHPOg&_nc_tpa=Q5bMBQLX4fr2TYllIvew5p7DV0p_cDqLT9p_HW_9ybLNV9oc-ZkB0PJwopqv_7fENb72zQLzMCRKeHgO&oh=00_AQXeAFnph-s2q30RqEKVxZQqu1cG6Oz4BeznEFd_gVTczg&oe=6B16198A",
       "link": "https://www.facebook.com/reel/4670629373182991/",
       "publicado_em": "2026-10-29T11:03:45+0000",
       "curtidas": 0,
@@ -1393,7 +1459,7 @@
     {
       "id": "1753378231566500_1649764903605041",
       "titulo": "QUER O LINK? Comente \"QUERO\" ❤️\n\nLixador de unhas elétrico para bebê\nKit de unhas para bebê\nLixa segura para recém-nascido\nCuidados com o be",
-      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/869426955_1427928588843573_7632846985339982351_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=ikZDjONrFLIQ7kNvwEwgDqC&_nc_oc=Adp-HGcuVqXaVn63b5rJr2HFNVF528b-cl4HeRJPfdupwu3XKdMTK9LKhdUCFm0X3BE&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=4xYwPEsbh4Mi0MrtJS5ZoA&_nc_tpa=Q5bMBQKhCbvKTt3aw3WBBK-jTA1o3GalX_kYGFj2r3jr_cq2o3jKw6uhTFlc4EDzURv0kRHBZcoPOwBv&oh=00_AQU1OubymgWyboZRczTq2eEg9g0HlwGEFbNGABZHEFT-ew&oe=6B14DBDE",
+      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/869426955_1427928588843573_7632846985339982351_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=ikZDjONrFLIQ7kNvwEwgDqC&_nc_oc=Adp-HGcuVqXaVn63b5rJr2HFNVF528b-cl4HeRJPfdupwu3XKdMTK9LKhdUCFm0X3BE&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=4YcaU-6PA2m5X3t7UDHPOg&_nc_tpa=Q5bMBQIQxCt7WjiK9-4E0aSsAXM_h_aLF6y2-ZHXCTBKTpU0EVIhR0ZuwsAHld5I4Gx9UHLSF0a84_qK&oh=00_AQWc3oAxWlHxAMDf1KIB8926O8yHtch8GYR_cn-4UiDM9Q&oe=6B162D5E",
       "link": "https://www.facebook.com/reel/1427928502176915/",
       "publicado_em": "2026-10-28T11:02:04+0000",
       "curtidas": 0,
@@ -1404,7 +1470,7 @@
     {
       "id": "1753378231566500_1647756493805882",
       "titulo": "Comente aqui SONO25 e receba gratuitamente o e-book: Meu bebê não dorme no berço ❤\n\nCompartilha essa informação importante com uma mamãe 😍❤",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/865792146_1741103516968230_6926293957878449313_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=YWc5GvMVY14Q7kNvwGVDBcO&_nc_oc=AdrFKwYyLO9u4VFhKkaUH6fHGKrtmyi_938CexBHPiGlj3de72xPzjcqs5wGErRHPMU&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=4xYwPEsbh4Mi0MrtJS5ZoA&_nc_tpa=Q5bMBQI1-O18t4XPbTc645W6FAeXdVB9QG6965EMRA3llvKQbaQSPOSs5mLMyBtqS4J-AeiMINvvL8pU&oh=00_AQXSIizVSNtmrtDoH0HFn-j96Zx8cvAqHwMjxF6whDo8mQ&oe=6B14D681",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/865792146_1741103516968230_6926293957878449313_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=YWc5GvMVY14Q7kNvwGVDBcO&_nc_oc=AdrFKwYyLO9u4VFhKkaUH6fHGKrtmyi_938CexBHPiGlj3de72xPzjcqs5wGErRHPMU&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=4YcaU-6PA2m5X3t7UDHPOg&_nc_tpa=Q5bMBQLG8OYhQwinLf9umrfXnCWh-GPPqV6LpqKl_4cMpfv9QmLVwjgBd0RR1Di5rrGppWiHZsBIU8l-&oh=00_AQU4H3LUEUm5_fh_SS3gghL3LZRMokM-xqY3wGihihcUjA&oe=6B162801",
       "link": "https://www.facebook.com/reel/1741103436968238/",
       "publicado_em": "2026-10-26T11:03:39+0000",
       "curtidas": 0,
@@ -1415,7 +1481,7 @@
     {
       "id": "1753378231566500_1645817203999811",
       "titulo": "QUER O LINK? Comente \"QUERO\" ❤️\n\n#publicidade\n#banhodobebê\n#rotinadobebê\n#maternidade\n#maedeprimeiraviagem\n#brinquedosdebebê\n#atividadespara",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/866499349_1080509278135994_9045149144846500545_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=Lh97HufQzKYQ7kNvwGlBWGs&_nc_oc=Adrk06chNgArRbdQzRgjosfVuZg5ylh3jqma1_jz0OZGe_qOyXItZ__0_-vZAYm_fuU&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=4xYwPEsbh4Mi0MrtJS5ZoA&_nc_tpa=Q5bMBQJ7u8oI3_6rJioqt7Ijf0TvMC3I9FajqVsZYT4plbA_xakMLaEETMs5EL_t18kWQCCTpEmyJ_11&oh=00_AQXgGo3Xd0dcMG4yx1L6jbr0tseVBHgWVW5bby_aDEQ7VA&oe=6B14AF38",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/866499349_1080509278135994_9045149144846500545_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=Lh97HufQzKYQ7kNvwGlBWGs&_nc_oc=Adrk06chNgArRbdQzRgjosfVuZg5ylh3jqma1_jz0OZGe_qOyXItZ__0_-vZAYm_fuU&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=4YcaU-6PA2m5X3t7UDHPOg&_nc_tpa=Q5bMBQIv80vio8hIENJhEFdJQO8tM4zgsF_uALJkJLn8NTdmPlPeMgz0WrJkjyprQsIUhViEB5tdAErL&oh=00_AQVZ-et67M_3a4P32drnEtkXjjAOGm6_5F7h_bY3pNSobQ&oe=6B1600B8",
       "link": "https://www.facebook.com/reel/1080509181469337/",
       "publicado_em": "2026-10-24T11:02:46+0000",
       "curtidas": 0,
@@ -1426,7 +1492,7 @@
     {
       "id": "1753378231566500_1644862474095284",
       "titulo": "👉 Comente AULA para ter acesso à aula gratuita sobre autonomia de sono 👈\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#sono",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/860551990_1749430099469223_4195438579793106511_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=gQ0vMdtQYOIQ7kNvwG9vluX&_nc_oc=Adq4goWYR-72DSe5Gt-hbptQ10PU0JhcR1dSelWheYAiwb38nlkBjf_jZyi_M5gJob0&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=4xYwPEsbh4Mi0MrtJS5ZoA&_nc_tpa=Q5bMBQLU3aQ92Tpy08K3wGCG4cKQTH3WoQcLSaLYWYPRFYTjtheYtNhOPuq6j3dYy_j08ML3QGaYDiQw&oh=00_AQU0RcuzKpi4j3Nj3qP2MN5MYr8vFQxkLN0jcPax20MHpw&oe=6B14B5CD",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/860551990_1749430099469223_4195438579793106511_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=gQ0vMdtQYOIQ7kNvwG9vluX&_nc_oc=Adq4goWYR-72DSe5Gt-hbptQ10PU0JhcR1dSelWheYAiwb38nlkBjf_jZyi_M5gJob0&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=4YcaU-6PA2m5X3t7UDHPOg&_nc_tpa=Q5bMBQKSgK6KxtaQM9jzO8bBRod8g-0x_pe9x3EI6jZWiF-e3yQ9Jrcn1hmMEwtgAvcN8U3G2MGdKPHd&oh=00_AQV8BuBvMSHViCnmoodVyQ5Fr54kso6H3mvnFT7zPILrlw&oe=6B16074D",
       "link": "https://www.facebook.com/reel/1749429969469236/",
       "publicado_em": "2026-10-23T11:03:28+0000",
       "curtidas": 0,
@@ -1437,7 +1503,7 @@
     {
       "id": "1753378231566500_1643916164189915",
       "titulo": "Comente #AMA para receber o E-book Gratuito: Por que meu bebê parece não saciar no seio?\n\nCompartilha essa informação importante com uma mam",
-      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/863569451_3683542455137841_4615578163991807472_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=8yt2exxjPPEQ7kNvwFagUgj&_nc_oc=Adq6c_qYFCm7CYgHrKfXLCo0yp4aPzozCBV6zBd8tTv4P-s0-s2hRGiwvm3i5eBeX-s&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=4xYwPEsbh4Mi0MrtJS5ZoA&_nc_tpa=Q5bMBQKGkgu9lBMmhzL5QTENw2C3rrJQPRnbZcXicvGC6QLqh7i6dhO2uFBB2iUz7P_STCIvQL0LJHtt&oh=00_AQWoFXTAAJdX886LE5WVFulGQjzHmvkcbSLPWWlf6Z2Mag&oe=6B14A8DB",
+      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/863569451_3683542455137841_4615578163991807472_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=8yt2exxjPPEQ7kNvwFagUgj&_nc_oc=Adq6c_qYFCm7CYgHrKfXLCo0yp4aPzozCBV6zBd8tTv4P-s0-s2hRGiwvm3i5eBeX-s&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=lExwvgNtYd9HooMin-Bnyw&_nc_tpa=Q5bMBQKDqLzPtorukohf6burzo2bKjOQSlG4EdmsHjYRu8pcbpQSeAexV4zTebUw0Ps0-tghb9uXcHIa&oh=00_AQX22DWef1KKBWY3cCrphkG6wgEV3-ycMmm03J5yR_nkSg&oe=6B15FA5B",
       "link": "https://www.facebook.com/reel/3683542265137860/",
       "publicado_em": "2026-10-22T11:02:37+0000",
       "curtidas": 0,
@@ -1448,7 +1514,7 @@
     {
       "id": "1753378231566500_1643301477584717",
       "titulo": "QUER O LINK? Comente \"QUERO\" ❤️\n\nAlmofada de ervas anti cólica para bebês\nAlívio para cólicas infantis\nAlmofada terapêutica para bebês\nAlmof",
-      "thumb": "https://scontent-gru3-1.xx.fbcdn.net/v/t15.5256-10/858568723_1538139451665611_2731424984892627061_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=jaqoObr-kiMQ7kNvwHTd1J_&_nc_oc=AdrGTrlJZ64LBx9O9125_OAQzD6QpDwyw8LaaaJUoWBk31Qua45BKyG0ZzxT_CrhG5Q&_nc_zt=23&_nc_ht=scontent-gru3-1.xx&edm=AKIiGfEEAAAA&_nc_gid=4xYwPEsbh4Mi0MrtJS5ZoA&_nc_tpa=Q5bMBQLcIXynIJ2lOti-OXsopuQnD8wFCdK2n4EkBgMwliJ9XtveP2GHdT-z9nmzvCa2IAajqfYN3MDo&oh=00_AQW8cIU-EGhCmLeXAdQzvn_npMj1oA05D-B6q2k38l-TVg&oe=6B14B6E6",
+      "thumb": "https://scontent-gru3-1.xx.fbcdn.net/v/t15.5256-10/858568723_1538139451665611_2731424984892627061_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=jaqoObr-kiMQ7kNvwHTd1J_&_nc_oc=AdrGTrlJZ64LBx9O9125_OAQzD6QpDwyw8LaaaJUoWBk31Qua45BKyG0ZzxT_CrhG5Q&_nc_zt=23&_nc_ht=scontent-gru3-1.xx&edm=AKIiGfEEAAAA&_nc_gid=lExwvgNtYd9HooMin-Bnyw&_nc_tpa=Q5bMBQK-pCpqK_JLUdOfn8qnOuJAw0K4c_YAN6LwGLt897eBpA3CSaUv0WJmYOCtWu2pYej8lDXwSoFR&oh=00_AQW_wiUSDoLfu2zyu7Cf6lGf823-IIebhbbGARZZXWxtug&oe=6B160866",
       "link": "https://www.facebook.com/reel/1538139341665622/",
       "publicado_em": "2026-10-21T18:12:35+0000",
       "curtidas": 0,
@@ -1459,7 +1525,7 @@
     {
       "id": "1753378231566500_1642003297714535",
       "titulo": "Comente: CONSULTA para receber mais informações 🥰\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#recemnascido #newborn #gesta",
-      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/858213901_1682116513508906_7992773280386915234_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=5FV3wmJWpCoQ7kNvwHnAICn&_nc_oc=Adqxe0r6GkFFCVzNfSqNw0tDy7Dp_DaKoyBaEnHsmzbbYa4VXFzHXwD6-ROmXdR2n_w&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=4xYwPEsbh4Mi0MrtJS5ZoA&_nc_tpa=Q5bMBQJhCZPCMZLYAb9qb_smhG7Kh1oAtAo0U-aA7gJNRW8k2yh-py-oa0R9r9DsmHeAl6kDf7jne4yO&oh=00_AQWAdV2IhYacjGewt6_mdnWvSTu4nZQvvfc3ZlRsO7Bglg&oe=6B14C5CA",
+      "thumb": "https://scontent-gru1-2.xx.fbcdn.net/v/t15.5256-10/858213901_1682116513508906_7992773280386915234_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=6u_CeNBbSNsQ7kNvwFhL0me&_nc_oc=Ado2-qr7RW576C0fjSxS3VWXzAttZq0vjfUTm1YMlG9uhw0Z49J6hPG7q-tCxMIxtRQ&_nc_zt=23&_nc_ht=scontent-gru1-2.xx&edm=AKIiGfEEAAAA&_nc_gid=lExwvgNtYd9HooMin-Bnyw&_nc_tpa=Q5bMBQJgQZ3oA4YwPjI8zpBHTl7H5wFBJumb2GGkxUFrYoXnnLUKY_PahFZpkaMSzKZVorXcL-UTmtGT&oh=00_AQVSsUlKCIW_1XDcyQTV8u-a4WMtTDWT4BFG-rumyYSZvA&oe=6B16174A",
       "link": "https://www.facebook.com/reel/1682116363508921/",
       "publicado_em": "2026-10-20T11:02:31+0000",
       "curtidas": 0,
@@ -1470,7 +1536,7 @@
     {
       "id": "1753378231566500_1641035591144639",
       "titulo": "Comente aqui SONO25 e receba gratuitamente o e-book: Meu bebê não dorme no berço ❤\n\nCompartilha essa informação importante com uma mamãe 😍❤",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/856144677_1458488906155597_956833705786569648_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=vhCBEQIoDdYQ7kNvwH9jjdX&_nc_oc=AdqwwuTKF0vHda2gPOzafXL2ea_6aIBsUUTMt-HMtv_ClJj9jw_4RUL0laTvYO9YpOk&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=4xYwPEsbh4Mi0MrtJS5ZoA&_nc_tpa=Q5bMBQJBexswxrOCwegG3Peo45lKuLf3eqR0TaLc9cUaB6k0oe_jXNo0ZfkOlp-S9NyUQh5oqZRnc7dh&oh=00_AQVrsIGAF2q8zSLIITlNrrhxSRQCCz4I_ANeGTAa4lS9tA&oe=6B14D883",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/856144677_1458488906155597_956833705786569648_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=02UNgt3UH58Q7kNvwG2WgGf&_nc_oc=AdrmVCWUggJLM3x_GI9TpYFPbO1wdFh_C_RL1kLjNC2s_6azLVrT-DvdJKkWyILerxw&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=lExwvgNtYd9HooMin-Bnyw&_nc_tpa=Q5bMBQIGEVzdsJY4WY6st7jOwFq2UAtSeKSC1Xe49trwPIldAAHcBj_gCpjhuz6tnQW1g8B8BowDyGyS&oh=00_AQVWHkwYInWtKdd5ix5cGrExEwxW-Bwu6yirAscXlQ90Zw&oe=6B162A03",
       "link": "https://www.facebook.com/reel/1458488799488941/",
       "publicado_em": "2026-10-19T11:03:18+0000",
       "curtidas": 0,
@@ -1481,7 +1547,7 @@
     {
       "id": "1753378231566500_1638164274765104",
       "titulo": "👉 Comente AULA para ter acesso à aula gratuita sobre autonomia de sono 👈\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#sono",
-      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/850839008_1440356547441165_3198944413249558670_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=QCR1qu2VfXoQ7kNvwHUrOKp&_nc_oc=AdqVo7fZj8mk_TZFOQFaZpFat3oIYBP_bSFfNQeo3M87h0zVmdzIv3akUAlwVV0d2Vw&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=4xYwPEsbh4Mi0MrtJS5ZoA&_nc_tpa=Q5bMBQL6Pfs_SnFxwv_vV-noOIKx0UUevXTTmMFeTkJQ48gc708m33Og41xs4sfugD8_W_lhPnc7RDM6&oh=00_AQW4QkBiMZJbgcv4VHCifiOw5Rrm4JXLp33C4Ly8_tu-ew&oe=6B14D486",
+      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/850839008_1440356547441165_3198944413249558670_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=VmglZfC4R4wQ7kNvwG3aKdH&_nc_oc=AdrMjCSlPcmCDIP1SiTtJz8kG8ZWYzbUpiDv6U-SjoM3LR7VWQNrTs1Porl-DV3BIAw&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=lExwvgNtYd9HooMin-Bnyw&_nc_tpa=Q5bMBQLKqjxVtU986ohn46eAAeqhoObef4rfwPFXIPa9hlYBtAXCGM3wmk0AV6elUSfRp--u_HiJBkV6&oh=00_AQX0dYBwDK_mqtXZ7GdeU5fpK2C89dVZvGiO3JWEh7QAEQ&oe=6B162606",
       "link": "https://www.facebook.com/reel/1440356460774507/",
       "publicado_em": "2026-10-16T11:04:16+0000",
       "curtidas": 0,
@@ -1492,7 +1558,7 @@
     {
       "id": "1753378231566500_1637203301527868",
       "titulo": "Comente #AMA para receber o E-book Gratuito: Por que meu bebê parece não saciar no seio?\n\nCompartilha essa informação importante com uma mam",
-      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/849273056_4300646326900634_6437633398452697030_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=m8YSIyhCk_YQ7kNvwHONZx9&_nc_oc=AdpHO5gZ_GkH3VDjPlwTHedafkAnIOrpanZWYL3xP65iAcsl8xupKXuT-XqO_LpXqiM&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=4xYwPEsbh4Mi0MrtJS5ZoA&_nc_tpa=Q5bMBQKYyvVFhXrkaBkGmvXOIIvDCqbroKHnJNCI-V2LWpSaoaF88Qur3vcycPF173HS4REIXnpfYnZz&oh=00_AQUP976_sJiA5igZQl4A5N0uS37QFIyo8xe-W6XPuBcSLw&oe=6B14B49E",
+      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/849273056_4300646326900634_6437633398452697030_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=n4gF1o_Q2m0Q7kNvwHfHY_O&_nc_oc=Adrg0UTd5kUkhYkUxTVRfmj2hvw6dIXB9HHhDJh17KE0kVthCMXs5eNbtYScT6EuTBU&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=lExwvgNtYd9HooMin-Bnyw&_nc_tpa=Q5bMBQI6CZesBf_zhImOqfO4kHBXLrztVtmRB3WToAyRKK9tRnJrjgjVVn69gzKO45juBEX7RndjRWay&oh=00_AQX5tBAoMBzsMYj7VpL0oCa-dIH2pssYf9RI4sLYqLIWRQ&oe=6B16061E",
       "link": "https://www.facebook.com/reel/4300646133567320/",
       "publicado_em": "2026-10-15T11:02:34+0000",
       "curtidas": 0,
@@ -1503,7 +1569,7 @@
     {
       "id": "1753378231566500_1635236845057847",
       "titulo": "Comente: CONSULTA para receber mais informações 🥰\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#sonodobebe #rotinadobebe #re",
-      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/846569609_1116568047559905_7333703187454803000_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=nvGFFUAXW-AQ7kNvwHNLsf9&_nc_oc=AdqkyxX7HTBv9Q4Vbeos-FNSwtsVyboYa06IqdVKiVAEVXHaE08xx-37GONWUVLSP30&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=STN_2GK4iwtVmVwxoOCF6Q&_nc_tpa=Q5bMBQImDi0R-qd8TbTP7VyyRmIGPIWPaX666AuMDbqvVsN-JF7wxupq_t6gaec-xjiYdfY9FzqcS8bQ&oh=00_AQWLfzBl0TlVn7QNdO8sWoadDbh5cmDmloEc-kWjIZqwuA&oe=6B14BDCC",
+      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/846569609_1116568047559905_7333703187454803000_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=nvGFFUAXW-AQ7kNvwHNLsf9&_nc_oc=AdqkyxX7HTBv9Q4Vbeos-FNSwtsVyboYa06IqdVKiVAEVXHaE08xx-37GONWUVLSP30&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=lExwvgNtYd9HooMin-Bnyw&_nc_tpa=Q5bMBQKEKtE3ftY8T_5X_4ClZzGin50oo7585oZs3D1cKN5LdxirjoGxnvLStQpq6Gn5CqJO5Dk3xSw7&oh=00_AQVSQwIykKTxEFvvuNjiDnORfSW1qNzHbXD-BodD8R0Dng&oe=6B160F4C",
       "link": "https://www.facebook.com/reel/1116567914226585/",
       "publicado_em": "2026-10-13T11:03:19+0000",
       "curtidas": 0,
@@ -1514,7 +1580,7 @@
     {
       "id": "1753378231566500_1634235788491286",
       "titulo": "Comente aqui SONO25 e receba gratuitamente o e-book: Meu bebê não dorme no berço ❤\n\nCompartilha essa informação importante com uma mamãe 😍❤",
-      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/843191806_1444700264511356_3213439518517112160_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=ym5q3gD3SbAQ7kNvwGZ5Axo&_nc_oc=AdrNUJC6f9im1ECHETG2_QgpPjJ1HlUdC6K7b-7UmMl1yUaRL6qUpXqcPjQXXNkjHIA&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=STN_2GK4iwtVmVwxoOCF6Q&_nc_tpa=Q5bMBQI8Mcy5GKiJV7jugZM4cVIPOy8bUqRKv0mPbApLNaqA1z55W2lMDOgWQEllP0kdVj8XOR7R1F6s&oh=00_AQW4nDIzC7CnNjv0xPowD2Z5Ue1I0yGpxeANV-J4UZ3qjw&oe=6B14BAD8",
+      "thumb": "https://scontent-gru2-2.xx.fbcdn.net/v/t15.5256-10/843191806_1444700264511356_3213439518517112160_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=ym5q3gD3SbAQ7kNvwGZ5Axo&_nc_oc=AdrNUJC6f9im1ECHETG2_QgpPjJ1HlUdC6K7b-7UmMl1yUaRL6qUpXqcPjQXXNkjHIA&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&edm=AKIiGfEEAAAA&_nc_gid=LQE4N7zWLd0601ETrfjEqQ&_nc_tpa=Q5bMBQKryI2qEgOF5MGcOhy2fSvPiyIa6vij1LMvfYgVrPAF7EoK1Xix_hePptdXf0yZBZgWCvvwCbRX&oh=00_AQW1cRrL9zUsQXsFka47-fUNIqjOsYoaCQiKguVimwRMsg&oe=6B160C58",
       "link": "https://www.facebook.com/reel/1444700154511367/",
       "publicado_em": "2026-10-12T11:04:09+0000",
       "curtidas": 0,
@@ -1525,7 +1591,7 @@
     {
       "id": "1753378231566500_1632285645352967",
       "titulo": "QUER O LINK? Comente \"QUERO\" ❤️\n\nCartinhas de alto contraste\nBrinquedos para bebê\nBrinquedo recem nascido\nBrinquedo sensorial\nEstimula visão",
-      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/843980971_1431500619115140_1632832511435781667_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=FIhww82eydYQ7kNvwGCJ9Zx&_nc_oc=Ado029mSS0csUWWbuEEo6PiyhGOcWWo102Rs0Ut9u5SDLAMgpbHG1sJJq6HaUq8N1yQ&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=STN_2GK4iwtVmVwxoOCF6Q&_nc_tpa=Q5bMBQL0_I96S6jvpVXSbzBVwysqCBdMU_6MwdnY7CGV3UVrcz1bjWQBPIKdsMCAP9dhmnWxI-zfPmLn&oh=00_AQUsSoZtqG8keFguxbb7-MBh0VDeMXy_L_EEKp3eLUWIMA&oe=6B14AA11",
+      "thumb": "https://scontent-gru2-1.xx.fbcdn.net/v/t15.5256-10/843980971_1431500619115140_1632832511435781667_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=SZLRvTuXKskQ7kNvwHelQhf&_nc_oc=AdqhLeX-WEYI9v6-48OaRqMwXqM8j-FTvyoYAJFA2VUho3vhDd6nlvSq5yfNwfK2UW4&_nc_zt=23&_nc_ht=scontent-gru2-1.xx&edm=AKIiGfEEAAAA&_nc_gid=LQE4N7zWLd0601ETrfjEqQ&_nc_tpa=Q5bMBQJWhcuqSIY8tUJQOj7-MU0otqeaqJKcwSPZx3eekbECQvqxNujAP0iRFGKzFFJF_VuOMoxdqSTw&oh=00_AQXEXX3lR9vV1uwBkMU6LwPhcAnz8HL-2IzmMrlg9RZiBA&oe=6B15FB91",
       "link": "https://www.facebook.com/reel/1431500529115149/",
       "publicado_em": "2026-10-10T11:03:11+0000",
       "curtidas": 0,
@@ -1536,7 +1602,7 @@
     {
       "id": "1753378231566500_1631350688779796",
       "titulo": "👉 Comente AULA para ter acesso à aula gratuita sobre autonomia de sono 👈\n\nCompartilha essa informação importante com uma mamãe 😍❤️\n\n#sono",
-      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/840664407_3497825060397368_907567771824185033_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=-7IP_4tLUloQ7kNvwFpm2N2&_nc_oc=Adp6yw-A7nbu4U_Atg7jWigCnoeLe4qv_d0KsjasOlLE7Cyr_1r9KM1ri6kJc3T64sQ&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=STN_2GK4iwtVmVwxoOCF6Q&_nc_tpa=Q5bMBQJipDcnzLqGxFy7yw2I0_nOyaWIUWFyseT49TDTQvbwr3xzYrfiA4BMQyZ3JloN--Hb-wToiQrf&oh=00_AQW7IXPGYbdnwLbScYnOFYRLU9oHvt_CvZk-9_vHY-J3wA&oe=6B14A7BA",
+      "thumb": "https://scontent-gru1-1.xx.fbcdn.net/v/t15.5256-10/840664407_3497825060397368_907567771824185033_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d2b52d&_nc_ohc=-7IP_4tLUloQ7kNvwFpm2N2&_nc_oc=Adp6yw-A7nbu4U_Atg7jWigCnoeLe4qv_d0KsjasOlLE7Cyr_1r9KM1ri6kJc3T64sQ&_nc_zt=23&_nc_ht=scontent-gru1-1.xx&edm=AKIiGfEEAAAA&_nc_gid=LQE4N7zWLd0601ETrfjEqQ&_nc_tpa=Q5bMBQJheFRv46u_C3PqpDVuNFkvg4756Dvwp3nJ3vJFL_pxxEboxNL59CwvzvzNY59lrUnbQn0sm-d7&oh=00_AQXH9AYuO1MTrF_fKi4pKStgk-ncgsGg5KlMcGX8rgA0NQ&oe=6B15F93A",
       "link": "https://www.facebook.com/reel/3497824840397390/",
       "publicado_em": "2026-10-09T11:03:21+0000",
       "curtidas": 0,
