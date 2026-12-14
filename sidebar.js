@@ -35,8 +35,6 @@
     {cat:'Conteúdo'},
     {item:'Carrosséis', href:'carrosseis.html', ic:'✨', badge:'aguardando,ajustado', also:['base-carrosseis.html','carrossel.html']},
     // 16/Nov (Bruno): stories diários da Day, mesma aprovação dos carrosséis. Tabela conteudo.stories_aprovacao, ações stories_* na mesma API (maternidade/build_api.js)
-    // 14/Dez (Bruno): agenda do Manual por dia e horário, gerada por motor-conteudo/gerar_planejamento.cjs
-    {item:'Planejamento', href:'planejamento.html', ic:'🗓️'},
     {item:'Stories', href:'stories.html', ic:'📲', badge:'aguardando,ajustado', api:'stories_listar', also:['story.html']},
     {cat:'Admin'},
     {item:'Admin', href:'admin.html', ic:'⚙'}
