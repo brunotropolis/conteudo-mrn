@@ -1,443 +1,431 @@
 {
-  "gerado_em": "2026-12-29T16:00:11.051Z",
+  "gerado_em": "2026-12-30T16:00:09.162Z",
   "conta": {
     "username": "manualdorecemnascido",
     "display_name": "Dayane Dos Anjos",
-    "seguidores": 657771,
+    "seguidores": 657723,
     "seguindo": 67,
-    "curtidas_totais": 11939337,
+    "curtidas_totais": 11939693,
     "videos_total": 868,
     "verificado": false,
-    "link": "https://vm.tiktok.com/ZStr6wqbp/"
+    "link": "https://vm.tiktok.com/YSJYBQXobj/"
   },
   "periodo_semanas": 8,
   "resumo": {
-    "n_videos": 67,
-    "views_total": 1652440,
-    "likes_total": 54563,
-    "comments_total": 559,
-    "shares_total": 6966,
-    "eng_total": 62088,
-    "eng_medio": 927
+    "n_videos": 65,
+    "views_total": 1654330,
+    "likes_total": 54570,
+    "comments_total": 555,
+    "shares_total": 6977,
+    "eng_total": 62102,
+    "eng_medio": 955
   },
   "por_dia": [
     {
       "data": "2026-12-14",
       "posts": 1,
-      "views": 5366,
-      "engajamento": 178
+      "views": 5502,
+      "engajamento": 187
     },
     {
       "data": "2026-12-13",
       "posts": 1,
-      "views": 4869,
-      "engajamento": 155
+      "views": 5053,
+      "engajamento": 159
     },
     {
       "data": "2026-12-12",
       "posts": 1,
-      "views": 1197,
-      "engajamento": 71
+      "views": 1217,
+      "engajamento": 73
     },
     {
       "data": "2026-12-09",
       "posts": 1,
-      "views": 1649,
-      "engajamento": 63
+      "views": 1684,
+      "engajamento": 67
     },
     {
       "data": "2026-12-06",
       "posts": 2,
-      "views": 3993,
+      "views": 4016,
       "engajamento": 138
     },
     {
       "data": "2026-12-05",
       "posts": 2,
-      "views": 60873,
-      "engajamento": 2025
+      "views": 61213,
+      "engajamento": 2038
     },
     {
       "data": "2026-12-04",
       "posts": 2,
-      "views": 9452,
-      "engajamento": 258
+      "views": 9519,
+      "engajamento": 260
     },
     {
       "data": "2026-12-03",
       "posts": 2,
-      "views": 7720,
-      "engajamento": 391
+      "views": 7792,
+      "engajamento": 397
     },
     {
       "data": "2026-12-02",
       "posts": 2,
-      "views": 6913,
-      "engajamento": 305
+      "views": 6961,
+      "engajamento": 307
     },
     {
       "data": "2026-12-01",
       "posts": 2,
-      "views": 3663,
+      "views": 3682,
       "engajamento": 165
     },
     {
       "data": "2026-11-30",
       "posts": 2,
-      "views": 29038,
-      "engajamento": 1180
+      "views": 29414,
+      "engajamento": 1189
     },
     {
       "data": "2026-11-29",
       "posts": 2,
-      "views": 3479,
-      "engajamento": 174
+      "views": 3490,
+      "engajamento": 175
     },
     {
       "data": "2026-11-28",
       "posts": 2,
-      "views": 2496,
-      "engajamento": 133
+      "views": 2511,
+      "engajamento": 134
     },
     {
       "data": "2026-11-27",
       "posts": 2,
-      "views": 1739,
+      "views": 1748,
       "engajamento": 111
     },
     {
       "data": "2026-11-26",
       "posts": 2,
-      "views": 3520,
-      "engajamento": 163
+      "views": 3534,
+      "engajamento": 164
     },
     {
       "data": "2026-11-25",
       "posts": 2,
-      "views": 67122,
-      "engajamento": 871
+      "views": 68018,
+      "engajamento": 883
     },
     {
       "data": "2026-11-24",
       "posts": 2,
-      "views": 16969,
-      "engajamento": 746
+      "views": 17335,
+      "engajamento": 761
     },
     {
       "data": "2026-11-23",
       "posts": 2,
-      "views": 36939,
-      "engajamento": 1432
+      "views": 37775,
+      "engajamento": 1459
     },
     {
       "data": "2026-11-22",
       "posts": 2,
-      "views": 5067,
+      "views": 5079,
       "engajamento": 338
     },
     {
       "data": "2026-11-21",
       "posts": 2,
-      "views": 98688,
-      "engajamento": 3287
+      "views": 99924,
+      "engajamento": 3310
     },
     {
       "data": "2026-11-20",
       "posts": 2,
-      "views": 3186,
+      "views": 3190,
       "engajamento": 213
     },
     {
       "data": "2026-11-19",
       "posts": 2,
-      "views": 8651,
+      "views": 8687,
       "engajamento": 294
     },
     {
       "data": "2026-11-18",
       "posts": 1,
-      "views": 1360,
+      "views": 1364,
       "engajamento": 62
     },
     {
       "data": "2026-11-17",
       "posts": 2,
-      "views": 6584,
+      "views": 6590,
       "engajamento": 175
     },
     {
       "data": "2026-11-16",
       "posts": 2,
-      "views": 54583,
-      "engajamento": 1711
+      "views": 54769,
+      "engajamento": 1714
     },
     {
       "data": "2026-11-15",
       "posts": 2,
-      "views": 20200,
-      "engajamento": 723
+      "views": 20230,
+      "engajamento": 724
     },
     {
       "data": "2026-11-14",
       "posts": 2,
-      "views": 495608,
-      "engajamento": 23364
+      "views": 495829,
+      "engajamento": 23370
     },
     {
       "data": "2026-11-13",
       "posts": 2,
-      "views": 8699,
+      "views": 8709,
       "engajamento": 262
     },
     {
       "data": "2026-11-12",
       "posts": 2,
-      "views": 5072,
+      "views": 5088,
       "engajamento": 69
     },
     {
       "data": "2026-11-11",
       "posts": 2,
-      "views": 4748,
+      "views": 4758,
       "engajamento": 129
     },
     {
       "data": "2026-11-10",
       "posts": 2,
-      "views": 276861,
-      "engajamento": 8641
+      "views": 276871,
+      "engajamento": 8640
     },
     {
       "data": "2026-11-09",
       "posts": 2,
-      "views": 6874,
+      "views": 6878,
       "engajamento": 248
     },
     {
       "data": "2026-11-08",
       "posts": 2,
-      "views": 26886,
-      "engajamento": 1250
+      "views": 27053,
+      "engajamento": 1259
     },
     {
       "data": "2026-11-07",
       "posts": 1,
-      "views": 1644,
+      "views": 1645,
       "engajamento": 36
     },
     {
       "data": "2026-11-06",
       "posts": 2,
-      "views": 2982,
+      "views": 2984,
       "engajamento": 142
     },
     {
       "data": "2026-11-05",
       "posts": 1,
-      "views": 353828,
-      "engajamento": 12442
-    },
-    {
-      "data": "2026-11-04",
-      "posts": 1,
-      "views": 2805,
-      "engajamento": 94
-    },
-    {
-      "data": "2026-11-03",
-      "posts": 1,
-      "views": 1117,
-      "engajamento": 49
+      "views": 354218,
+      "engajamento": 12450
     }
   ],
   "videos": [
     {
       "id": "7708074533537975573",
       "titulo": "importante com uma mamãe 😍❤️ 👉 Link na bio #sonodobebe #rotinadobebe #recemnascido #maedeprimeiraviagem #maternidade #newborn #berço #auto",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEePxefAGAJIAMAKYmGOwrQD4IABOKWTlLcJHe~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_fe796833&x-expires=1798646400&x-signature=ljDPaF9tyDBxM76IWZiM6%2FPSQ08%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEePxefAGAJIAMAKYmGOwrQD4IABOKWTlLcJHe~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_91aa61dc&x-expires=1798732800&x-signature=S7neApN0JenZ4QdJ5UDMB6Pf%2Fdo%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7708074533537975573?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-14T17:06:00.000Z",
-      "views": 467012,
+      "views": 467196,
       "curtidas": 21216,
-      "comentarios": 289,
+      "comentarios": 288,
       "compartilhamentos": 934,
-      "engajamento": 22439
+      "engajamento": 22438
     },
     {
       "id": "7704734644519832853",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #recemnascido #newborn #gestacao #maedeprimeiraviagem #amamentação ",
-      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0AXtl4mBIDncs2sAwiAO9KfHBvq1AAEizwlBd~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_99bda0c3&x-expires=1798646400&x-signature=F3wv6%2FW%2BN%2BEnjnF0ehwPetsXkSo%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&sc=cover&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0AXtl4mBIDncs2sAwiAO9KfHBvq1AAEizwlBd~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_70cf6047&x-expires=1798732800&x-signature=EHxFYMRj%2BDZnyl9uYnXocRMDkgE%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7704734644519832853?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-05T17:05:32.000Z",
-      "views": 353828,
-      "curtidas": 9408,
+      "views": 354218,
+      "curtidas": 9415,
       "comentarios": 53,
-      "compartilhamentos": 2981,
-      "engajamento": 12442
+      "compartilhamentos": 2982,
+      "engajamento": 12450
     },
     {
       "id": "7706497326914735380",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #recemnascido #newborn #gestacao #maedeprimeiraviagem #amamentação ",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQaUI2FZAJcmjN6lBADAQm8zVLqgeCHCAvEvfS~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_72424ff3&x-expires=1798646400&x-signature=XzVubNnt0tP9RPKQckyR3FFPp6s%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQaUI2FZAJcmjN6lBADAQm8zVLqgeCHCAvEvfS~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_e232feb2&x-expires=1798732800&x-signature=%2FO7%2FWGoP6B1vJFY%2BGX6mOR2KhQM%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&s=TIKTOK_FOR_DEVELOPER&sc=cover&biz_tag=tt_video",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7706497326914735380?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-10T11:05:37.000Z",
-      "views": 274231,
-      "curtidas": 7820,
+      "views": 274239,
+      "curtidas": 7819,
       "comentarios": 80,
       "compartilhamentos": 667,
-      "engajamento": 8567
+      "engajamento": 8566
     },
     {
       "id": "7710672152789355797",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #sonodobebe #rotinadobebe #recemnascido #maedeprimeiraviagem #mater",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0AQgE7AV6uIrAnfDAMAAcVfUsLDCCFoc9HBWW~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_a3e3d7e3&x-expires=1798646400&x-signature=qalpu%2F0jhAlMB4PNXAKUf7z64xc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0AQgE7AV6uIrAnfDAMAAcVfUsLDCCFoc9HBWW~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_c8f17e5e&x-expires=1798732800&x-signature=hMmiXwNDQyt5a%2FgKVXMlLXOOaRg%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7710672152789355797?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-21T17:06:05.000Z",
-      "views": 79259,
-      "curtidas": 2483,
+      "views": 80301,
+      "curtidas": 2496,
       "comentarios": 36,
-      "compartilhamentos": 292,
-      "engajamento": 2811
+      "compartilhamentos": 298,
+      "engajamento": 2830
     },
     {
       "id": "7712063773112110356",
       "titulo": "#publicidade #banhodobebê #rotinadobebê #maternidade #maedeprimeiraviagem #brinquedosdebebê #atividadesparabebes",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/owEAIcyfsFMEeiCVXwBr3AFBhA0DrAgBAYzdGC~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_2cec2151&x-expires=1798646400&x-signature=z9C80%2BC41HNRRJvQmXjsBO%2FpmjA%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/owEAIcyfsFMEeiCVXwBr3AFBhA0DrAgBAYzdGC~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_3fa63f0e&x-expires=1798732800&x-signature=z4vsfxmTrkn5RRXL5dA97%2FA9Psc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7712063773112110356?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-25T11:06:18.000Z",
-      "views": 66347,
-      "curtidas": 735,
+      "views": 67239,
+      "curtidas": 745,
       "comentarios": 10,
       "compartilhamentos": 78,
-      "engajamento": 823
+      "engajamento": 833
     },
     {
       "id": "7715867368320142644",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #sonodobebe #rotinadobebe #recemnascido #maedeprimeiraviagem #mater",
-      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oM1AOmUMYB8EiAiK3AgIP7FAAiBJw4fA9HQBig~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_bf225fee&x-expires=1798646400&x-signature=%2FYlIaSkdpe%2BBe76eotl6r14wd9w%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&s=TIKTOK_FOR_DEVELOPER&sc=cover&biz_tag=tt_video",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oM1AOmUMYB8EiAiK3AgIP7FAAiBJw4fA9HQBig~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_79d3d6e0&x-expires=1798732800&x-signature=6IG01fz%2BYDsGqomL2a%2BNfNDkE1w%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7715867368320142644?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-12-05T17:06:12.000Z",
-      "views": 60035,
-      "curtidas": 1589,
+      "views": 60363,
+      "curtidas": 1602,
       "comentarios": 7,
       "compartilhamentos": 410,
-      "engajamento": 2006
+      "engajamento": 2019
     },
     {
       "id": "7708723853085740308",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #sonodobebe #rotinadobebe #recemnascido #maedeprimeiraviagem #mater",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4hvHvAlEpiHA16AsAi4qZinBpAY1r7ADIaME~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_b68c7b43&x-expires=1798646400&x-signature=jRwhq2ifQxqPKALo8pERdanLhEg%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&sc=cover&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4hvHvAlEpiHA16AsAi4qZinBpAY1r7ADIaME~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_9fc3a9d0&x-expires=1798732800&x-signature=B4E1HQB0nbU4dmSCMeEgswK2vvQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&sc=cover&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7708723853085740308?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-16T11:05:43.000Z",
-      "views": 49449,
-      "curtidas": 955,
+      "views": 49623,
+      "curtidas": 958,
       "comentarios": 5,
       "compartilhamentos": 561,
-      "engajamento": 1521
+      "engajamento": 1524
     },
     {
       "id": "7711414183996312852",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #recemnascido #newborn #bebe #maternidade #maedeprimeiraviagem #ges",
-      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/ocfrV9VAC4DBLEwEFcFGBEAYBMASIgC8HyAceA~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_b9edbe75&x-expires=1798646400&x-signature=hd6uNA7r7HFNaWorYM9qfaR97Lw%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ocfrV9VAC4DBLEwEFcFGBEAYBMASIgC8HyAceA~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_6fc88d83&x-expires=1798732800&x-signature=ezbu9iPou%2Bgtda%2FPPS59hTlGnjI%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&s=TIKTOK_FOR_DEVELOPER&sc=cover&biz_tag=tt_video",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7711414183996312852?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-23T17:05:32.000Z",
-      "views": 34801,
-      "curtidas": 1079,
+      "views": 35635,
+      "curtidas": 1103,
       "comentarios": 0,
-      "compartilhamentos": 244,
-      "engajamento": 1323
+      "compartilhamentos": 247,
+      "engajamento": 1350
     },
     {
       "id": "7707981904565325077",
       "titulo": "Ninho redutor Sono do beb Ninho redutor para amarrar Berço do bebê Ninho confortável e seguro Ninho ajustável para recém nascido Redutor de ",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0elYgDAEgAfdAT1c5feg4ACEAgfunYPvQeaAs~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_16d13e9e&x-expires=1798646400&x-signature=ApmFXFGkpYzFq36wwcU3%2BNewvQ0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0elYgDAEgAfdAT1c5feg4ACEAgfunYPvQeaAs~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_caa9ed2e&x-expires=1798732800&x-signature=xssnQXw61m2KDfXIOvhhD0eH4T4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7707981904565325077?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-14T11:06:35.000Z",
-      "views": 28596,
-      "curtidas": 872,
+      "views": 28633,
+      "curtidas": 875,
       "comentarios": 11,
-      "compartilhamentos": 42,
-      "engajamento": 925
+      "compartilhamentos": 46,
+      "engajamento": 932
     },
     {
       "id": "7714011700889980161",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #recemnascido #newborn #bebe #maternidade #maedeprimeiraviagem #ges",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQDGbffvA4MarFACZh0CA0cOEDQBVIogVRAAR0~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_15e17abe&x-expires=1798646400&x-signature=rCuspUDXRvOLRNyYN47cRhi9vyI%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQDGbffvA4MarFACZh0CA0cOEDQBVIogVRAAR0~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_d652eedb&x-expires=1798732800&x-signature=MfGbrOnrN9og6jiFSEkxatJP8Pk%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7714011700889980161?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-30T17:05:13.000Z",
-      "views": 24247,
-      "curtidas": 878,
+      "views": 24595,
+      "curtidas": 886,
       "comentarios": 1,
       "compartilhamentos": 145,
-      "engajamento": 1024
+      "engajamento": 1032
     },
     {
       "id": "7705847826261019925",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #recemnascido #newborn #gestacao #maedeprimeiraviagem #amamentação ",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYExXVCq18wqrFez86DDvgACcdBfA1wAGIAvEK~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_a2ee6257&x-expires=1798646400&x-signature=ywTT%2FkxEsnsel%2Bbtg0UVuJI2WE8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYExXVCq18wqrFez86DDvgACcdBfA1wAGIAvEK~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_7ca25840&x-expires=1798732800&x-signature=W64CpkSYEIZukX5FZQdCnzYEyQ0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&s=TIKTOK_FOR_DEVELOPER&sc=cover&biz_tag=tt_video",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7705847826261019925?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-08T17:05:13.000Z",
-      "views": 22909,
-      "curtidas": 1052,
-      "comentarios": 4,
-      "compartilhamentos": 82,
-      "engajamento": 1138
+      "views": 23075,
+      "curtidas": 1059,
+      "comentarios": 5,
+      "compartilhamentos": 83,
+      "engajamento": 1147
     },
     {
       "id": "7710579347735743765",
       "titulo": "Almofada de ervas anti cólica para bebês Alívio para cólicas infantis Almofada terapêutica para bebês Almofada relaxante para bebês Alívio n",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0oTlAficAQAyeVACtgpIcFEp2AWArCiDlBXC8~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_614a1ff0&x-expires=1798646400&x-signature=NukiXhZTrYbKCAm0FseVOdhQzt8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0oTlAficAQAyeVACtgpIcFEp2AWArCiDlBXC8~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_8baee9f2&x-expires=1798732800&x-signature=9J%2FktF0bZSyQKyGLmDjIn92bKg8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7710579347735743765?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-21T11:05:57.000Z",
-      "views": 19429,
-      "curtidas": 429,
+      "views": 19623,
+      "curtidas": 431,
       "comentarios": 4,
-      "compartilhamentos": 43,
-      "engajamento": 476
+      "compartilhamentos": 45,
+      "engajamento": 480
     },
     {
       "id": "7711692653112429825",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #recemnascido #newborn #gestacao #maedeprimeiraviagem #amamentaço #",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMAObW52DIAseFt7AxFAcLVOaCf7rABEEigECB~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_da3f0720&x-expires=1798646400&x-signature=cpqL8u2ot%2FPvnkJyBt783Z%2Fd5L4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMAObW52DIAseFt7AxFAcLVOaCf7rABEEigECB~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_14797b4a&x-expires=1798732800&x-signature=Dql%2FkPL08GOo7UnJTRCI4SKsJf4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7711692653112429825?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-24T11:06:11.000Z",
-      "views": 15423,
-      "curtidas": 631,
+      "views": 15785,
+      "curtidas": 644,
       "comentarios": 4,
-      "compartilhamentos": 37,
-      "engajamento": 672
+      "compartilhamentos": 39,
+      "engajamento": 687
     },
     {
       "id": "7708445390542245121",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #recemnascido #newborn #gestacao #maedeprimeiraviagem #amamentação ",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8FVWAWV8AqGDXpAEuNeDr5E4m5fIcfAEquAED~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_5237e9c6&x-expires=1798646400&x-signature=qv5K2aH3ha8V3JYXGHwpRE2Gc7Q%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8FVWAWV8AqGDXpAEuNeDr5E4m5fIcfAEquAED~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_f9b780b4&x-expires=1798732800&x-signature=OVQWOS%2FEKZr4En090TVBjwhUrZU%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7708445390542245121?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-15T17:05:07.000Z",
-      "views": 13329,
-      "curtidas": 509,
+      "views": 13340,
+      "curtidas": 510,
       "comentarios": 2,
       "compartilhamentos": 53,
-      "engajamento": 564
+      "engajamento": 565
     },
     {
       "id": "7715496064593251604",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #recemnascido #newborn #bebe #maternidade #maedeprimeiraviagem #ges",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQAIg4RfIgJJwWSJ4liGeGeWPxALAAeAAEYsQJ~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_39d8113d&x-expires=1798646400&x-signature=MMVXnXAKz4rbHC338Q1OzExTUfw%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQAIg4RfIgJJwWSJ4liGeGeWPxALAAeAAEYsQJ~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_3b7f5de6&x-expires=1798732800&x-signature=u66EIO5Qns58dexiw7yDslF7yGE%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&s=TIKTOK_FOR_DEVELOPER&sc=cover&biz_tag=tt_video",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7715496064593251604?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-12-04T17:05:18.000Z",
-      "views": 7871,
-      "curtidas": 139,
+      "views": 7920,
+      "curtidas": 141,
       "comentarios": 2,
       "compartilhamentos": 27,
-      "engajamento": 168
+      "engajamento": 170
     },
     {
       "id": "7709837099402300692",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #recemnascido #newborn #gestacao #maedeprimeiraviagem #amamentação ",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIUeurAffAI6VcHSADrVkyEA1ED4FEAootAQZk~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_8bea6df0&x-expires=1798646400&x-signature=A66Ep01SjNEB1nB27GsrDLtvx98%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIUeurAffAI6VcHSADrVkyEA1ED4FEAootAQZk~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_f428e2f7&x-expires=1798732800&x-signature=CbqrF9pnC7ch%2BQ%2B47LTPKCmNS10%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7709837099402300692?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-19T11:05:39.000Z",
-      "views": 7653,
+      "views": 7688,
       "curtidas": 226,
       "comentarios": 7,
       "compartilhamentos": 14,
@@ -446,10 +434,10 @@
     {
       "id": "7708352665692032277",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️  Link na bio #recemnascido #newborn #bebe #maternidade #maedeprimeiraviagem #gesta",
-      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIE5ARW8fWPAwEyAQVQMJG8QgAeOAIufD4m3Vr~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_d4cd08db&x-expires=1798646400&x-signature=oG5zQFHow0nJr2egheGnCVAkFcM%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&sc=cover&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIE5ARW8fWPAwEyAQVQMJG8QgAeOAIufD4m3Vr~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_4a2c9692&x-expires=1798732800&x-signature=TQMHnRVcdFY9%2B%2Fxrn1moHeLDQt8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7708352665692032277?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-15T11:05:17.000Z",
-      "views": 6871,
+      "views": 6890,
       "curtidas": 156,
       "comentarios": 1,
       "compartilhamentos": 2,
@@ -458,46 +446,46 @@
     {
       "id": "7715125040383134997",
       "titulo": "importante com uma mamãe 😍❤️ 👉 Link na bio #recemnascido #newborn #gestacao #maedeprimeiraviagem #amamentação #pega #leitematerno #bebê #p",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIPRcgaiGgA5lYnAkGA1HZoADiAAxBIiIEVAD~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_b650fa2c&x-expires=1798646400&x-signature=BNCp4vKaseOboZ5meIvWpSSIrHU%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oIPRcgaiGgA5lYnAkGA1HZoADiAAxBIiIEVAD~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_88f269e6&x-expires=1798732800&x-signature=zlWkijJH9Tw%2BTCAqZv5l7lcn4SQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7715125040383134997?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-12-03T17:05:34.000Z",
-      "views": 6140,
-      "curtidas": 281,
+      "views": 6204,
+      "curtidas": 285,
       "comentarios": 1,
       "compartilhamentos": 23,
-      "engajamento": 305
+      "engajamento": 309
     },
     {
       "id": "7714753961244249365",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍 👉 Link na bio #recemnascido #newborn #bebe #maternidade #maedeprimeiraviagem #gesta",
-      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oECQ7DEgcaAFiEETAMVfyEfNA8DcBCAICAwrsQ~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_0be53a85&x-expires=1798646400&x-signature=NK0DPDinb2HnmenZHn8tWzscsWc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&sc=cover&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER",
+      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oECQ7DEgcaAFiEETAMVfyEfNA8DcBCAICAwrsQ~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_2751330c&x-expires=1798732800&x-signature=Rl8H3l1XRwiIEoBH0nG963zNTk0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7714753961244249365?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-12-02T17:05:35.000Z",
-      "views": 5932,
-      "curtidas": 230,
+      "views": 5971,
+      "curtidas": 231,
       "comentarios": 5,
-      "compartilhamentos": 28,
-      "engajamento": 263
+      "compartilhamentos": 29,
+      "engajamento": 265
     },
     {
       "id": "7719114375486835989",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #sonodobebe #rotinadobebe #recemnascido #maedeprimeiraviagem #mater",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oc7INEH4BDzH3c7fICFAgzQEVA5NAATfCACrA8~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_062ca7a3&x-expires=1798646400&x-signature=zzR7VSZDIfjmdHxTCEvONjgPndw%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oc7INEH4BDzH3c7fICFAgzQEVA5NAATfCACrA8~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_45c2e9a1&x-expires=1798732800&x-signature=Nmjb68rggVPZnUflakDnWVkjqqg%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7719114375486835989?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-12-14T11:06:16.000Z",
-      "views": 5366,
-      "curtidas": 144,
+      "views": 5502,
+      "curtidas": 151,
       "comentarios": 1,
-      "compartilhamentos": 33,
-      "engajamento": 178
+      "compartilhamentos": 35,
+      "engajamento": 187
     },
     {
       "id": "7708816636458929429",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤ 👉 Link na bio #recemnascido #newborn #bebe #maternidade #maedeprimeiraviagem #gest",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMDEGNhxEzkE4UeEe7HDfDurcRAFAAzAABPVID~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_9ad023ea&x-expires=1798646400&x-signature=RGsTg9OZc7Stgl%2Bgdd%2Fc95YukOw%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMDEGNhxEzkE4UeEe7HDfDurcRAFAAzAABPVID~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_31e028dd&x-expires=1798732800&x-signature=B1siGZYdLUJkrlj4FaBysUS4YL4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7708816636458929429?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-16T17:05:47.000Z",
-      "views": 5134,
+      "views": 5146,
       "curtidas": 139,
       "comentarios": 4,
       "compartilhamentos": 47,
@@ -506,34 +494,34 @@
     {
       "id": "7718743077199891732",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #recemnascido #newborn #bebe #maternidade #maedeprimeiraviagem #ges",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQAqAfAwDBArFAOCg8EeniIyHCcQPoPg3BVVsA~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_cd90b700&x-expires=1798646400&x-signature=nBeD7RpQQWjaEedYeyL0jBdd5zc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQAqAfAwDBArFAOCg8EeniIyHCcQPoPg3BVVsA~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_36e30cc9&x-expires=1798732800&x-signature=ZfjYr9hjskkaYc3XoILXt380KXs%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7718743077199891732?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-12-13T11:05:25.000Z",
-      "views": 4869,
-      "curtidas": 153,
-      "comentarios": 0,
+      "views": 5053,
+      "curtidas": 156,
+      "comentarios": 1,
       "compartilhamentos": 2,
-      "engajamento": 155
+      "engajamento": 159
     },
     {
       "id": "7713918922243771669",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #sonodobebe #rotinadobebe #recemnascido #maedeprimeiraviagem #mater",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMVECEZDAoAE7e5FfAWrDAAlEtNe5GI3qTNAD4~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_32e54f6f&x-expires=1798646400&x-signature=rSTocqzb2QQufsw54w1a3qj3HBA%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&sc=cover&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMVECEZDAoAE7e5FfAWrDAAlEtNe5GI3qTNAD4~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_cf01bdc7&x-expires=1798732800&x-signature=dASZMEajjm5QgZM0%2FYmYZKFsEYE%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7713918922243771669?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-30T11:05:12.000Z",
-      "views": 4791,
-      "curtidas": 145,
+      "views": 4819,
+      "curtidas": 146,
       "comentarios": 2,
       "compartilhamentos": 9,
-      "engajamento": 156
+      "engajamento": 157
     },
     {
       "id": "7709094903870950676",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #sonodobebe #rotinadobebe #recemnascido #maedeprimeiraviagem #mater",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMhEfDFfpEDal1AAQSAAfgEaV8IUrLoD4ACDNE~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_06fe61ed&x-expires=1798646400&x-signature=8bbLOSrltP8odVY9nnY4W2AmiWk%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMhEfDFfpEDal1AAQSAAfgEaV8IUrLoD4ACDNE~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_8e9d46e0&x-expires=1798732800&x-signature=pZVASMEFYtcc1f4H2cMqWGkG1zQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7709094903870950676?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-17T11:05:35.000Z",
-      "views": 4519,
+      "views": 4523,
       "curtidas": 81,
       "comentarios": 1,
       "compartilhamentos": 19,
@@ -542,10 +530,10 @@
     {
       "id": "7706126241337855253",
       "titulo": "😍❤️ 👉 Link na bio #sonodobebe #rotinadobebe #recemnascido #maedeprimeiraviagem #maternidade #newborn #berço #autonomiadesonoCompartilha es",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ocWC2DF8EEDZirAAgHAgftEfqxIJVLXBcACaqC~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_b4fa0fc1&x-expires=1798646400&x-signature=kM3mieW%2Fi3TVOe68tuO3jCdYVRg%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ocWC2DF8EEDZirAAgHAgftEfqxIJVLXBcACaqC~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_16760a89&x-expires=1798732800&x-signature=KJnPcfEv6olrJcIQlE%2BmFs71FlE%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7706126241337855253?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-09T11:05:38.000Z",
-      "views": 4465,
+      "views": 4467,
       "curtidas": 186,
       "comentarios": 2,
       "compartilhamentos": 4,
@@ -554,10 +542,10 @@
     {
       "id": "7707703385390206229",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍 👉 Link na bio #recemnascido #newborn #bebe #maternidade #maedeprimeiraviagem #gesta",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEDE7QepEDhCcg9C23tDfB7VKbAFAA0gAwbqIy~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_0a1300dd&x-expires=1798646400&x-signature=rpZHxTdH3ESPkzEKAMELyZ1l3ZY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEDE7QepEDhCcg9C23tDfB7VKbAFAA0gAwbqIy~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_593e70cc&x-expires=1798732800&x-signature=XhktjDn4BpO%2FKNFFwx%2B%2B6x3uT0A%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7707703385390206229?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-13T17:05:47.000Z",
-      "views": 4375,
+      "views": 4383,
       "curtidas": 117,
       "comentarios": 0,
       "compartilhamentos": 7,
@@ -566,10 +554,10 @@
     {
       "id": "7707610637286886676",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #sonodobebe #rotinadobebe #recemnascido #maedeprimeiraviagem #mater",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/okoAIYPbriAC7A2nLba6v1juDvlAAiVEtTABA~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_9af6cc61&x-expires=1798646400&x-signature=IRnnEMXDuDCTzHFnBUcA8l9uBhQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/okoAIYPbriAC7A2nLba6v1juDvlAAiVEtTABA~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_3c5ccdbe&x-expires=1798732800&x-signature=bEdQdDjK8bY0A0WWWecGpHtxAuE%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7707610637286886676?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-13T11:05:51.000Z",
-      "views": 4324,
+      "views": 4326,
       "curtidas": 132,
       "comentarios": 1,
       "compartilhamentos": 5,
@@ -578,10 +566,10 @@
     {
       "id": "7705755368957218069",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤ 👉 Link na bio #recemnascido #newborn #bebe #maternidade #maedeprimeiraviagem #gest",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/osMvpvAlElitA2wASAWVt4inB3AYtBbADIau1~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_0fd2af68&x-expires=1798646400&x-signature=QYLT5zw%2BXSpAlJ3r%2FHiM0mwA6Vs%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/osMvpvAlElitA2wASAWVt4inB3AYtBbADIau1~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_37fe5dbb&x-expires=1798732800&x-signature=HFX5ZXmB2ibc5ieb8bs714ddBUQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7705755368957218069?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-08T11:06:28.000Z",
-      "views": 3977,
+      "views": 3978,
       "curtidas": 108,
       "comentarios": 0,
       "compartilhamentos": 4,
@@ -590,34 +578,22 @@
     {
       "id": "7710950308561653013",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤ 👉 Link na bio #recemnascido #newborn #bebe #maternidade #maedeprimeiraviagem #gest",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQTCNrwgfAEsqXAtABK1s5BnyiAOiBAFlWAIbx~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_ece93f87&x-expires=1798646400&x-signature=6MKClQXdRxzRri%2FRkn9mJLFhHj8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&sc=cover&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQTCNrwgfAEsqXAtABK1s5BnyiAOiBAFlWAIbx~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_432bac9e&x-expires=1798732800&x-signature=r%2BUCwmp1TBWPczZCnUYpxui0j98%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7710950308561653013?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-22T11:05:29.000Z",
-      "views": 3780,
+      "views": 3785,
       "curtidas": 211,
       "comentarios": 1,
       "compartilhamentos": 19,
       "engajamento": 231
     },
     {
-      "id": "7704271195629473045",
-      "titulo": "Aspirador nasal Limpeza nariz do bebê Higiene do bebê Aspirador nasal elétrico Limpeza de secreção bebê Cuidados com o bebê #publicidade #As",
-      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/owQXlzUGRBVAhAA8KwArPLEAiAuiaIECnYsD1~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_373b77af&x-expires=1798646400&x-signature=%2FuLJEs1BbuU6JAylViIaQN6bcTQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
-      "link": "https://www.tiktok.com/@manualdorecemnascido/video/7704271195629473045?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
-      "publicado_em": "2026-11-04T11:07:07.000Z",
-      "views": 2805,
-      "curtidas": 79,
-      "comentarios": 6,
-      "compartilhamentos": 9,
-      "engajamento": 94
-    },
-    {
       "id": "7707332322860731669",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #recemnascido #newborn #gestacao #maedeprimeiraviagem #amamentação ",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUqeD3b8IAvtCkiCEHA1OBAVAViQ8cfOig0Bii~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_ef41c711&x-expires=1798646400&x-signature=1AORABGVN2%2Bwxkud6o6zZMHvpo4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&s=TIKTOK_FOR_DEVELOPER&sc=cover&biz_tag=tt_video",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUqeD3b8IAvtCkiCEHA1OBAVAViQ8cfOig0Bii~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_ffe88c48&x-expires=1798732800&x-signature=uT7qYh0UQqieqQV0AxbitHwLPk4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&s=TIKTOK_FOR_DEVELOPER&sc=cover&biz_tag=tt_video",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7707332322860731669?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-12T17:05:49.000Z",
-      "views": 2747,
+      "views": 2752,
       "curtidas": 38,
       "comentarios": 1,
       "compartilhamentos": 0,
@@ -626,22 +602,22 @@
     {
       "id": "7712527599905328390",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #recemnascido #newborn #gestacao #maedeprimeiraviagem #amamentação ",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEiMiA91hAH3AuUAi0uDAKZBOkIfI2VABpjwEB~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_bb0644ec&x-expires=1798646400&x-signature=FQcn00fTUPi4hWA3cUctYjtXsxQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEiMiA91hAH3AuUAi0uDAKZBOkIfI2VABpjwEB~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_c03cc420&x-expires=1798732800&x-signature=cY2PlipwaGjtiSdjFqO9D3wWUZ0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7712527599905328390?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-26T17:06:11.000Z",
-      "views": 2700,
-      "curtidas": 115,
+      "views": 2707,
+      "curtidas": 116,
       "comentarios": 1,
       "compartilhamentos": 12,
-      "engajamento": 128
+      "engajamento": 129
     },
     {
       "id": "7706590031955217685",
       "titulo": "importante com uma mamãe 😍❤ 👉 Link na bio #sonodobebe #rotinadobebe #recemnascido #maedeprimeiraviagem #maternidade #newborn #berço #auton",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ooH54I7QMiNvpEm3AQ8fA2AAfW4fAVDEGq0rGm~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_5a103ddf&x-expires=1798646400&x-signature=kXbNsseTjUaUtVcr9L0aS4RCRSA%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ooH54I7QMiNvpEm3AQ8fA2AAfW4fAVDEGq0rGm~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_dd85096d&x-expires=1798732800&x-signature=7XztD8TAHIulqT%2F8ZeWjw%2BUFXno%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7706590031955217685?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-10T17:05:24.000Z",
-      "views": 2630,
+      "views": 2632,
       "curtidas": 72,
       "comentarios": 0,
       "compartilhamentos": 2,
@@ -650,22 +626,22 @@
     {
       "id": "7713640590520470805",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #recemnascido #newborn #gestacao #maedeprimeiraviagem #amamentação ",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4DMAcAqICHDjEEVmfVWCofBqpqVFgI8APAAFr~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_c16566a4&x-expires=1798646400&x-signature=dQxjRgGFkuDfLb2h0Y3MrZvhuac%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4DMAcAqICHDjEEVmfVWCofBqpqVFgI8APAAFr~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_45f1f4db&x-expires=1798732800&x-signature=Q2Bs%2By9qlYLSzrUgX13Ou4D6qdw%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&sc=cover&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7713640590520470805?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-29T17:05:11.000Z",
-      "views": 2593,
-      "curtidas": 119,
+      "views": 2599,
+      "curtidas": 120,
       "comentarios": 0,
       "compartilhamentos": 11,
-      "engajamento": 130
+      "engajamento": 131
     },
     {
       "id": "7714382787792358677",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #sonodobebe #rotinadobebe #recemnascido #maedeprimeiraviagem #mater",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYGq7cerA3mfsLAJff0JAlwMIOgG9QlAWBAAhD~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_3588f9e6&x-expires=1798646400&x-signature=MnwrZ%2FfZAbNbdgzZXUBoBZpELRY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYGq7cerA3mfsLAJff0JAlwMIOgG9QlAWBAAhD~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_0617cdf6&x-expires=1798732800&x-signature=kyejM%2BUa7fMH8YAKO0MTZKKvK1U%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7714382787792358677?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-12-01T17:05:13.000Z",
-      "views": 2498,
+      "views": 2508,
       "curtidas": 87,
       "comentarios": 0,
       "compartilhamentos": 9,
@@ -674,10 +650,10 @@
     {
       "id": "7706961207420374293",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #recemnascido #newborn #bebe #maternidade #maedeprimeiraviagem #ges",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEM0fq21iFNJAiqDqAcEAgBnDAA9C4ByCI4fVb~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_48189412&x-expires=1798646400&x-signature=vlF6I5Btby2CCgIS07TwNXY8%2Bj4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEM0fq21iFNJAiqDqAcEAgBnDAA9C4ByCI4fVb~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_962bb829&x-expires=1798732800&x-signature=EF%2FfB6rnZCUCeQFoUWcy2aPtbEE%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&s=TIKTOK_FOR_DEVELOPER&sc=cover&biz_tag=tt_video",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7706961207420374293?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-11T17:05:44.000Z",
-      "views": 2489,
+      "views": 2497,
       "curtidas": 63,
       "comentarios": 0,
       "compartilhamentos": 11,
@@ -686,10 +662,10 @@
     {
       "id": "7706218942221552917",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #recemnascido #newborn #bebe #maternidade #maedeprimeiraviagem #ges",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUjehLJWwGrHxnJjfAAdA5HKIe0pZSGItVQAfA~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_b5a5907b&x-expires=1798646400&x-signature=TIKLyvH%2BT8xMclqgZ14NSrEd3%2FA%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUjehLJWwGrHxnJjfAAdA5HKIe0pZSGItVQAfA~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_4681a893&x-expires=1798732800&x-signature=TlI%2FKHyZkUJIRLRJfyuuHHP2f5M%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7706218942221552917?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-09T17:05:20.000Z",
-      "views": 2409,
+      "views": 2411,
       "curtidas": 48,
       "comentarios": 1,
       "compartilhamentos": 7,
@@ -698,10 +674,10 @@
     {
       "id": "7707239534269910292",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #recemnascido #newborn #gestacao #maedeprimeiraviagem #amamentaço #",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oAABgyqHAOVWEvFCFZAHrIQDrgbc9AzCUefkVo~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_c3cfc398&x-expires=1798646400&x-signature=uniOpTBwCUrbo5CCLF6SgWFkLhI%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oAABgyqHAOVWEvFCFZAHrIQDrgbc9AzCUefkVo~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_91b49da5&x-expires=1798732800&x-signature=Yk6%2BUUERKyGd17K9swyollgN1M0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7707239534269910292?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-12T11:05:46.000Z",
-      "views": 2325,
+      "views": 2336,
       "curtidas": 30,
       "comentarios": 0,
       "compartilhamentos": 0,
@@ -710,10 +686,10 @@
     {
       "id": "7706868500962266374",
       "titulo": "Cartinhas de alto contraste Brinquedos para bebê Brinquedo recem nascido Brinquedo sensorial Estimula visão do bebê Visão do bebê #publicida",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oURrR6IDeAeYZ04zEuZtS5AEGeADLDAdzEAVJI~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_83269aba&x-expires=1798646400&x-signature=qS%2B318ye16%2BIPojeoak8Btgf2r8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oURrR6IDeAeYZ04zEuZtS5AEGeADLDAdzEAVJI~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_c20c86e7&x-expires=1798732800&x-signature=eWT6GMwJNxfNEIYwKdYZsN%2FU71s%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7706868500962266374?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-11T11:05:57.000Z",
-      "views": 2259,
+      "views": 2261,
       "curtidas": 51,
       "comentarios": 0,
       "compartilhamentos": 4,
@@ -722,10 +698,10 @@
     {
       "id": "7716238219532061973",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #recemnascido #newborn #gestacao #maedeprimeiraviagem #amamentação ",
-      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQAinZd9AgAExB7jiAlhwaVoAUIYhPlvAAWoD~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_71eb1532&x-expires=1798646400&x-signature=dsUg1ASGAdHSPM7k0jAEmBwB9l8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQAinZd9AgAExB7jiAlhwaVoAUIYhPlvAAWoD~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_be828b38&x-expires=1798732800&x-signature=yr6kWfw3%2F9x65gyZfKvRhAU%2Fwmw%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7716238219532061973?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-12-06T17:05:17.000Z",
-      "views": 2169,
+      "views": 2182,
       "curtidas": 69,
       "comentarios": 0,
       "compartilhamentos": 7,
@@ -734,10 +710,10 @@
     {
       "id": "7711321397103987988",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #sonodobebe #rotinadobebe #recemnascido #maedeprimeiraviagem #mater",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oschBaRVFIFECOKBErBgt0DiFifAACkAAQAIAe~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_01e3b02d&x-expires=1798646400&x-signature=B3oGvCy8xLSPOa44xQulQf52OgA%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oschBaRVFIFECOKBErBgt0DiFifAACkAAQAIAe~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_a8ea897a&x-expires=1798732800&x-signature=%2BlJouGF7DYqd12zN86OpxK9uUDY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7711321397103987988?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-23T11:05:33.000Z",
-      "views": 2138,
+      "views": 2140,
       "curtidas": 104,
       "comentarios": 0,
       "compartilhamentos": 5,
@@ -746,10 +722,10 @@
     {
       "id": "7709187675156139285",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #sonodobebe #rotinadobebe #recemnascido #maedeprimeiraviagem #mater",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/okmI8AmHI4AHJEIVDfFfDEAKfiPAiHERrAD2EB~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_7170b697&x-expires=1798646400&x-signature=2qn242VZ4VEPX8vYFz6sLjO6wyU%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/okmI8AmHI4AHJEIVDfFfDEAKfiPAiHERrAD2EB~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_74d7ad73&x-expires=1798732800&x-signature=kep%2BbupCKcmsvCeyAlt0%2BM6ymDk%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7709187675156139285?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-17T17:05:34.000Z",
-      "views": 2065,
+      "views": 2067,
       "curtidas": 73,
       "comentarios": 1,
       "compartilhamentos": 0,
@@ -758,10 +734,10 @@
     {
       "id": "7710208108823366933",
       "titulo": "importante com uma mamãe 😍❤️ 👉 Link na bio #sonodobebe #rotinadobebe #recemnascido #maedeprimeiraviagem #maternidade #newborn #berço #auto",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8ApUFxhDQATCA8EAkFA4fredEfkWADIEiAIEA~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_b8a914c2&x-expires=1798646400&x-signature=MML3mYKAROTnP%2Fr5EmE%2F%2FxeXeX0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8ApUFxhDQATCA8EAkFA4fredEfkWADIEiAIEA~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_03eb6a51&x-expires=1798732800&x-signature=FfjwwUibIL0Kj0vtI2CZH15BtUY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7710208108823366933?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-20T11:05:22.000Z",
-      "views": 1902,
+      "views": 1904,
       "curtidas": 133,
       "comentarios": 1,
       "compartilhamentos": 9,
@@ -770,46 +746,46 @@
     {
       "id": "7716145573245603092",
       "titulo": "😍  Link na bio #recemnascido #newborn #bebe #maternidade #maedeprimeiraviagem #gestante #gravidez #maternidadereal #cuidadoscomobebêCompart",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ocAAecEIEBgr33Ff3QFcVjAH2LC25CAVDCUVAr~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_38248eca&x-expires=1798646400&x-signature=9WMx8Q6XIrmY6PBKKUlwOJ7YvHM%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ocAAecEIEBgr33Ff3QFcVjAH2LC25CAVDCUVAr~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_9c8d5ec0&x-expires=1798732800&x-signature=D5O1lZ8MmFTb5xp49Zp%2Bv3i8Znc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7716145573245603092?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-12-06T11:05:45.000Z",
-      "views": 1824,
+      "views": 1834,
       "curtidas": 60,
       "comentarios": 1,
       "compartilhamentos": 1,
       "engajamento": 62
     },
     {
+      "id": "7717258868069272853",
+      "titulo": "Ruído branco o branco Sons calmantes para bebê Aparelho de luz noturna Máquina de som Aparelho de som de ruído branco Ruído branco para sono",
+      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQeZVT20rEcACABrNCGFFAUEIWDAPGAZxgfzTa~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_c20d6980&x-expires=1798732800&x-signature=PT0Bi0TNyYp4vl2YsqTWucRFpVc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&s=TIKTOK_FOR_DEVELOPER&sc=cover&biz_tag=tt_video",
+      "link": "https://www.tiktok.com/@manualdorecemnascido/video/7717258868069272853?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
+      "publicado_em": "2026-12-09T11:05:55.000Z",
+      "views": 1684,
+      "curtidas": 63,
+      "comentarios": 2,
+      "compartilhamentos": 2,
+      "engajamento": 67
+    },
+    {
       "id": "7705105608588168468",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #recemnascido #newborn #bebe #maternidade #maedeprimeiraviagem #ges",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUIEcFVFAEAODADfQf63A4AAE5DXA38vYHfAr9~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_4e533cd7&x-expires=1798646400&x-signature=%2BTEGnxRiqIP0po8HvHRWb389xc4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUIEcFVFAEAODADfQf63A4AAE5DXA38vYHfAr9~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_748113eb&x-expires=1798732800&x-signature=w4S34ICbMsG2VBSnUaoiSpw7VNo%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7705105608588168468?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-06T17:05:07.000Z",
-      "views": 1683,
+      "views": 1684,
       "curtidas": 69,
       "comentarios": 1,
       "compartilhamentos": 3,
       "engajamento": 73
     },
     {
-      "id": "7717258868069272853",
-      "titulo": "Ruído branco o branco Sons calmantes para bebê Aparelho de luz noturna Máquina de som Aparelho de som de ruído branco Ruído branco para sono",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oQeZVT20rEcACABrNCGFFAUEIWDAPGAZxgfzTa~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_2929017b&x-expires=1798646400&x-signature=sOE4SrbaCN3iOSU5ZticPaK024o%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
-      "link": "https://www.tiktok.com/@manualdorecemnascido/video/7717258868069272853?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
-      "publicado_em": "2026-12-09T11:05:55.000Z",
-      "views": 1649,
-      "curtidas": 60,
-      "comentarios": 1,
-      "compartilhamentos": 2,
-      "engajamento": 63
-    },
-    {
       "id": "7705384116929187093",
       "titulo": "Ruído branco Máquina de ruído branco Sons calmantes para bebê Aparelho de luz noturna Máquina de som Aparelho de som de ruído branco Ruído b",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ooEbeZQA4GAL0IgCOmrK73eDApGCDEAghAlVze~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_a9b63d74&x-expires=1798646400&x-signature=IHNiDRlVOJX1nHAKYCf52BstzLY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&sc=cover&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ooEbeZQA4GAL0IgCOmrK73eDApGCDEAghAlVze~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_691e37b7&x-expires=1798732800&x-signature=%2B89WT1%2Bv1DZXJpHHnyGmXNjNfHU%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7705384116929187093?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-07T11:05:48.000Z",
-      "views": 1644,
+      "views": 1645,
       "curtidas": 33,
       "comentarios": 0,
       "compartilhamentos": 3,
@@ -818,10 +794,10 @@
     {
       "id": "7715403382067957012",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤  Link na bio #sonodobebe #rotinadobebe #recemnascido #maedeprimeiraviagem #maternid",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUAfUi7UAbPKFB60IEnAY3A2AtiBi1LOwABSE6~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_4afd3fe8&x-expires=1798646400&x-signature=ZmTNkyGmNigYyPJhWiYP%2FoPrVF8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUAfUi7UAbPKFB60IEnAY3A2AtiBi1LOwABSE6~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_6255aa9d&x-expires=1798732800&x-signature=sCLGp9LkxZg2HhC56zl%2BWQb3MUE%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7715403382067957012?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-12-04T11:05:41.000Z",
-      "views": 1581,
+      "views": 1599,
       "curtidas": 87,
       "comentarios": 0,
       "compartilhamentos": 3,
@@ -830,22 +806,22 @@
     {
       "id": "7715032326031412501",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #recemnascido #newborn #gestacao #maedeprimeiraviagem #amamentação ",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUHFI7OKABcK3ABPAAwiEiDAEfTy1biBUAY9RA~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_b3a10d2f&x-expires=1798646400&x-signature=utgXw54STKak3XilTr1d3%2FJoboI%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUHFI7OKABcK3ABPAAwiEiDAEfTy1biBUAY9RA~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_b56dab6e&x-expires=1798732800&x-signature=VGVaIvJW2n9%2FPq0p%2FB4EC%2FZ1WgI%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&s=TIKTOK_FOR_DEVELOPER&sc=cover&biz_tag=tt_video",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7715032326031412501?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-12-03T11:05:47.000Z",
-      "views": 1580,
-      "curtidas": 80,
+      "views": 1588,
+      "curtidas": 82,
       "comentarios": 1,
       "compartilhamentos": 5,
-      "engajamento": 86
+      "engajamento": 88
     },
     {
       "id": "7711785458832903444",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #sonodobebe #rotinadobebe #recemnascido #maedeprimeiraviagem #mater",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogw6IFRCEIAEgkBVcFfMVA5AVA6mrDceBAazCD~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_e7764c10&x-expires=1798646400&x-signature=3RMBzrOUFkXVAI46sVxWf4vs2%2B0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogw6IFRCEIAEgkBVcFfMVA5AVA6mrDceBAazCD~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_0d3d22ec&x-expires=1798732800&x-signature=J6NYgPsPUkbQ6i62kjsIjIbCIn0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7711785458832903444?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-24T17:06:22.000Z",
-      "views": 1546,
+      "views": 1550,
       "curtidas": 71,
       "comentarios": 0,
       "compartilhamentos": 3,
@@ -854,22 +830,22 @@
     {
       "id": "7713176943817952532",
       "titulo": "Lixador de unhas elétrico para bebê Kit de unhas para bebê Lixa segura para recém-nascido Cuidados com o bebê Lixa elétrica infantil Aparado",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ocAAhp1yAtKaiWLBiVAAgEIBKwbOhAKBQ2fqK2~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_fd63faa7&x-expires=1798646400&x-signature=JYyA%2B14wLKLDSoj9FH%2BVDSTGwGw%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&sc=cover&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ocAAhp1yAtKaiWLBiVAAgEIBKwbOhAKBQ2fqK2~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_d55fe93e&x-expires=1798732800&x-signature=PD%2Fg6%2BmuzybtLUtHu17Ffzqiy3w%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7713176943817952532?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-28T11:05:59.000Z",
-      "views": 1523,
-      "curtidas": 44,
+      "views": 1533,
+      "curtidas": 45,
       "comentarios": 1,
       "compartilhamentos": 5,
-      "engajamento": 50
+      "engajamento": 51
     },
     {
       "id": "7709466414138264852",
       "titulo": "Babá eletrônica Segurança do beb Bebê dormindo seguro Sono do recém nascido Babá eletrônica para bebê Enxoval do bebê Cuidados com o bebê #p",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMI7YrEVef7DYFAOkEHDAAAE4LDfADjAUQAREY~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_07b50417&x-expires=1798646400&x-signature=lGuxrQJFKK2WgqqMG3oZaLaoTA8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&sc=cover&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMI7YrEVef7DYFAOkEHDAAAE4LDfADjAUQAREY~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_c763b0a0&x-expires=1798732800&x-signature=J64uuHTy3HOOOIGDZFJKhA6GR7E%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7709466414138264852?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-18T11:07:12.000Z",
-      "views": 1360,
+      "views": 1364,
       "curtidas": 59,
       "comentarios": 1,
       "compartilhamentos": 2,
@@ -878,10 +854,10 @@
     {
       "id": "7705012851944983829",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #sonodobebe #rotinadobebe #recemnascido #maedeprimeiraviagem #mater",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/osAAHHiIEAw1IUdfPsiOtdDcx5nHGBASBBtKA3~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_aad1e1e3&x-expires=1798646400&x-signature=MQ0dgusLQb8WolQQ%2Fpn4e4Vi17c%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&sc=cover&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/osAAHHiIEAw1IUdfPsiOtdDcx5nHGBASBBtKA3~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_5fcd15a6&x-expires=1798732800&x-signature=fGElH0%2BAwCo3WkI962%2FPNT10KYM%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&s=TIKTOK_FOR_DEVELOPER&sc=cover&biz_tag=tt_video",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7705012851944983829?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-06T11:05:06.000Z",
-      "views": 1299,
+      "views": 1300,
       "curtidas": 64,
       "comentarios": 1,
       "compartilhamentos": 4,
@@ -890,10 +866,10 @@
     {
       "id": "7711043016034749716",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #recemnascido #newborn #gestacao #maedeprimeiraviagem #amamentação ",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYdGWH62sIwAJAGIPJDLbAfIQiGAutAe3AeGfT~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_b38c142d&x-expires=1798646400&x-signature=%2B1SMgdz%2FP1m5AsQwtReF26RBhs4%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oYdGWH62sIwAJAGIPJDLbAfIQiGAutAe3AeGfT~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_73272ece&x-expires=1798732800&x-signature=TOlmfz1kS2FVfNgZZW90NzFguEM%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7711043016034749716?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-22T17:05:16.000Z",
-      "views": 1287,
+      "views": 1294,
       "curtidas": 96,
       "comentarios": 2,
       "compartilhamentos": 9,
@@ -902,10 +878,10 @@
     {
       "id": "7710300819144609044",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍  Link na bio #recemnascido #newborn #bebe #maternidade #maedeprimeiraviagem #gestant",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8ofPAA2rABE03aACnFEgzDyCAAVBIAQIlfRcH~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_ee68ed2b&x-expires=1798646400&x-signature=D6HAosM7V23zC%2Fedpf8r8VOp9Ns%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&s=TIKTOK_FOR_DEVELOPER&sc=cover&biz_tag=tt_video",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8ofPAA2rABE03aACnFEgzDyCAAVBIAQIlfRcH~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_0389d839&x-expires=1798732800&x-signature=CVUseY%2FNmDs5yj5%2FTqMBIA0ymOw%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7710300819144609044?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-20T17:05:09.000Z",
-      "views": 1284,
+      "views": 1286,
       "curtidas": 65,
       "comentarios": 1,
       "compartilhamentos": 4,
@@ -914,46 +890,34 @@
     {
       "id": "7718372062028418324",
       "titulo": "Cartinhas de alto contraste Brinquedos para bebê Brinquedo recem nascido Brinquedo sensorial Estimula visão do bebê Visão do bebê #publicida",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8AGBasrAUWFIfeJLKAAoIQG6AFwdAYJweeE1k~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_73b65a32&x-expires=1798646400&x-signature=YKeW5zpuq%2BfK%2B9CcEk3UXfFPexY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&sc=cover&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8AGBasrAUWFIfeJLKAAoIQG6AFwdAYJweeE1k~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_253ba238&x-expires=1798732800&x-signature=Bx6YizOr%2FM6jGRbvpyBBta1kaJ0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7718372062028418324?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-12-12T11:05:43.000Z",
-      "views": 1197,
-      "curtidas": 66,
+      "views": 1217,
+      "curtidas": 68,
       "comentarios": 1,
       "compartilhamentos": 4,
-      "engajamento": 71
+      "engajamento": 73
     },
     {
       "id": "7714290099755748629",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #sonodobebe #rotinadobebe #recemnascido #maedeprimeiraviagem #mater",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMEaOwqAiPbi6iBIA5hsAlAApYJMAK8YISMAn~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_bcb15fc7&x-expires=1798646400&x-signature=ahSoZsYb4nzp4O1wLVsRI1S5j78%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oMEaOwqAiPbi6iBIA5hsAlAApYJMAK8YISMAn~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_80b873c3&x-expires=1798732800&x-signature=lvWtTsRnZKBwrR2hJ5t99g3Nw%2Bc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7714290099755748629?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-12-01T11:05:36.000Z",
-      "views": 1165,
+      "views": 1174,
       "curtidas": 69,
       "comentarios": 0,
       "compartilhamentos": 0,
       "engajamento": 69
     },
     {
-      "id": "7703992750361939221",
-      "titulo": "Compartilha essa informação importante com uma mamãe 😍❤ 👉 Link na bio #sonodobebe #rotinadobebe #recemnascido #maedeprimeiraviagem #matern",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogCYAEU6pFDAvChAEqEDe7f1IAxHgOPgBcq8mV~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_ba653eec&x-expires=1798646400&x-signature=XfiIVEIsUK4aCVBVAZevACsa2vk%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
-      "link": "https://www.tiktok.com/@manualdorecemnascido/video/7703992750361939221?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
-      "publicado_em": "2026-11-03T17:06:36.000Z",
-      "views": 1117,
-      "curtidas": 46,
-      "comentarios": 0,
-      "compartilhamentos": 3,
-      "engajamento": 49
-    },
-    {
       "id": "7709929853583134004",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤ 👉 Link na bio #recemnascido #newborn #gestacao #maedeprimeiraviagem #amamentaço #p",
-      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0mlQ2wWAJUllHG6GAALjf4UIeKerLIJdAcafA~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_1a96117b&x-expires=1798646400&x-signature=yzxrGXhrTdSR5FSxMvgn9hRWuYM%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/o0mlQ2wWAJUllHG6GAALjf4UIeKerLIJdAcafA~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_b0006aca&x-expires=1798732800&x-signature=BTAYjBfTmIc4CrwGpX%2FMUONXMSw%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&s=TIKTOK_FOR_DEVELOPER&sc=cover&biz_tag=tt_video",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7709929853583134004?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-19T17:05:36.000Z",
-      "views": 998,
+      "views": 999,
       "curtidas": 42,
       "comentarios": 1,
       "compartilhamentos": 4,
@@ -962,10 +926,10 @@
     {
       "id": "7714661198624574741",
       "titulo": "Lixeira anti odor Lixeira para quarto do bebê Enxoval do bebê Fraldas do bebê Lixeira sem cheiro Fraldas sujas Cuidados com o bebê #publicid",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEXHGxGDQLAVgUJPQAIwAeJAGpfQeWOfsFqAA6~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_36d7408a&x-expires=1798646400&x-signature=2zrIheegVKoxLpxoqu0m1cGQUVU%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEXHGxGDQLAVgUJPQAIwAeJAGpfQeWOfsFqAA6~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_23c6f1fc&x-expires=1798732800&x-signature=d8L%2FGv5YNMB3g7sf%2FSK778y2FA0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7714661198624574741?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-12-02T11:05:37.000Z",
-      "views": 981,
+      "views": 990,
       "curtidas": 41,
       "comentarios": 0,
       "compartilhamentos": 1,
@@ -974,10 +938,10 @@
     {
       "id": "7713269635503770932",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #sonodobebe #rotinadobebe #recemnascido #maedeprimeiraviagem #mater",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUA7CwaLDIARYLjkAEFAcJVWfCftrABEEygICC~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_f24719e4&x-expires=1798646400&x-signature=ibZdvjCpG%2FLVOEl6utCXCBQrBRI%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oUA7CwaLDIARYLjkAEFAcJVWfCftrABEEygICC~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_321da55e&x-expires=1798732800&x-signature=CYHi5gQts72ei9VDwi4VxlZUbe0%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&sc=cover&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7713269635503770932?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-28T17:05:43.000Z",
-      "views": 973,
+      "views": 978,
       "curtidas": 81,
       "comentarios": 1,
       "compartilhamentos": 1,
@@ -986,10 +950,10 @@
     {
       "id": "7712898691081784597",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤ 👉 Link na bio #recemnascido #newborn #bebe #maternidade #maedeprimeiraviagem #gest",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8fWAw6AN1vyEwi3t6yiaBsBBsA0hIKJv2OAAA~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_dd63a384&x-expires=1798646400&x-signature=L8k9CofgKjsmZRZrUAwHZGx5DoQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/o8fWAw6AN1vyEwi3t6yiaBsBBsA0hIKJv2OAAA~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_34531967&x-expires=1798732800&x-signature=DFy9AQVNofVFw%2FDWEWgBLytF1Vc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7712898691081784597?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-27T17:06:12.000Z",
-      "views": 940,
+      "views": 945,
       "curtidas": 57,
       "comentarios": 0,
       "compartilhamentos": 1,
@@ -998,10 +962,10 @@
     {
       "id": "7713548095555898645",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #recemnascido #newborn #bebe #maternidade #maedeprimeiraviagem #ges",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogIAAsqvGAAi3JAlaSwNwB2MBniE3kAYWApcD~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_fe63aeca&x-expires=1798646400&x-signature=yGws6bhsgg84k7KhbNAFvSfvWGQ%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&s=TIKTOK_FOR_DEVELOPER&sc=cover&biz_tag=tt_video",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/ogIAAsqvGAAi3JAlaSwNwB2MBniE3kAYWApcD~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_8f560a28&x-expires=1798732800&x-signature=jxgrYHLHfzJQG2bIwowwWzls0YE%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&s=TIKTOK_FOR_DEVELOPER&sc=cover&biz_tag=tt_video",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7713548095555898645?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-29T11:06:12.000Z",
-      "views": 886,
+      "views": 891,
       "curtidas": 42,
       "comentarios": 1,
       "compartilhamentos": 1,
@@ -1010,10 +974,10 @@
     {
       "id": "7715774515015503124",
       "titulo": "Aspirador nasal Limpeza nariz do bebê Higiene do bebê Aspirador nasal elétrico Limpeza de secreção bebê Cuidados com o bebê #publicidade #As",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oU3HCnOAYPlARBANAAvTkIi3naizTbxAE7oAv~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_85da7bbe&x-expires=1798646400&x-signature=1AAwDwmHhsfMoBANyMwf8v4G7to%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/oU3HCnOAYPlARBANAAvTkIi3naizTbxAE7oAv~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_1d95cbe6&x-expires=1798732800&x-signature=IsMDjSYUqbD%2F4l6XMFOfp3FuhCc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7715774515015503124?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-12-05T11:05:52.000Z",
-      "views": 838,
+      "views": 850,
       "curtidas": 19,
       "comentarios": 0,
       "compartilhamentos": 0,
@@ -1022,10 +986,10 @@
     {
       "id": "7712434933716782357",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #recemnascido #newborn #gestacao #maedeprimeiraviagem #amamentação ",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/osqV8CEATA9yAQceClHgIzgIDfA7FBAUKCArBQ~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_91fbd31a&x-expires=1798646400&x-signature=yABloPhsFqaASLvzbpOUhlUSFmc%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/osqV8CEATA9yAQceClHgIzgIDfA7FBAUKCArBQ~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_e3fafd16&x-expires=1798732800&x-signature=Nv9NavyME9kpUnOcjKkvs7%2BDJw8%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7712434933716782357?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-26T11:06:36.000Z",
-      "views": 820,
+      "views": 827,
       "curtidas": 32,
       "comentarios": 0,
       "compartilhamentos": 3,
@@ -1034,10 +998,10 @@
     {
       "id": "7712805984137170182",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #sonodobebe #rotinadobebe #recemnascido #maedeprimeiraviagem #mater",
-      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEqSVrAzCAnECxxkBAQA2nNfXnfg6FIDAvcCWW~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_9bbc12bd&x-expires=1798646400&x-signature=AbE2XxOKJ583rbLRuTKZ%2B%2BPefoE%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
+      "thumb": "https://p16-common-sign.tiktokcdn.com/tos-alisg-p-0037/oEqSVrAzCAnECxxkBAQA2nNfXnfg6FIDAvcCWW~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_1d57704d&x-expires=1798732800&x-signature=0E6%2F9J06Bv834T0b8ZFA7QVeB4M%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&biz_tag=tt_video&s=TIKTOK_FOR_DEVELOPER&sc=cover",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7712805984137170182?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-27T11:06:25.000Z",
-      "views": 799,
+      "views": 803,
       "curtidas": 49,
       "comentarios": 0,
       "compartilhamentos": 4,
@@ -1046,14 +1010,14 @@
     {
       "id": "7712156556673961237",
       "titulo": "Compartilha essa informação importante com uma mamãe 😍❤️ 👉 Link na bio #recemnascido #newborn #bebe #maternidade #maedeprimeiraviagem #ges",
-      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4pgBfyYBiLOILF6zA1wiBJHE6K4AAqjAAEApX~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_668be065&x-expires=1798646400&x-signature=4eF6yNxEolBEXVcpo4TgBiikilY%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&s=TIKTOK_FOR_DEVELOPER&sc=cover&biz_tag=tt_video",
+      "thumb": "https://p19-common-sign.tiktokcdn.com/tos-alisg-p-0037/o4pgBfyYBiLOILF6zA1wiBJHE6K4AAqjAAEApX~tplv-tiktokx-cropcenter-q:300:400:q70.webp?dr=14782&refresh_token=v3_f2998510&x-expires=1798732800&x-signature=ljV%2FbUhyrRTa5cBvvFw3DEPvcWM%3D&t=bacd0480&ps=933b5bde&shp=d05b14bd&shcp=8aecc5ac&idc=my2&s=TIKTOK_FOR_DEVELOPER&sc=cover&biz_tag=tt_video",
       "link": "https://www.tiktok.com/@manualdorecemnascido/video/7712156556673961237?utm_campaign=tt4d_open_api&utm_source=sbaw34le3dcezeoj5i",
       "publicado_em": "2026-11-25T17:06:19.000Z",
-      "views": 775,
-      "curtidas": 46,
+      "views": 779,
+      "curtidas": 47,
       "comentarios": 0,
-      "compartilhamentos": 2,
-      "engajamento": 48
+      "compartilhamentos": 3,
+      "engajamento": 50
     }
   ]
 }
